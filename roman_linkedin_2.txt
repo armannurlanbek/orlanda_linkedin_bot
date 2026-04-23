@@ -1,0 +1,2633 @@
+[
+  {
+    "urn": {
+      "activity_urn": "7379186698791927808",
+      "share_urn": "7379186697869103105",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7379186698791927808",
+    "posted_at": {
+      "date": "2025-10-01 18:13:27",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1759335207651
+    },
+    "text": "גמר חתימה טובה וסליחה ומחילה אם מישהו נפגע ממני! \n\nשהסליחות שלנו יהיו יותר אמינות מאלה של ביבי מהקטארים😄",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%92%D7%9E%D7%A8-%D7%97%D7%AA%D7%99%D7%9E%D7%94-%D7%98%D7%95%D7%91%D7%94-%D7%95%D7%A1%D7%9C%D7%99%D7%97%D7%94-%D7%95%D7%9E%D7%97%D7%99%D7%9C%D7%94-%D7%90%D7%9D-%D7%9E%D7%99%D7%A9%D7%94%D7%95-%D7%A0%D7%A4%D7%92%D7%A2-activity-7379186698791927808-UJEz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 3,
+      "like": 3,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFc48fisCIWdg/feedshare-shrink_1280/B4DZmgjMvHG8Aw-/0/1759335206642?e=1775088000&v=beta&t=xf2dYSvZ2qOZgIGLDP4JJby0WJdloqI0bmOvQf6x1QA",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFc48fisCIWdg/feedshare-shrink_1280/B4DZmgjMvHG8Aw-/0/1759335206642?e=1775088000&v=beta&t=xf2dYSvZ2qOZgIGLDP4JJby0WJdloqI0bmOvQf6x1QA",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7378836075915599874",
+      "share_urn": "7378794874319310848",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7378836075915599874",
+    "posted_at": {
+      "date": "2025-09-30 19:00:12",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1759251612643
+    },
+    "text": "הפרק החדש של הפודקאסט שלי עם Chen Sina סמנכ״ל התפעול של S.Eldad Ltd באוויר!\n\nודיברנו על הנושאים הכי חמים בעולם המעטפת וגם בעולם האלומיניום בו הם מתמחים:\n\n• למה נכון להכניס את אנשי המקצוע כבר בשלב מוקדם לתוך הפרויקט?\n• ⁠מה בסוף משנה ללקוח ואיך לדאוג שהוא יהיה מרוצה מהדרך ומהתוצאה הסופית?\n• איך נשארים מעודכנים בעולם ורלוונטים ללקוחות בעולם הבנייה שהחדשנות בו בהאצה מטורפת.\n• ⁠איך יודעים איזה HPL לבחור בעולם עם כל כך הרבה היצע? \n\nהכל ועוד הרבה נושאים בפרק.\n\nאם אתם יזמים, קבלנים, אדריכלים או מנהלי פרויקטים - פרק חובה על עולם החזיתות.\n\nקישורים להאזנה בספוטיפיי וביוטיוב בתגובה הראשונה!\n\n#נדלן #מעטפת #פודקאסט",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxaco-activity-7378836075915599874-F8C0?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 11,
+      "like": 10,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 1
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEngg47_xMSBw/feedshare-shrink_1280/B4DZma.1YfIgAs-/0/1759241788615?e=1775088000&v=beta&t=pQXPd2xo9b3wXZkAN5dOMm4Eit-DuIrDM614QmPzPUY",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEngg47_xMSBw/feedshare-shrink_1280/B4DZma.1YfIgAs-/0/1759241788615?e=1775088000&v=beta&t=pQXPd2xo9b3wXZkAN5dOMm4Eit-DuIrDM614QmPzPUY",
+          "width": 1277,
+          "height": 715
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7378481555133935616",
+      "share_urn": null,
+      "ugcPost_urn": "7378481403694321665"
+    },
+    "full_urn": "urn:li:ugcPost:7378481403694321665",
+    "posted_at": {
+      "date": "2025-09-29 19:31:28",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1759167088302
+    },
+    "text": "מה מעניין את גברת כהן כשהיא מסתכלת על החלון שלה?\n\nמה בסוף משנה ללקוחות שלנו?\n\nזה רק אחד מהנושאים שאני ו- Chen Sina מדברים עליהם בפרק שעולה מחר.\n\nאם אתם רוצים לקבל אותו איך שהוא עולה, תשאירו תגובה ואדאג לשלוח לכם אותו!\n\n#נדלן #מעטפת #פודקאסט",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxaco-activity-7378481555133935616-ShkX?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 6,
+      "like": 6,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGncTC34RBOVg/mp4-720p-30fp-crf28/B4DZmWhvf1JYBk-/0/1759167083483?e=1773982800&v=beta&t=T36RCR5DwKknyExAPQhF_CQ96kERnAmNXtLNZxmll9g",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQGncTC34RBOVg/videocover-high/B4DZmWhvf1JYB8-/0/1759167076604?e=1773982800&v=beta&t=VrJG_o3Sh_ndyLSpr3gs4rigM_SyJlTw-myB3RQxWGM"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7378143611147812864",
+      "share_urn": null,
+      "ugcPost_urn": "7378143610166378496"
+    },
+    "full_urn": "urn:li:ugcPost:7378143610166378496",
+    "posted_at": {
+      "date": "2025-09-28 21:08:36",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1759086516177
+    },
+    "text": "למה כל הניו-יורקרים שאני פוגש שונאים את גורד השחקים הזה?\n\nאני עכשיו בניו יורק ואת קו הרקיע של מנהטן כובש המבנה החדש בתמונות (הבנייה עתידה להסתיים השנה) - 262 Fifth Avenue.\n\nזהו גורד שחקים \"סופר-סלנדר\" (דקיק מאוד) ביחס גובה/רוחב כמעט בלתי נתפס: 1:19.\n\nכמה נתונים טכניים:\n\n • גובה: 860 פיט (כ-262 מטר).\n • דירות: 26 יחידות יוקרה בלבד - כל קומה דירה שלמה, חלקן דופלקסים, בקצה אפילו קוואדרופלקס.\n • מערכת מבנית: ליבת שירותים בצד המערבי - פתרון שמאפשר חללי מגורים פתוחים ונוף רציף.\n • חזית: קיר מסך אלומיניום וזכוכית תלת-שכבתית, חלונות מהרצפה עד התקרה עם עיטור קשת מוזהבת בחלק העליון.\n • תכנון: משרד Meganom הרוסי - זהו הפרויקט הראשון שלהם בארה\"ב.\n • יזמות: האתר נרכש במקור ע\"י המיליארדר הישראלי-רוסי בוריס קוזנץ; כיום מוביל את הפרויקט Five Points Development LLC.\n\nולמרות ההנדסה המרשימה, הניו-יורקרים ממש לא מחבבים את הבניין כי המגדל חוסם את הנוף האייקוני של האמפייר סטייט בחלקים ענקיים מהעיר. \n\nולנו כאנשי מקצוע, זהו ניסוי קיצון ומאוד מעניין במעטפת ובמבנה דקיק, עם רמת הנדסה שדורשת פתרונות יצירתיים לכל פרט.\n\n#בניין #מעטפת #Architecture #SuperSlender #FacadeEngineering #NYC",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_achacwacpacpacv-acuacyacoadaadg-architecture-activity-7378143611147812864-mvHb?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 38,
+      "like": 36,
+      "support": 0,
+      "love": 0,
+      "insight": 2,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 5,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQG3oR94vOl3fQ/feedshare-shrink_2048_1536/B4DZmRugzWGwAw-/0/1759086513972?e=1775088000&v=beta&t=ii1UslgIi4RU9rNM4WM_flH3_0Kbst9ZYR4K9TyyGOI",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQG3oR94vOl3fQ/feedshare-shrink_2048_1536/B4DZmRugzWGwAw-/0/1759086513972?e=1775088000&v=beta&t=ii1UslgIi4RU9rNM4WM_flH3_0Kbst9ZYR4K9TyyGOI",
+          "width": 1004,
+          "height": 1477
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH1_kR-tty0eQ/feedshare-shrink_2048_1536/B4DZmRugziHYAw-/0/1759086513925?e=1775088000&v=beta&t=-FuQuhOG1LPDKR_wkY64dziHZ1SPfisHi_iyQsNjrZ4",
+          "width": 1004,
+          "height": 565
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFQnI2nAbAX0Q/feedshare-shrink_2048_1536/B4DZmRugziGgAw-/0/1759086513971?e=1775088000&v=beta&t=oiLES4h0nkUiIoAECQ2QVj5Lng9QZDd0Rc3SRSKe07U",
+          "width": 1004,
+          "height": 753
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFDZLBer8lMJA/feedshare-shrink_1280/B4DZmRugz0JQAs-/0/1759086514189?e=1775088000&v=beta&t=RTv-jnaZG8I-BKpoT_3hBhkMyy7IXTgLJ5KtvzPf3go",
+          "width": 1004,
+          "height": 753
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHZMOMf7PiNtg/feedshare-shrink_1280/B4DZmRugzrJIAs-/0/1759086513868?e=1775088000&v=beta&t=mumQutl2FoLCDQWnYUiqvj5iFeR35jQvBIjHY-mRtR0",
+          "width": 1004,
+          "height": 335
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEaPH0cYijE4w/feedshare-shrink_2048_1536/B4DZmRugzuG8Aw-/0/1759086514092?e=1775088000&v=beta&t=O8R_40z5FQdM5lNsPo75RoWGH4e3A5tYZBQdqtaPls4",
+          "width": 1004,
+          "height": 1434
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFHgAFCNOgizw/feedshare-shrink_2048_1536/B4DZmRugzXJUA4-/0/1759086514134?e=1775088000&v=beta&t=MlrNXVau3c_8tXcDxN7OPDdpDnqPBTMDWJb4EoV821s",
+          "width": 1004,
+          "height": 753
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7377391499447189504",
+      "share_urn": null,
+      "ugcPost_urn": "7377391498356568064"
+    },
+    "full_urn": "urn:li:ugcPost:7377391498356568064",
+    "posted_at": {
+      "date": "2025-09-26 19:19:58",
+      "relative": "5 months ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1758907198774
+    },
+    "text": "ג׳י פי מורגן - J.P. Morgan אחד מעמודי התווך והאנשים החשובים בהיסטוריה של ארה״ב, שהיה ממקימי ארה״ב - ממשיך גם היום ….\n\nבהמשך לפוסט הקודם, אני בניו יורק, אי אפשר להעביר את העוצמה שיש בניו בכללי ושאתה נמצא מול הבניין הזה בפרט.\n\nבמהלך הבנייה של הבניין נוצרו כ־8,000 משרות שעבדו ונתנו שירות כזה או אחר סביב האתר!\n \nמתחת לקרקע של חלק מהאתר עוברים מסילות רכבת שמובילות לתחנת Grand Central. זה הציב אתגר גדול לתכנן יסודות מבלי להשפיע על התשתיות הקיימות.\n\nלטעמי הוא הפך להיות הבניין האייקוני החדש של מנהטן החדש.\n\n#נדלן #JPMORGAN #מעטפת",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-jpmorgan-acuacyacoadaadg-activity-7377391499447189504-1ITO?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 35,
+      "like": 30,
+      "support": 0,
+      "love": 2,
+      "insight": 3,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 6,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEPsomw7JlIgg/feedshare-shrink_1280/B4DZmHCeEYG8As-/0/1758907197037?e=1775088000&v=beta&t=KbNZVTm-D7AmxeehNPU-o-u0S1iQz06ojjuJF8QfMeM",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEPsomw7JlIgg/feedshare-shrink_1280/B4DZmHCeEYG8As-/0/1758907197037?e=1775088000&v=beta&t=KbNZVTm-D7AmxeehNPU-o-u0S1iQz06ojjuJF8QfMeM",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEBSoxxZGBRCA/feedshare-shrink_1280/B4DZmHCeDJIcAs-/0/1758907196388?e=1775088000&v=beta&t=iKBrGaT6IiFSDbCDliCR-a4I7-MZ1TiAUHZScdHNvMI",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFaTnw8kWOxnw/feedshare-shrink_1280/B4DZmHCeD_GwAs-/0/1758907196933?e=1775088000&v=beta&t=OLK5ZIgTNcamQ2uVZV2V_w_uM5gO2RsUMH265fi19Go",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFOBavdL0DC_Q/feedshare-shrink_1280/B4DZmHCeD_GQAs-/0/1758907196745?e=1775088000&v=beta&t=QVw1h_skx7X2Z-JjZMNFOjCrRwGS0-RUpmifqvpgMYE",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGHCMksS6MqQQ/feedshare-shrink_1280/B4DZmHCeEHH4As-/0/1758907196806?e=1775088000&v=beta&t=v8L0tCPoWIk5oQXYr_FN3YaZpf0zkBs8Pp9ia6SmXTM",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFdh7Psm88eJw/feedshare-shrink_1280/B4DZmHCeDCHwAs-/0/1758907196352?e=1775088000&v=beta&t=KLfuJPBNGxZg3F7iMzJBnmLS23Ryj9wuv37ZN-eAxxA",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGNC1e2_0pdQA/feedshare-shrink_1280/B4DZmHCeD9JUAw-/0/1758907196605?e=1775088000&v=beta&t=FNkj8fw0igu9H0-9IUfY5cGOBosiWGg_yT7r_dPquY0",
+          "width": 1200,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7377036108473188352",
+      "share_urn": null,
+      "ugcPost_urn": "7377036107454066688"
+    },
+    "full_urn": "urn:li:ugcPost:7377036107454066688",
+    "posted_at": {
+      "date": "2025-09-25 19:47:46",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1758822466963
+    },
+    "text": "אחד הבניינים הכי יפים בעולם ורובכם לא מכירים אותו, אולי כי הוא נמצא בסין - \n\nמנגשי, יונאן / סין\n\nתכנון: AUBE CONCEPTION\n.\nהפרויקט המדהים הזה נמצא בסין על הגבול עם מינאמר, והוא הפרויקט התרבותי-תיירותי הראשון בעיר החדשה שהוקמה לגמרי מאפס שנקראת Happy Idyll New Town.\n\nקצת נתונים - \n\n- שטח כולל: 2,900 מ\"ר\n- קומות: 2 מעל הקרקע + 1 תת-קרקעית\n- שנים: תכנון 2020, השלמה 2022 (כמו שסינים יודעים)\n- פונקציה עיקרית: מרכז תערוכות תרבותי ותיירותי\n\nואי אפשר להתעלם מהמעטפת:\n\n-שילוב של זכוכית, עץ וחיפויי פח, זה מייצר כניסה של אור טבעי ומייצר שקיפות לצד חמימות חומרית.\n\n-לוחות חיפוי מפח אלומיניום מנוקבים בחזית משמשים כהצללה טבעית .\n\n- מערכת קורות פלדה אשר משמשים כשלד לקירות המסך, ולמעשה תמיכה לכל מערכת הזיגוג והמעטפת, מה שמאפשר מבנה פתוח ודינמי.\n\nוזה לא רק זה, גם התכנון ההנדסי מדהים:\n\n- הגג מורכב מיחידות יהלום משולבות, יוצר צורה מעוגלת המזכירה טווס הפורס את נוצותיו.\n\n- קירות הזכוכית השקופים עוטפים את השלד ומעניקים תחושת “ריחוף” במרחב הכפרי.\n\n- החזית האחורית מעוצבת כפאות יהלום, מנצנצת בזריחות ושקיעות.\n\n\nפתחי אוורור חשמליים משולבים במדרון הגג:\n\n ▪️ מנקזים מי גשמים בצורה חכמה\n\n ▪️ משחררים אוויר חם ועוזרים לקרר את הפנים\n\n\nשילוב אדריכלי שמפחית צריכת אנרגיה ותורם להתייעלות אנרגטית והפחתת פליטות\n\n\nצוותים וחברות מעורבות:\n\nמיקום: Mangshi, Dehong Prefecture, Yunnan Province\n\nיזם: Dehong Better Life Real Estate Co., Ltd.\n\nביצוע: China Railway Third Bureau Group Co., Ltd. Beijing International Engineering Branch.\n\nצוות תכנון: Chu Yijun (אדריכל מוביל), Cai Handan, Feng Detai, Yuan Cheng, Xu Ruihao\n\nתכנון פנים: @Haina Mingchuan Construction Engineering Co., Ltd.\n\nעיצוב נוף: ECOLAND Planning and Design (Beijing) Co., Ltd.\n\nתכנון תאורה: Jiangsu Jiuding New Material Co., Ltd .\n\nתכנון קירות מסך: SPES TECHNOLOGIES (Guangzhou) Co., Ltd.\n\nתכניות ביצוע: @Kunming Civil Architecture Design and Research Institute Co., Ltd.\n\n#נדלן #מעטפת #בניין",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-achacwacpacpacv-activity-7377036108473188352-4wJp?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 22,
+      "like": 20,
+      "support": 0,
+      "love": 2,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQE_bLkJjPBRpg/feedshare-shrink_2048_1536/B4DZmB_PLiH4Aw-/0/1758822463982?e=1775088000&v=beta&t=8CSgPXUkPoN17kaw3KyyWZk2_hpAuJzB1hDJX0rdXuU",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE_bLkJjPBRpg/feedshare-shrink_2048_1536/B4DZmB_PLiH4Aw-/0/1758822463982?e=1775088000&v=beta&t=8CSgPXUkPoN17kaw3KyyWZk2_hpAuJzB1hDJX0rdXuU",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE9FT-pk51SjA/feedshare-shrink_2048_1536/B4DZmB_PMhG8Aw-/0/1758822464163?e=1775088000&v=beta&t=ybZRYnkyifJ3nj4n35AFu7YFU6uJDGZXtKQdAwqbMtY",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGI_CVRGyJVsg/feedshare-shrink_1280/B4DZmB_PNDJAAs-/0/1758822464382?e=1775088000&v=beta&t=a_ys40T9NhoIEYQwnQ2f1od-wH2qNLBmHCGOkJ9EwQg",
+          "width": 960,
+          "height": 679
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHqgd-Jix7U_w/feedshare-shrink_2048_1536/B4DZmB_PMXHwAw-/0/1758822464282?e=1775088000&v=beta&t=WqRiZgggS1VANhYZsp3kgm8FrFLiJdc8bDSc0LxOXbE",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGa4b0Psrtmow/feedshare-shrink_2048_1536/B4DZmB_PMOHsAw-/0/1758822464036?e=1775088000&v=beta&t=QmhswSHWtHe4nPZQOm5kYgJB9LyMw-efHRiduC2UQJA",
+          "width": 960,
+          "height": 591
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQExdNuR0Vz31A/feedshare-shrink_2048_1536/B4DZmB_PMZHYA0-/0/1758822464653?e=1775088000&v=beta&t=_YSgB-_5pIxHEyVnm6kIMikIYeiCm4Rq5mlIaRjBFWk",
+          "width": 960,
+          "height": 679
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGbAjL6YSvEgw/feedshare-shrink_2048_1536/B4DZmB_PMbGgAw-/0/1758822463989?e=1775088000&v=beta&t=PS8gSYbvktty1QSY-EanAKt3BVKZ2RcitTIkB8-N_hM",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEzK0QZzuYnOw/feedshare-shrink_2048_1536/B4DZmB_PMgHwAw-/0/1758822464390?e=1775088000&v=beta&t=CHenKAPKuCcu8XNbMaeWUO2akz1Az-Rib39zWyhDFfU",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEq3t5hdyKaSA/feedshare-shrink_1280/B4DZmB_PMjJcAw-/0/1758822463429?e=1775088000&v=beta&t=s4xuH8vEqWqFJVmc9IvoR4YtKGBDp-wm6ZCTZ_Es13w",
+          "width": 960,
+          "height": 451
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7376684653748924417",
+      "share_urn": null,
+      "ugcPost_urn": "7376684652331175937"
+    },
+    "full_urn": "urn:li:ugcPost:7376684652331175937",
+    "posted_at": {
+      "date": "2025-09-24 20:31:13",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1758738673627
+    },
+    "text": "בפרק שעולה בשבוע הבא אני מארח את Chen Sina  ואתם ממש לא רוצים לפספס.\n\nחן הוא חלק מחברת S.Eldad Ltd שאותה הקים אבא שלו לפני 40 שנה ומתמחה בפתרונות פרזול אלומיניום. \n\nהייתה לנו שיחה מאוד מסקרנת ורלוונטית לכל מי שבענף.\n\n אם אתם רוצים לקבל את הפרק המלא כשהוא עולה, תשאירו תגובה ואדאג לשלוח לכם! \n\n #נדלן #מעטפת #פודקאסט",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxaco-activity-7376684653748924417-oKkM?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 6,
+      "like": 6,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 1
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHdV6-C8t75nQ/mp4-720p-30fp-crf28/B4DZl8_NDtGsBk-/0/1758738606188?e=1773982800&v=beta&t=5KOF25hvv8OZyLXTvTbWkWO5Ez5xYETBsw0V-hhY2xk",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQHdV6-C8t75nQ/videocover-high/B4DZl8_NDtGsB8-/0/1758738602411?e=1773982800&v=beta&t=rffvdWwFYMecPUbVqA1JpeeDPyfKXA-tumhMKDmFPow"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7375589651467714560",
+      "share_urn": null,
+      "ugcPost_urn": "7375472678931079168"
+    },
+    "full_urn": "urn:li:ugcPost:7375472678931079168",
+    "posted_at": {
+      "date": "2025-09-21 20:00:04",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1758477604739
+    },
+    "text": "זה מוקד העלייה לרגל שאסור לפספס שנגחאי!\n\nמרכז The Bund Finance Center בשנגחאי הוא דוגמה קלאסית איך מעטפת חדשנית מייצרת חוויה אדריכלית:\n\n+ מיקום וגודל: הפרויקט משתרע על שטח של כ-420,000 מ\"ר, כולל משרדים, מסחר, תרבות ומלונאות.\n\n+ אדריכלים: Foster + Partners ו- Heatherwick Studio.\n\n+ מספר מבנים: 8 בניינים בני 4-15 קומות, מחוברים ביניהם ע\"י רחובות וגשרים מקורים.\n\n+ החזית הדינמית: החזית המפורסמת ביותר היא ״המבנה התרבותי״ - עם מערכת של 3 שכבות נעות של צינורות אלומיניום חלולים באורך של כ-6-18 מטר, המסודרים כמו חרוזים על מסילות.\n\n+ מנגנון תנועה: כל שכבה מחוברת למסילה ומסתובבת בצורה עצמאית וכך נוצרת מעטפת שמשתנה לאורך היום ומבקרת את כניסת האור והצללה פנימית.\n\n+ משקל החזית: כל שכבה שוקלת מאות טונות, ובכל זאת המערכת מצליחה לנוע בצורה חלקה ושקטה הודות למנגנון הנדסי מדויק.\n\n+ חומרים: שילוב של אלומיניום, פלדה וזכוכית ברמה גבוהה, עם עמידות לאורך זמן מול אקלים לח בסמוך לים.\n\n+ עקרונות תכנון: שילוב בין חזות מודרנית לאסתטיקה סינית מסורתית (החזית הנעה מזכירה מסך במה סיני עתיק).\n\nמאז שנגמרה הבנייה שלו ב2017 זה אחד המבנים המפורסמים ביותר בשנגחאי. תיירים מכל העולם מגיעים לראות אותו. הדינמיות של המעטפת גורמת למבנה להראות אחרת בכל שעה ביום ומגבירה עוד יותר את הסקרנות של הקהל. \n\nהתכנון והבנייה של הבניין אומנם לקחו שמונה שנים, אבל בעיניי התוצאה לגמרי מוכיחה שעיצוב חכם יחד עם חומרי גלם מדויקים יכולים להפוך מעטפת של בניין לאומנות של ממש, כזו שגורמת לכל עובר אורח לעצור ולהסתכל. \n\n#נדלן #מעטפת #סין",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-acxacpacv-activity-7375589651467714560-6fok?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 36,
+      "like": 33,
+      "support": 0,
+      "love": 2,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 1,
+      "comments": 5,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQFF84D-OLB3ag/mp4-720p-30fp-crf28/B4DZlrxUp8G8Bk-/0/1758449719766?e=1773982800&v=beta&t=9sw4yfcfBDj8AbolbkrY5PtDsvo0VUYXLJnM-dD6rIA",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQFF84D-OLB3ag/videocover-high/B4DZlrxUp8G8B8-/0/1758449719165?e=1773982800&v=beta&t=uqhtjkfjRBRy-DfvJy5i3N_djUih49WMcLK0kEBZJ5c"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7374507125235998720",
+      "share_urn": null,
+      "ugcPost_urn": "7374507102439903232"
+    },
+    "full_urn": "urn:li:ugcPost:7374507102439903232",
+    "posted_at": {
+      "date": "2025-09-18 20:18:30",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1758219510373
+    },
+    "text": "״בא המנהל עבודה ואומר לי - אל תצלם פה!״ \n\nזה מה שמספר Vladislav Kazachkov בפרק שלנו, ולשמחתי זה משתנה בשטח. \n\nמוזמנים להאזין לפרק המלא בקישור בתגובה הראשונה!\n\n#נדלן #מעטפת #פודקאסט",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxaco-activity-7374507125235998720-aiMx?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 9,
+      "like": 8,
+      "support": 0,
+      "love": 0,
+      "insight": 1,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 1
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHMwqXl88YUsg/mp4-720p-30fp-crf28/B4DZleDHBrGQBo-/0/1758219505974?e=1773982800&v=beta&t=DIvjoNZmjwtb2PWh6itrUYUsECPNWA2CUHOYitTvJSY",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQHMwqXl88YUsg/videocover-high/B4DZleDHBrGQCA-/0/1758219504933?e=1773982800&v=beta&t=_Cr3mYZ3UeLCRiNYKy7WeYG2Au6_lc98SovDf8ttKDY"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7374139574689632256",
+      "share_urn": null,
+      "ugcPost_urn": "7374139574069039104"
+    },
+    "full_urn": "urn:li:ugcPost:7374139574069039104",
+    "posted_at": {
+      "date": "2025-09-17 19:57:59",
+      "relative": "5 months ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1758131879494
+    },
+    "text": "בחירת חיפויים לא נכונה זו חוסר מקצועיות שמסכנת חיים.\n\nהמון מבנים בארץ בוצעו ככה, וזו חוסר אחריות.",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%94%D7%9B%D7%A9%D7%9C-%D7%97%D7%96%D7%99%D7%AA%D7%95%D7%AA-%D7%A2%D7%9D-%D7%97%D7%99%D7%A4%D7%95%D7%99-%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94-%D7%9E%D7%91%D7%A0%D7%94-activity-7374139574689632256-GwsR?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "quote",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 8,
+      "like": 8,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "reshared_post": {
+      "urn": {
+        "activity_urn": "7373666970182762496",
+        "share_urn": null,
+        "ugcPost_urn": "7373666969251733504"
+      },
+      "posted_at": {
+        "date": "2025-09-16 12:40:01",
+        "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+        "timestamp": 1758019201799
+      },
+      "text": "הנדסת הכשל - חזיתות עם חיפוי קרמיקה\n\nמבנה מגורים במרכז הארץ\n\nמקרה קשה של התנתקות אריחי חיפוי החזיתות הנכס, החיפוי בוצע בשיטת הדבקה מלאה, ניראה כי האריחים לא יושמו בצורה מקצועית וישנה התנתקות מערכתית של האריחים באזורים רבים \n\nנכון לעכשיו אין שום הגנה מנפילת אריחים, השבילים ו הרחבה מתחת לאזורים בהם נפלו אריחים אינם מגודרים ו או חסומים דבר שמסכן את משתמשי הנכס \n\nמחדל רציני והסכנה ממשית !!!\n\nלא ברור איך ועד הנכס מרשה לדבר כזה להתקיים, סכנת חיים ממשית !!!",
+      "url": "https://www.linkedin.com/posts/tsur-shaham-6744ab69_%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%94%D7%9B%D7%A9%D7%9C-%D7%97%D7%96%D7%99%D7%AA%D7%95%D7%AA-%D7%A2%D7%9D-%D7%97%D7%99%D7%A4%D7%95%D7%99-%D7%A7%D7%A8%D7%9E%D7%99%D7%A7%D7%94-%D7%9E%D7%91%D7%A0%D7%94-activity-7373666970182762496-WkVu?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+      "post_type": "regular",
+      "author": {
+        "first_name": "Tsur",
+        "last_name": "Shaham",
+        "headline": "Civil Engineering, physics, chemistry, geology, biology, at Temple Group - professional services",
+        "username": "tsur-shaham-6744ab69",
+        "profile_url": "https://www.linkedin.com/in/tsur-shaham-6744ab69?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA59N_gBSCYLhRZL3U4t_3DD7IMPuGkDDdY",
+        "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEWokOwWQ5Tzg/profile-displayphoto-crop_800_800/B4DZwp3FklJIAI-/0/1770228834386?e=1775088000&v=beta&t=w2WcLE6Ulg_ZCeQVFAaLso21RBrWw8yVQCnNugaJ0uY"
+      },
+      "stats": {
+        "total_reactions": 0,
+        "like": 0,
+        "support": 0,
+        "love": 0,
+        "insight": 0,
+        "celebrate": 0,
+        "funny": 0,
+        "comments": 0,
+        "reposts": 0
+      },
+      "media": {
+        "type": "images",
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGJfz2m2XlLDg/feedshare-shrink_1280/B4DZlSG_3mJMAs-/0/1758019198408?e=1775088000&v=beta&t=GOw8PWiu9e7QH5DWXIBluIF7tEVxWEVYRDioQOtahsk",
+        "images": [
+          {
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQGJfz2m2XlLDg/feedshare-shrink_1280/B4DZlSG_3mJMAs-/0/1758019198408?e=1775088000&v=beta&t=GOw8PWiu9e7QH5DWXIBluIF7tEVxWEVYRDioQOtahsk",
+            "width": 1280,
+            "height": 1706
+          },
+          {
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQGxDSVh6mnobA/feedshare-shrink_1280/B4DZlSG_2uIEAs-/0/1758019194234?e=1775088000&v=beta&t=GaldjPjzvfm9qw5nidAKxzfCnBDz0n5WDaQWfHsDBZE",
+            "width": 1280,
+            "height": 1615
+          },
+          {
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQFIqtiMZb8w9w/feedshare-shrink_2048_1536/B4DZlSG_6JG8Aw-/0/1758019195743?e=1775088000&v=beta&t=-_K94OTSkZajZ15Klwf3Ribr7wsnMnVcRqBeSBXF_8w",
+            "width": 1570,
+            "height": 1536
+          },
+          {
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQHqnPn1sGzitg/feedshare-shrink_1280/B4DZlSG__qIcAw-/0/1758019199608?e=1775088000&v=beta&t=jUUYMjMObnJzpthTl5mqQsJxJqCq0lITp8u-WNBdRSE",
+            "width": 1280,
+            "height": 1625
+          },
+          {
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQEEYmgWtX-JmQ/feedshare-shrink_2048_1536/B4DZlSG_3QJkAw-/0/1758019192974?e=1775088000&v=beta&t=HAxbO_hMcp3NgWtg6G-ef36wN3j8VlNku0fDwXsWaWI",
+            "width": 1024,
+            "height": 1150
+          }
+        ]
+      }
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7373764114558509057",
+      "share_urn": null,
+      "ugcPost_urn": "7373764113149272064"
+    },
+    "full_urn": "urn:li:ugcPost:7373764113149272064",
+    "posted_at": {
+      "date": "2025-09-16 19:06:02",
+      "relative": "5 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1758042362823
+    },
+    "text": "הפרק המלא עם Vladislav Kazachkov באוויר!\n\nמוזמנים להאזין בספוטייפי או לצפות ביוטיוב בתגובה הראשונה\n\n#נדלן #מעטפת #פודקאסט",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxaco-activity-7373764114558509057-Weo0?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 10,
+      "like": 9,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 3,
+      "reposts": 1
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEJB-_o9nG0rg/mp4-720p-30fp-crf28/B4DZlS.QVuIYBk-/0/1758033699703?e=1773982800&v=beta&t=ysMKPjKCDLkLc5KUWdZfRytTTqA_dQ10uHKCsayMYOc",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQEJB-_o9nG0rg/videocover-high/B4DZlS.QVuIYB8-/0/1758033694958?e=1773982800&v=beta&t=tWL2EcDEC2l6BAeAwJ-IFAOrdhZlJHJ08MOwGxIeAKM"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7373037055368396800",
+      "share_urn": null,
+      "ugcPost_urn": "7373037022116118529"
+    },
+    "full_urn": "urn:li:ugcPost:7373037022116118529",
+    "posted_at": {
+      "date": "2025-09-14 18:56:58",
+      "relative": "5 months ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1757869018404
+    },
+    "text": "הפעם מגדל יפייפה מישראל, מי שעובר היום בצומת אבן גבירול-ז'בוטינסקי לא יכול לפספס את המגדל שעולה שם לשמיים - Infinity Tower של Hagag Group. בביצוע מעטפת של דבי אלומיניום וקבלן ראשי קבוצת Electra\n\nמדובר באחד המגדלים המורכבים והמרשימים שנבנים היום בישראל:\n - 51 קומות\n\n- כ-180 מטר גובה\n\n- 273 דירות מגורים\n\n- מבנה בוטיק נוסף של 6 קומות\n\n- תכנון אדריכלי: Moshe Zur\n\n\nבפרויקט הזה אנחנו מלווים את שלב המעטפת בפיקוח עליון  - שלב קריטי שמכריע איך הבניין ייראה ואיך יתפקד בעשרות השנים הבאות.\n\nהביצוע מתבצע ע״י דבי אלומיניום - גוף ביצוע חזק עם יכולות מוכחות בפרויקטים מורכבים בקנה מידה עולמי.\n\nאני רוצה לפרגן כאן ל- Elad Lazin, מנכ״ל דבי, שמוביל את התהליך בשטח בצורה מקצועית יחד עם הצוות של דבי, ול-Ram Debi, הבעלים, שמוכיחים פעם אחר פעם שאפשר להרים בישראל פרויקטים בסדר גודל כזה.\n\nוכמובן -👏 שאפו לקבוצת חג'ג' על יוזמה ועקביות בהקמת מגה פרויקטים שמגדירים מחדש את קו הרקיע של תל אביב.\n\nזו דוגמה מצוינת איך תכנון מדויק, פתרונות נכונים וביצוע מושלם מתחברים יחד למגדל אחד יוצא דופן.\n\n#נדלן #מעטפת #FacadeEngineering #InfinityTower #Hagag #DebiAluminum #TelAviv",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-facadeengineering-activity-7373037055368396800-QC0L?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 31,
+      "like": 30,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEQMM3vsVACCQ/mp4-720p-30fp-crf28/B4DZlJKGzEIEBk-/0/1757869017018?e=1773982800&v=beta&t=TRHXTJaKLP5lby8UbWtOhvkeoEzTDFpX32cyurbYCjo",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQEQMM3vsVACCQ/videocover-high/B4DZlJKGzEIEB8-/0/1757869013687?e=1773982800&v=beta&t=OrxmAVj9h52kwyxVns_AjP_qWxHnhm1r_o16cxl_VSk"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7372298892849266688",
+      "share_urn": "7372298891314073600",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7372298892849266688",
+    "posted_at": {
+      "date": "2025-09-12 18:03:46",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1757693026745
+    },
+    "text": "איזה פרק עולה שבוע הבא 🔥 \n\nהאורח שלי הוא Vladislav Kazachkov, שעשה קריירה ארוכה ב- Tidhar group | קבוצת תדהר מהשטח ועד תפקיד מהנדס ראשי והיום הוא מהנדס ראשי ב- Acro Nadlan | אקרו נדל\"ן\n\nדיברנו על:\n• עתיד תעשיית המעטפת ואיך ai טורף את הקלפים\n• ⁠למה קריטי להיות בשטח לפני שעוברים ליזמות \n• ⁠מה ההתפתחויות שאנחנו רואים כבר היום בשטח במעטפת הבניין\n• ⁠איך מייצרים מיינדסט של הצלחה בכל מקום שאתם נוגעים בו \n• ⁠ולאן הולך עולם המעטפת שהולך ונהיה מתוחכם יותר ויותר!\n\nאם אתם רוצים לקבל את הפרק איך שהוא עולה, תשאירו תגובה ואשלח לכם בשבוע הבא!",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%90%D7%99%D7%96%D7%94-%D7%A4%D7%A8%D7%A7-%D7%A2%D7%95%D7%9C%D7%94-%D7%A9%D7%91%D7%95%D7%A2-%D7%94%D7%91%D7%90-%D7%94%D7%90%D7%95%D7%A8%D7%97-%D7%A9%D7%9C%D7%99-%D7%94%D7%95%D7%90-activity-7372298892849266688-ajSt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 15,
+      "like": 15,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 5,
+      "reposts": 1
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQG2_A4q17Z8Gg/feedshare-shrink_2048_1536/B4DZk.qxstIYA0-/0/1757693025869?e=1775088000&v=beta&t=xxaACo7LbYt9_HsCo304H0vk3TW90OA0H6u0GZncSQc",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQG2_A4q17Z8Gg/feedshare-shrink_2048_1536/B4DZk.qxstIYA0-/0/1757693025869?e=1775088000&v=beta&t=xxaACo7LbYt9_HsCo304H0vk3TW90OA0H6u0GZncSQc",
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7371954780522438656",
+      "share_urn": null,
+      "ugcPost_urn": "7371954743511863296"
+    },
+    "full_urn": "urn:li:ugcPost:7371954743511863296",
+    "posted_at": {
+      "date": "2025-09-11 19:16:23",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1757610983973
+    },
+    "text": "התמדה. התמדה. התמדה.\nאין קיצורי דרך. יש עבודה קשה - בלי ויתורים.\n\nבסרטון, ג’נסן הואנג, מנכ״ל NVIDIA. הוא עובד כל יום, כל שעה. גם כשהוא יושב בקולנוע - הראש שלו בעבודה. למה? כי זה החיים שלו.\n\nאני מבין אותו לגמרי.\nככה זה גם אצלי :)\n\nבסוף, זה ההבדל בין מי שמצליח למי שלא. להתמיד, גם כשעייף, גם כשאין כוח, גם כשכולם מסביב אומרים ״עזוב, זה לא ילך״.\n\nוזה מה שמביא את התוצאה.\n\n#עסקים #נדלן #מעטפת",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acyacxaddacpact-acwacjacsacv-acuacyacoadaadg-activity-7371954780522438656-bQi7?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 1,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQFvxlqVznLzjQ/mp4-720p-30fp-crf28/B4DZk5xx43IgB0-/0/1757610979729?e=1773982800&v=beta&t=wJcLhX6OASQ6ziLd-oCB7J_BbEWSLmH-WcH5tWOSX60",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQFvxlqVznLzjQ/videocover-high/B4DZk5xx43IgCM-/0/1757610978215?e=1773982800&v=beta&t=eOHSu8tP86AjlpWkDXYo5W-AGe9qWqbhgHE5TyDmo5U"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7371589750782144512",
+      "share_urn": "7371589749544927233",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7371589750782144512",
+    "posted_at": {
+      "date": "2025-09-10 19:05:54",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1757523954101
+    },
+    "text": "הייתה דרישה שהפודקאסט שלי יעלה גם בספוטיפיי, והחל מהיום אפשר להאזין שם לכל הפרקים שכבר עלו!\n\nאז אם פספסתם את הפרקים שכבר עלו, והפרק האחרון עם Shahar Dekalo, מוזמנים להאזין דרך ספוטיפיי בקישור בתגובה הראשונה!",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%94%D7%99%D7%99%D7%AA%D7%94-%D7%93%D7%A8%D7%99%D7%A9%D7%94-%D7%A9%D7%94%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%9C%D7%99-%D7%99%D7%A2%D7%9C%D7%94-%D7%92%D7%9D-%D7%91%D7%A1%D7%A4%D7%95%D7%98%D7%99%D7%A4%D7%99%D7%99-activity-7371589750782144512-Do6v?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 7,
+      "like": 7,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQG34DXJIFUerg/feedshare-shrink_2048_1536/B4DZk0l0JjIgA0-/0/1757523953509?e=1775088000&v=beta&t=zCjwzkS3zvViPg72qWo7QIeVCSNyqjvfI54f7rjgRjo",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQG34DXJIFUerg/feedshare-shrink_2048_1536/B4DZk0l0JjIgA0-/0/1757523953509?e=1775088000&v=beta&t=zCjwzkS3zvViPg72qWo7QIeVCSNyqjvfI54f7rjgRjo",
+          "width": 1912,
+          "height": 1219
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7371238168227995648",
+      "share_urn": null,
+      "ugcPost_urn": "7371238166940454912"
+    },
+    "full_urn": "urn:li:ugcPost:7371238166940454912",
+    "posted_at": {
+      "date": "2025-09-09 19:48:50",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1757440130288
+    },
+    "text": "בניין הספירלה מטיוואן - Tao Zhu Yin Yuan\n\nהפרויקט שתוכנן על ידי האדריכל Vincent Callebaut Architectures, Paris ונבנה בין השנים 2013-2018 תופס את העין גם בצורה המיוחדת וגם בחזית \n\nתחשבו על המגדלים של כיכר המדינה של Alumeshet והיופי שהם יצרו רק מסובך יותר, נועז יותר ובעיקר יררררוק יותר !\nקצת נתונים טכניים\n\n- גובה: 93.2 מטרים\n\n- קומות: 21 מעל הקרקע + 4 תת-קרקעיות\n\n- 42,000 מטר של מעטפת וקירות מסך\n\n- סיבוב: כל קומה מסתובבת 4.5° סביב הליבה, מה שיוצר סיבוב מלא של 90° בין קומת הקרקע לגג\n\n- צמחייה: כ-23,000 עצים ושיחים על המרפסות והחזיתות, שקול ליער קטן!\n\n- מעטפת: חזית זכוכית כפולה, עם ביצועים תרמיים גבוהים ואוורור טבעי\nהאדריכלות הספירלית שואבת השראה מצורת ה DNA. כל שתי קומות מסתובבות מעט סביב הליבה המרכזית, עד שהמגדל כולו מתפתל ב-90 מעלות ומייצרת אלפי מטרים רבועים של מרפסות ירוקות, עם 23,000 עצים וצמחים שסופגים כ־130 טון פחמן בשנה, ויוצרים כיסוי ירוק של 246% פי חמישה מהתקן המקומי שמעניקים למבנה את תקן LEED.\n\nכל דייר מקבל גינה תלויה של 165 מ\"ר, 14 עצים בכל קומה, ונוף פנורמי של 270 מעלות. \n\nגם מבחינה הנדסית, מדובר במבנה יוצא דופן: ליבה מרכזית עם התפצלויות למרפסות, מה שמאפשר לבניין לעמוד ברעידת אדמה בעוצמה מקסימלית של 7 בסולם ריכטר הרבה מעבר לדרישות התקן המקומי.\n\nהפרויקט זכה להכרה בינלאומית והופיע ברשימות של ״הבניינים החדשניים בעולם״, ואף זכה בפרסי עיצוב על שילוב יוצא דופן בין קיימות לאסתטיקה.\n\nהייתם גרים שם?\n\n\nמבצעים - \nINTERNATIONAL ARCHITECT: Vincent Callebaut Architectures, Paris\nCLIENT: BES ENGINEERING SARL , Taipei\nCONTRACTOR: Taiwan Kumagai Co, Ltd\nCONTRACT LOCATION: XinYin District, Taipei City, Taiwan\nSURFACE AREA: 42.000 m²\nDELIVERY: 2024\nGREEN CERTIFICATION: U.S. Green Building Council, LEED Platinum + Low Carbon Building Alliance, Diamond Level\nLOCAL ARCHITECT: LKP Design, Taipei\nSTRUCTURAL ENGINEER: King-Le Chang & Associates, Taipei",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%91%D7%A0%D7%99%D7%99%D7%9F-%D7%94%D7%A1%D7%A4%D7%99%D7%A8%D7%9C%D7%94-%D7%9E%D7%98%D7%99%D7%95%D7%95%D7%90%D7%9F-tao-zhu-yin-yuan-activity-7371238168227995648-duXE?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 42,
+      "like": 41,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 4,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQF3j-2BqWhsNw/feedshare-shrink_800/B4DZkvmC_mGkAg-/0/1757440127709?e=1775088000&v=beta&t=FHOTxHbp0hPtZYhdVsOwFTbUsHbi7i0nGx4JAVzEi0M",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQF3j-2BqWhsNw/feedshare-shrink_800/B4DZkvmC_mGkAg-/0/1757440127709?e=1775088000&v=beta&t=FHOTxHbp0hPtZYhdVsOwFTbUsHbi7i0nGx4JAVzEi0M",
+          "width": 528,
+          "height": 644
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEQNMZm0o3qHw/feedshare-shrink_2048_1536/B4DZkvmDANGsAw-/0/1757440127565?e=1775088000&v=beta&t=clwu30GtzpiLzyMLyuuyrIACga5KzAE9f7dIHIUipvo",
+          "width": 750,
+          "height": 563
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE9IGlaaVFybg/feedshare-shrink_2048_1536/B4DZkvmC_pIcAw-/0/1757440127696?e=1775088000&v=beta&t=xK-h-B6c9zinZP4vWoenQ0bW7X_6a5PxVfFcanyz0nM",
+          "width": 1344,
+          "height": 756
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEfNQUEViKj7Q/feedshare-shrink_2048_1536/B4DZkvmC_VIcAw-/0/1757440128286?e=1775088000&v=beta&t=JYcIi6H567MKCm41vgRaknshhFMVtw_6eeTTMzytdHA",
+          "width": 1785,
+          "height": 1536
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGe6SNN9vjBbg/feedshare-shrink_2048_1536/B4DZkvmC_vJAAw-/0/1757440127488?e=1775088000&v=beta&t=kQao-xBPhnnnVjJePkChQPdZ61pFvLpU3ZMu9n4r51M",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7370493043801661440",
+      "share_urn": null,
+      "ugcPost_urn": "7370493015615893504"
+    },
+    "full_urn": "urn:li:ugcPost:7370493015615893504",
+    "posted_at": {
+      "date": "2025-09-07 18:27:58",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1757262478781
+    },
+    "text": "למה הכל מגיע לארץ 15 שנים אחרי אירופה וארה״ב? \n\nלצפייה בפרק המלא עם Shahar Dekalo  בתגובה הראשונה #נדלן #מעטפת #בניין",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-achacwacpacpacv-activity-7370493043801661440-lbKU?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 5,
+      "like": 5,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQE7UbGR0srvRA/mp4-720p-30fp-crf28/B4DZklAT0JJMBw-/0/1757262474854?e=1773982800&v=beta&t=nkWHMFQLh1qJDREDp7hehzQfneUBS6B5vibse3ehZM4",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQE7UbGR0srvRA/videocover-high/B4DZklAT0JJMCI-/0/1757262472583?e=1773982800&v=beta&t=pmH03wpjrzS1hMiFXOW0dO_SBB7BbsPKMuMeQxRg0x8"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7369413948820832257",
+      "share_urn": null,
+      "ugcPost_urn": "7368593287663730688"
+    },
+    "full_urn": "urn:li:ugcPost:7368593287663730688",
+    "posted_at": {
+      "date": "2025-09-04 19:00:02",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1757005202489
+    },
+    "text": "אחד הבניינים האייקוניים שמוכר בשם קוד ״בניין עם הסולמות״ בבת ים\n\nקונסטרוקציית פלדה מחופה בחיפויי יבש.\n\nאבל לא על היופי אני רוצה לדבר כאן, אלא על פרקטיקה (Tsur Shaham מוזמן להוסיף): \n\nאלא על הנראות המזעזעת של החזית וההבדל שרואים ממש אחד על גבי השני בין שיטת ברנוביץ׳ לבין חיפוי בתלייה יבשה\n\nזה כאילו המתכנן רצה לעשות השוואה ביניהם איך הם יראו בעוד כמה שנים, ותראו את התוצאה - \n\nמצד אחד האבן שבתחילת הביצוע הייתה לבנה ויפה, והיום כעבור מספר שנים (כעשור נראה לי)\n\nמצד שני חיפויי בונד או פח אלומיניום 2 מ״מ ששורדים את מבחן הזמן ועדיין נראים מעולה!\n\nבלי ״אולי״ - חד משמעית! הבניין מדגים איך חיפויים בתלייה יבשה מחומרים נכונים וחכמים תמיד יהיו פתרון טוב יותר בהשוואה לאבן טבעית בסביבה עם לחות גבוהה, מליחות גבוהה ובטח קרוב לים.\n\nחברים, חומר איכותי נכון, מספקים טובים מתנהג טוב יותר בסביבה לחה, ימית, מלוחה מאשר אבן טבעית.\n\nמתי זה יהפוך לסטנדרט?\n\nחברים, חומר איכותי נכון, מספקים טובים מתנהג טוב יותר בסביבה לחה, ימית, מלוחה מאשר אבן טבעית.\n\nמתי זה יהפוך לסטנדרט?\n\n#מעטפת #נדלן #מישורהחוף",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadg-acwacjacsacv-acuacpadfacladeackacnaclacz-activity-7369413948820832257-wsOL?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 14,
+      "like": 14,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 4,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQE7NtgznvJNXQ/feedshare-shrink_1280/B4DZkKAiszIYAw-/0/1756809539705?e=1775088000&v=beta&t=VKZAvQtx4DYNybM1VyHc_gyQWriU_3f57jSaMXS3P-c",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE7NtgznvJNXQ/feedshare-shrink_1280/B4DZkKAiszIYAw-/0/1756809539705?e=1775088000&v=beta&t=VKZAvQtx4DYNybM1VyHc_gyQWriU_3f57jSaMXS3P-c",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGNmsNtVDxw6Q/feedshare-shrink_1280/B4DZkKAitcHsBc-/0/1756809539615?e=1775088000&v=beta&t=Eb3yGOCmvzRTte2XopK129fIe3XBGZxvI28tvGvQBFg",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFzuq97AEtXRg/feedshare-shrink_1280/B4DZkKAiswIcAs-/0/1756809539750?e=1775088000&v=beta&t=-3je4lzqa4cT4UF5eMLWUttp1SIXRY6hsbP0CyG50II",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGXsuEHwcxueQ/feedshare-shrink_1280/B4DZkKAitjIgAw-/0/1756809539679?e=1775088000&v=beta&t=s6US1GUtt5x7Kg-lYuKBNrS2cLi9qrZg64x7UD_ZwkQ",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFKCT6vA8vBUQ/feedshare-shrink_1280/B4DZkKAis3H0As-/0/1756809539662?e=1775088000&v=beta&t=HsGjkxlkkHESXRslc8L5TEQ-YJnsW4bd8so_LhsilCY",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFGrjHzil--eg/feedshare-shrink_1280/B4DZkKAisGHsAs-/0/1756809539495?e=1775088000&v=beta&t=EHkDjbPxi29O4C0QK9CCtw0SK1DHCFJhIST7Mr6HETk",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGWQqGOdDsXKw/feedshare-shrink_1280/B4DZkKAitxIgAw-/0/1756809539441?e=1775088000&v=beta&t=nquKDSzBZn7iZiKzlpL12_GqaxbUnBPOrGyGScNCF9s",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQF3R3MdPVyJAw/feedshare-shrink_1280/B4DZkKAitoIcA0-/0/1756809539636?e=1775088000&v=beta&t=6NwlWTTErv93awA3pZoDj6pszuI6HJAip191S00ezrw",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGcJUXsFYMsaA/feedshare-shrink_1280/B4DZkKAismHwA0-/0/1756809539654?e=1775088000&v=beta&t=NjtqGDKGyI3NXKhOuXtz2-jOXwooqLUjBL8UIXUYEMs",
+          "width": 1200,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7368676872819240962",
+      "share_urn": "7368676871607160833",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7368676872819240962",
+    "posted_at": {
+      "date": "2025-09-02 18:11:09",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1756829469876
+    },
+    "text": "הפרק עם Shahar Dekalo באוויר! כל מי שעוסק במעטפת בניין, זה פרק חובה.\n\nמוזמנים לצפות ולהאזין לפרק בתגובה הראשונה!\n\n#נדלן #מעטפת #פודקאסט",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxaco-activity-7368676872819240962-rNsu?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 12,
+      "like": 11,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 1,
+      "funny": 0,
+      "comments": 3,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEutmsfBEsONA/feedshare-shrink_2048_1536/B4DZkJvX3zGkAw-/0/1756805038723?e=1775088000&v=beta&t=iB8zGpAj16zFytsoNy7y5otCoJEyvGxlKf8mktaTEV0",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEutmsfBEsONA/feedshare-shrink_2048_1536/B4DZkJvX3zGkAw-/0/1756805038723?e=1775088000&v=beta&t=iB8zGpAj16zFytsoNy7y5otCoJEyvGxlKf8mktaTEV0",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7368326779448569859",
+      "share_urn": null,
+      "ugcPost_urn": "7368273564208193538"
+    },
+    "full_urn": "urn:li:ugcPost:7368273564208193538",
+    "posted_at": {
+      "date": "2025-09-01 19:00:01",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1756746001112
+    },
+    "text": "טיזר קטן לקראת הפרק עם Shahar Dekalo שעולה מחר! \n\nובחרנו לגעת בנושא שכל כך קל לשים בצד: חווית הלקוח. \n\nכל יזם צריך לשים בראש את חווית הלקוח כשהוא מתכנן ובונה בניין.\n\nבסוף מישהו חי בבניין הזה וחייבים לקחת אותו בחשבון.\n\nהפרק המלא עולה מחר, אם אתם רוצים אותו תשאירו תגובה ואשלח לכם כשעולה.\n\n#נדלן #מעטפת #פודקאסט",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxaco-activity-7368326779448569859-Yul_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 6,
+      "like": 6,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQG1957fsqkDuw/mp4-720p-30fp-crf28/B4DZkFdxDLG8B0-/0/1756733323612?e=1773982800&v=beta&t=MZ_ya-YrGCbaQwWhuJUEi5EDm911O-_kmA4zYybOtTU",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQG1957fsqkDuw/videocover-high/B4DZkFdxDLG8CM-/0/1756733319993?e=1773982800&v=beta&t=M6DQrUtT2FfxbAur-yZkqHo8sU-oGB-fpqTJ6wXb_MA"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7367956848940847104",
+      "share_urn": null,
+      "ugcPost_urn": "7367950670420799488"
+    },
+    "full_urn": "urn:li:ugcPost:7367950670420799488",
+    "posted_at": {
+      "date": "2025-08-31 18:30:02",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1756657802806
+    },
+    "text": "3 מיליארד דולר לבניין אחד שהושק בניו יורק השבוע! \n\nב-Midtown East בניו יורק הושלם השבוע אחד המגדלים המורכבים בעולם - המטה החדש של JPMorganChase  ב- park avenue בעלות משוערת של 3 מיליארד דולר!\n\nאתם בטח שואלים לאן הכסף הלך, אז כמה נתונים טכניים:\n\n • גובה: 423 מטרים (המקום ה-6 בניו יורק! בין גורדי השחקים)\n • נבנה על בלוק שלם בין הרחובות 47-48, פארק מדיסון\n • אדריכלות : Foster + Partners  (נורמן פוסטר)\n • משך ביצוע: כ-5 שנים (2019-2025), מהריסת המגדל הישן עד היסוד ועד אכלוס!\n • שלד: פלדה ובטון, עם עמודי מניפה שמרימים את הבניין 80 רגל מעל הרחוב (תראו בתמונות)\n\nחזית הבניין מורכבת ממערכת קיר מסך, טריפל-גלייזינג, שמבודדת רעש ומאפשרת שליטה אקלימית לאורך כל הבניין. המערכת מתחברת למערכות אנרגיה מנוהלת, יש האומרים על בסיס AI הלומדת ומשתפרת לניהול צריכה אפקטיבית, ומאפשרת חדירה מבוקרת של אור יום תוך חיסכון ענק באנרגיה.\n\nבנוסף לכך, הבניין הוא גורד השחקים הגדול ביותר בניו יורק שאושר על ידיNew York City Economic Development Corporationn ובמסגרתו שופצה כל הסביבה של המבנה. המבנה פועל כולו בחשמל נקי - net zero  ו-97% מהחומרים של המגדל הישן ממוחזרים בפרויקט.\n\nומה התוצאה?\n\n70 קומות, 19 מסעדות ומקום עבודה למעל 10,000 עובדים! מי אמר שכולם עברו לעבודה מרחוק?\n\nזה case study בינלאומי על איך משלבים קיימות, טכנולוגיה ותכנון מעטפת חכם בקנה מידה עצום. \n\nעוד מעט אני טס לבקר בעיר, יש ביקוש לתמונות?\n\n#אדריכלות #חזיתות #חדשנות #קיימות #JPMorgan #ניו_יורק",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acgacjadeacpacracsacladg-acnacmacpadgacladg-activity-7367956848940847104-_ZGM?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 81,
+      "like": 76,
+      "support": 0,
+      "love": 1,
+      "insight": 2,
+      "celebrate": 2,
+      "funny": 0,
+      "comments": 13,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHhBgMCg7BERw/feedshare-shrink_800/B4DZkA4FVnH4Ag-/0/1756656326651?e=1775088000&v=beta&t=nDAhf4LWx5Ad2OBR-Os7y_imb3zrAdUrGoyaWUTmZC4",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHhBgMCg7BERw/feedshare-shrink_800/B4DZkA4FVnH4Ag-/0/1756656326651?e=1775088000&v=beta&t=nDAhf4LWx5Ad2OBR-Os7y_imb3zrAdUrGoyaWUTmZC4",
+          "width": 500,
+          "height": 667
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEW7KLqN9PwBw/feedshare-shrink_1280/B4DZkA4FVXIgAs-/0/1756656326504?e=1775088000&v=beta&t=m4oY-pR_MrzTUd-pQdViKt9qZ7-IQmalOVGY4tTQzeQ",
+          "width": 427,
+          "height": 640
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGMuZdmwF0DZg/feedshare-shrink_2048_1536/B4DZkA4FVjIEAw-/0/1756656326634?e=1775088000&v=beta&t=2KO1Ne6uNXa2goN5h7EWkAzoB5JyqatAjr_lF3b0ZAU",
+          "width": 800,
+          "height": 999
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFa0dZPNeJkOg/feedshare-shrink_1280/B4DZkA4FU6GkAw-/0/1756656327124?e=1775088000&v=beta&t=O8j44aAkzRGZWi3Gs8-alNjpydzba7yGLih97dLmgbg",
+          "width": 1024,
+          "height": 1760
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFzRdwxMO_SRw/feedshare-shrink_2048_1536/B4DZkA4FV6IYAw-/0/1756656328934?e=1775088000&v=beta&t=2AJxkfcUOqqAviHzKbuSqVEkQhVySBt7tAAU4rqQ5UA",
+          "width": 1920,
+          "height": 1440
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7367618487319506944",
+      "share_urn": null,
+      "ugcPost_urn": "7367618398719008770"
+    },
+    "full_urn": "urn:li:ugcPost:7367618398719008770",
+    "posted_at": {
+      "date": "2025-08-30 20:05:31",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1756577131109
+    },
+    "text": "יתרון תחרותי זה דבר זמני... גם בלקברי חשבו שהם מובילים ואיפה הם היום כולנו יודעים\n\n#עסקים #נדלן #מעטפתבניין",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acyacxaddacpact-acwacjacsacv-acuacyacoadaadgachacwacpacpacv-activity-7367618487319506944-PHze?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 2,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGw310vWc7R7g/mp4-720p-30fp-crf28/B4DZj8J5ZeH0Bw-/0/1756577125608?e=1773982800&v=beta&t=_yDu0onzvFnBuc-3jybO23D94jaEKc1IA1Hj0r8kZL8",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQGw310vWc7R7g/videocover-high/B4DZj8J5ZeH0CI-/0/1756577122318?e=1773982800&v=beta&t=f_bnv-v3Hh-yugcgqG3ddOAsg5u1HBJIHkVQzs8tgWE"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7366877255836352514",
+      "share_urn": "7366844913558212610",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7366877255836352514",
+    "posted_at": {
+      "date": "2025-08-28 19:00:07",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1756400407752
+    },
+    "text": "הפרק הבא של הפודקאסט עוד שנייה באוויר, והפעם עם Shahar Dekalo, בעל 15 שנות ניסיון בתחום המעטפת, יוצא Alumeshet, מלווה ומתכנן חזיתות יחד איתי וחברתנו, בפרויקטים שונים.\n\nשחר הוא מקצוען על-חלל בבחירה והתאמה של חומרים למעטפת, הבנה עמוקה במערכות קירות מסך ואחלה גבר בכללי . יש למה לחכות.\n\nאם אתם רוצים שאשלח לכם את הפרק כשהוא עולה - תשאירו תגובה\n\n#נדלן #מעטפת #פודקאסטהמעטפת",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-adaaclacjaddacgacxacoackacuacyacoadaadg-activity-7366877255836352514-5eUa?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 34,
+      "like": 32,
+      "support": 0,
+      "love": 2,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 4,
+      "reposts": 2
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGFRQuPTld7gg/feedshare-shrink_1280/B4DZjxKaSBHwAs-/0/1756392696203?e=1775088000&v=beta&t=ynkgyfIsVCDUSC3visGxlzmC74u2725cZ04oXE4Mav4",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGFRQuPTld7gg/feedshare-shrink_1280/B4DZjxKaSBHwAs-/0/1756392696203?e=1775088000&v=beta&t=ynkgyfIsVCDUSC3visGxlzmC74u2725cZ04oXE4Mav4",
+          "width": 1200,
+          "height": 1599
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7366152469652877313",
+      "share_urn": null,
+      "ugcPost_urn": "7366089949281955841"
+    },
+    "full_urn": "urn:li:ugcPost:7366089949281955841",
+    "posted_at": {
+      "date": "2025-08-26 19:00:05",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1756227605260
+    },
+    "text": "השם שלך יופיע על הבניין גם עוד 50 שנה.\n\nאין כזה דבר לאכלס ולשכוח, יש לנו אחריות לבניין גם אחרי ששלב הבנייה נגמר.",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%94%D7%A9%D7%9D-%D7%A9%D7%9C%D7%9A-%D7%99%D7%95%D7%A4%D7%99%D7%A2-%D7%A2%D7%9C-%D7%94%D7%91%D7%A0%D7%99%D7%99%D7%9F-%D7%92%D7%9D-%D7%A2%D7%95%D7%93-50-%D7%A9%D7%A0%D7%94-%D7%90%D7%99%D7%9F-activity-7366152469652877313-EUCt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 4,
+      "like": 4,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF6RYBGt_Iz7w/mp4-720p-30fp-crf28/B4DZjmbx6qGgBw-/0/1756212718532?e=1773982800&v=beta&t=bAqT7jNQynSxJaNB_UYKNl4JRFKaiDiLbCLTrg1KF5g",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQF6RYBGt_Iz7w/videocover-high/B4DZjmbx6qGgCI-/0/1756212712976?e=1773982800&v=beta&t=6AleLYxMJKcAPo01utoyzIGmTpiTowceEAgL_PapeLQ"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7365428601346830338",
+      "share_urn": "7365428600046608384",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7365428601346830338",
+    "posted_at": {
+      "date": "2025-08-24 19:03:41",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1756055021607
+    },
+    "text": "אנחנו מתכננים ומלווים פרויקטים של מעטפת - חשוב שאדריכלים ידעו משהו חשוב\n\nאני מעריך את החזון שלכם.\nאני מכבד את היצירתיות.\n\nאבל האמת היא - בלי שיתוף פעולה אמיתי, החזית המדהימה שתכננתם ״על הנייר״ עלולה להפוך לסיוט בביצוע.\n\nאחרי עשרות פרויקטים מורכבים ומאות אלפי מטרים של חזיתות חשוב לזכור:\n\n1. מה שנראה טוב בתיכנון התחלתי/סופי לא תמיד עובד במציאות\nלרוב במודל הדברים מסתדרים, אבל במפגש עם המציאות- לא תמיד. תמיד תשאלו: איך זה יורכב? איך מתחזקים את זה? איך הלוגיסטיקה ״תעבוד בשטח״ ? לא תמיד מה ״עשו שם״ יודע לעבוד בפרויקט אחר.\n\n2. החזית היא ממש לא רק אסתטיקה ויופי - \nהצללה, אטימות לאוויר ומים, בידוד תרמי, סטטיקה, קונסטרוקציה וכמובן בטיחות - הם חשובים לא פחות מהצורה. יופי וביצועים הולכים יחד !\n\n3. חשוב להתיעץ איתנו בשלב הכי מוקדם שיש, תכניסו אותנו ל״לופ״ \nכשאנחנו בתמונה כבר בשלב הקונספט, אפשר למנוע שינויים יקרים, עיכובים והפתעות בשטח.\n\n4. כל מילימטר קובע\nמרחקים בין פתחים (חלונות, ויטרינות, פתחי איוורור ועשן), שילוב חומרים, עיגון ספציפי ועוד - על אלה והרבה אחרים הפרויקט מצליח או נופל.\n\n5. תכבדו את צוות הביצוע, כי בסוף הם אלה שהופכים את החלום שלכם למציאות, נכון צריך לאתגר וכמה שיותר מתקדמים עם הזמן, רמת הביצוע והמורכבות גדלה לאור השאפתנות המטורפת של הארכיטקטורה בעולם ובארץ בפרט - אבל,\nאם לא נצליח לתרגם את הפרטים שתכננתם, ל״מעשים״ בפועל - זה לא יעזור לאף אחד - הביצוע יהיה ירוד, לא איכותי והחלום יהפוך לסיוט.\n\nמהניסיון שלי, כשאנחנו מתחילים ללוות יזם ואדריכל בשלב מוקדם ועובדים יחד מההתחלה - קורים דברים מעולים. נשמח לשתף פעולה ללוות פרויקטים יחד עם משרדי אדריכלים.\n\nאז מי רוצה לעבוד יחד? \nמה אתם הייתם מוסיפים לרשימה הזאת?\n\n#מעטפת_בניין #אדריכלות #חיפויים #ניהול_פרויקטים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadgabrachacwacpacpacv-acgacjadeacpacracsacladg-activity-7365428601346830338-TjDt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 19,
+      "like": 19,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHIofopxQOf0g/feedshare-shrink_1280/B4DZjdCSGuGQAw-/0/1756055020573?e=1775088000&v=beta&t=HjpoZoYKCt1kxA1bZsRFHSwNMuwdiWMdGginfYn1YOU",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHIofopxQOf0g/feedshare-shrink_1280/B4DZjdCSGuGQAw-/0/1756055020573?e=1775088000&v=beta&t=HjpoZoYKCt1kxA1bZsRFHSwNMuwdiWMdGginfYn1YOU",
+          "width": 800,
+          "height": 600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7365059004424683521",
+      "share_urn": null,
+      "ugcPost_urn": "7365059003338444800"
+    },
+    "full_urn": "urn:li:ugcPost:7365059003338444800",
+    "posted_at": {
+      "date": "2025-08-23 18:35:02",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1755966902834
+    },
+    "text": "כשתגיע התקלה עם הספקים מחו״ל, כנראה תצטרכו להכניס את היד לכיס\n\nהאם תהיה לכם יכולת להתמודד איתם לבד? והגב הכלכלי?\n\nמתוך הפרק האחרון של הפודקאסט שלי עם מוטי לאופר מחברת רולמט מקבוצת Golmat Group Israel. \n\nהפרק המלא בתגובה הראשונה",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%9B%D7%A9%D7%AA%D7%92%D7%99%D7%A2-%D7%94%D7%AA%D7%A7%D7%9C%D7%94-%D7%A2%D7%9D-%D7%94%D7%A1%D7%A4%D7%A7%D7%99%D7%9D-%D7%9E%D7%97%D7%95%D7%9C-%D7%9B%D7%A0%D7%A8%D7%90%D7%94-%D7%AA%D7%A6%D7%98%D7%A8%D7%9B%D7%95-activity-7365059004424683521-VORF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 2,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEYPl1SPRK2Ww/mp4-720p-30fp-crf28/B4DZjL2k_6H4Bw-/0/1755766764099?e=1773982800&v=beta&t=VpUdCiDtCGOxCq4MbSw9Y2Q5Fw9NsVutXYMqhcDGN2A",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQEYPl1SPRK2Ww/videocover-high/B4DZjL2k_6H4CI-/0/1755766758209?e=1773982800&v=beta&t=tsSNXL08yszBNd2485W66O8w6MTC_YnTLaGzga4qS7U"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7364332998277668864",
+      "share_urn": "7364209827985694723",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7364332998277668864",
+    "posted_at": {
+      "date": "2025-08-21 18:30:09",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1755793809480
+    },
+    "text": "הפרק החדש שלי עם Moti Laufer, מנהל הפעילות של חברת רולמט מבית Golmat Group Israel. באוויר!\n\nדיברנו על כל מה שמעסיק את התעשייה :\n • מה יהיה עם משבר כוח האדם?\n • איך נראה AI משתלב בתחום שלנו?\n • איך לבחור ספק חומרים שיהיה שם בשבילך?\n\nאם אתם יזמים, קבלנים, אדריכלים או מנהלי פרויקטים - פרק חובה על עולם החזיתות.\n\nקישור לצפייה בפרק המלא, בתגובה הראשונה\n\n#נדלן\n#מעטפתבניין\n#חיפויים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadgachacwacpacpacv-activity-7364332998277668864-cPIs?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 5,
+      "like": 5,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQEMmOulxJR8DQ/feedshare-shrink_1280/B4EZjLt0GqGUAw-/0/1755764442750?e=1775088000&v=beta&t=Uw-dBkit3cJFPGxBkXhogQabSLnxtTnxAb7G7PzA5VM",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQEMmOulxJR8DQ/feedshare-shrink_1280/B4EZjLt0GqGUAw-/0/1755764442750?e=1775088000&v=beta&t=Uw-dBkit3cJFPGxBkXhogQabSLnxtTnxAb7G7PzA5VM",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7363411904540684288",
+      "share_urn": null,
+      "ugcPost_urn": "7363190928511033345"
+    },
+    "full_urn": "urn:li:ugcPost:7363190928511033345",
+    "posted_at": {
+      "date": "2025-08-19 05:30:03",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1755574203620
+    },
+    "text": "שלוש שכבות של מעטפת ?! רק בסינגפור | Oasia Hotel Downtown  \n\nבמרכז סינגפור, מתנשא המגדל הזה לגובה של 27 קומות (193 מ׳) שמגדיר מחדש מהי מעטפת בניין.\n\nWOHA Architects תכננו כאן מערכת מעטפת תלת-שכבתית שאולי נראה בעתיד ביותר מקומות:\n\nהשכבה הראשונה - קיר מסך פנימי\nמערכת זכוכית אטומה לאוויר ולמים, שמספקת את האיטום התרמי והאקוסטי לבניין.\n\nהשכבה השנייה - מדפי שתילה אינטגרליים משולבים בתוך רשת שמהווה שכבה שלישית\n1,793 קופסאות שתילה עשויות פיברגלס, משולבות בקונסטרוקציית הבטון. כל אחת תוכננה למערכת ניקוז והשקיה, ומכילה חלק מ־2- מיני מטפסים שנבחרו לפי כיוון השמש, הרוח וקצב הצמיחה.\n\nהשכבה השלישית - רשת פרפורציה בגווני אדום בוהק\n\nאלמנט הרשת בצבעי אדום/בורדו/כתום, מספק אחיזת טיפוס לצמחים, מסנן קרינה ונותן אלמנט הצללה ומייצר חזות אחידה ודינמית ככל שהצמחייה משתנה לאורך השנה.\n\nוכמובן הנתונים ששווה להכיר:\n\n👈 שיפור תרמי - ירידת טמפרטורה סביבתית בעד 25°C לעומת חזית זכוכית רגילה.\n👈 עלות הבנייה - כ־138 מיליון SGD (כ־100 מיליון דולר).\n👈 פרסים בולטים  Best Tall Building Worldwide (CTBUH, 2018), Building of the Year (SIA), Green Good Design, ULI Awards ועוד.\n\nבקרוב בישראל …\n\n#מעטפת_בניין #FacadeEngineering #GreenBuilding #Singapore #אדריכלות",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadgabrachacwacpacpacv-facadeengineering-activity-7363411904540684288-YqPo?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 39,
+      "like": 36,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 3,
+      "funny": 0,
+      "comments": 7,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQE1lAQbABy_UQ/feedshare-shrink_2048_1536/B4DZi9PIFOGsAw-/0/1755521517129?e=1775088000&v=beta&t=HYsTP45q7SVzHy92yfL9E2iCWJkDodAfWCFwk69WpUI",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE1lAQbABy_UQ/feedshare-shrink_2048_1536/B4DZi9PIFOGsAw-/0/1755521517129?e=1775088000&v=beta&t=HYsTP45q7SVzHy92yfL9E2iCWJkDodAfWCFwk69WpUI",
+          "width": 780,
+          "height": 1187
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGPRiMUO1KzOw/feedshare-shrink_1280/B4DZi9PIGIHYAw-/0/1755521517123?e=1775088000&v=beta&t=60WESg_KVQInivvRLsmc7hOw_xD4j5ItUyMLp3hhLG8",
+          "width": 1085,
+          "height": 1715
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGjaQFHXgMN2Q/feedshare-shrink_1280/B4DZi9PIGNGQAk-/0/1755521516660?e=1775088000&v=beta&t=Vm1k4G-my0Y9yuHdRQWhi-UkFwZH5H-8CI9To8csDa0",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEmZhXpwHypRg/feedshare-shrink_800/B4DZi9PIF_GsAk-/0/1755521516313?e=1775088000&v=beta&t=u9wPMrdKAhVSMit7L5PYD-0xHAKvTtIbCS5W73XItlE",
+          "width": 472,
+          "height": 354
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHehjQclJ33tg/feedshare-shrink_2048_1536/B4DZi9PIGSHYAs-/0/1755521516986?e=1775088000&v=beta&t=uWRpNTyNIEQ03Df81hUncuEgnrDFZfrU9bs6r_SrKgs",
+          "width": 780,
+          "height": 1170
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHZ1xVC6K4hDQ/feedshare-shrink_800/B4DZi9PIGoHsAg-/0/1755521516604?e=1775088000&v=beta&t=KJaULADWPzif8WVjAIOCW7B44tm3g7DmpSTAWG1Vj9s",
+          "width": 780,
+          "height": 1082
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEurN9xNOxKsA/feedshare-shrink_800/B4DZi9PIGyGkAo-/0/1755521516511?e=1775088000&v=beta&t=5wm6cDgYsve7H1INBnCMSv0_PJ8MzAMDhPX8KzvUzdY",
+          "width": 780,
+          "height": 488
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFsF2N0A_Alww/feedshare-shrink_2048_1536/B4DZi9PIFZGQA0-/0/1755521516696?e=1775088000&v=beta&t=RNRR9WjzxRMeOYC-eLNu2XFUHw9r5aZIRQ3NmHnd744",
+          "width": 1174,
+          "height": 790
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7363060831015596032",
+      "share_urn": "7362900117068099585",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7363060831015596032",
+    "posted_at": {
+      "date": "2025-08-18 06:15:01",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1755490501169
+    },
+    "text": "ממשיך לפגוש ולהקליט פרקים עם האנשים הכי מעניינים בתעשיה שלנו וסביב נושא המעטפת -\n\nוהפעם פרק חדש עם Motti Laufer, מנהל הפעילות של רולמט מקבוצת Golmat Group Israel., שהגיע לשיחה במיקרופון פתוח.\n\nמוטי אחד האנשים שמכירים את עולם מעטפת הבניין, בשנים האחרונות דרך חברת רולמט, שמעורבת בהרבה פרויקטים של חיפויי אלומיניום ומסתבר לא רק …\n\nבפרק דיברנו על מהפכת הAI בענף, משבר כוח האדם שכולנו חווים ומה מחכה לנו בשנים הקרובות.\n\nהפרק עולה ממש עוד כמה ימים, אם אתם רוצים לקבל אותו ישר אליכם, תכתבו פה תגובה או הודעה בפרטי ואדאג לשלוח לכם כשעולה\n\n#חזיתות_בניין #מעטפת_חכמה #תכנון_אדריכלי #נדלן\n #יעוץ_מעטפת #תחזוקה_חזויה #פרויקטים_יוקרתיים #אדריכלות_מתקדמת",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacmacpadgacladgabrachacwacpacpacv-acuacyacoadaadgabracnacracuack-activity-7363060831015596032-UA3j?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 4,
+      "like": 4,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEcYq5lASbjyw/feedshare-shrink_1280/B4DZi5GodbH0Ak-/0/1755452183055?e=1775088000&v=beta&t=l62puYZveOEMXpgxATSOoKQ-WzRPt-_D_GO5t6rcN7c",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEcYq5lASbjyw/feedshare-shrink_1280/B4DZi5GodbH0Ak-/0/1755452183055?e=1775088000&v=beta&t=l62puYZveOEMXpgxATSOoKQ-WzRPt-_D_GO5t6rcN7c",
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7362168875125305344",
+      "share_urn": null,
+      "ugcPost_urn": "7362168873934057473"
+    },
+    "full_urn": "urn:li:ugcPost:7362168873934057473",
+    "posted_at": {
+      "date": "2025-08-15 19:10:42",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1755277842313
+    },
+    "text": "14 קומות, 138 דירות ו10 מתים נשרפו בדקה וחצי. \n\n90 שניות, זה מה שלקח מרגע שהאש התחילה ועד שהתפשטה לכל הבניין דרך המעטפת. \n\nכמו במקרים דומים בעבר (כמו בניין גרנפל), המעטפת פה הייתה דלק במדורה… האש נתפסת בחיפוי, חלקי חיפוי בוערים נופלים לרחוב והמבנה כולו עולה באש.\n\nולמה זה קרה? כמו תמיד, לוחות ACP עם ליבת פוליאתילן. חומר שעמד בתקנים בזמן ההתקנה, אבל במבחן אמיתי הוא פשוט כמו סולר עטוף באלומיניום שעוזרת לאש להתפשט-\n\n- אפקט ארובה בין הקומות האיץ את הבעירה.\n- אין מחסומי אש במעטפת שיכלו לעצור אותה.\n- החיפוי הדליק הפך את כל הבניין לפגיע.\n\nהלקחים שיזמים, קבלנים ואדריכלים חייבים להפנים:\n\n1. תקן ישן הוא לא ״תופס״ לבטיחות של היום - החומרים צריכים להיבדק מול דרישות עדכניות.\n\n2. מעטפת היא חלק ממערך הבטיחות, לא רק עיצוב - כל פרט צריך להיבחן בהקשר של אש, רוח ותנאי אקלים.\n\nמחסומי אש במעטפת הם קריטיים - זה ההבדל בין שריפה מקומית לאסון טוטאלי.\nבולנסיה שבספרד, שילמו בחייהם 10 אנשים ומאות איבדו את הבית שלהם ונפצעו קשה.\n\nהשאלה היא - איפה האסון הבא ואיך מונעים אותו? \nֿ\n#בטיחות #מעטפת_בניין #חיפוי #FireSafety",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_achacoacpacnacladg-acuacyacoadaadgabrachacwacpacpacv-activity-7362168875125305344-BZ38?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 6,
+      "like": 6,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 4,
+      "reposts": 1
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEHknFNRR9CNA/feedshare-shrink_2048_1536/B4DZiutkjeHsAo-/0/1755277840254?e=1775088000&v=beta&t=wPHSupGHfdO4OytEB50JccMgh0ri2ax3xMvhG936JFE",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEHknFNRR9CNA/feedshare-shrink_2048_1536/B4DZiutkjeHsAo-/0/1755277840254?e=1775088000&v=beta&t=wPHSupGHfdO4OytEB50JccMgh0ri2ax3xMvhG936JFE",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGTBSkqR2FIJw/feedshare-shrink_800/B4DZiutkjKH8Ag-/0/1755277839314?e=1775088000&v=beta&t=yHd0cPunlo1uxcxhfT00IaSvYBNMP0sFkwUaajMYE2Y",
+          "width": 770,
+          "height": 513
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQF6SQPAbb0kHw/feedshare-shrink_1280/B4DZiutkjcHwAk-/0/1755277840295?e=1775088000&v=beta&t=jUBsheYK5cFk-JSlwH_mQfxqu0hJU-GzVRweLz_zAYc",
+          "width": 1110,
+          "height": 740
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7361607529073668096",
+      "share_urn": "7361449785104510978",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7361607529073668096",
+    "posted_at": {
+      "date": "2025-08-14 06:00:06",
+      "relative": "6 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1755144006985
+    },
+    "text": "הבעיה הכי ישראלית שיש: מחפשים לחסוך על החדש - ואז מתקנים ביוקר.\n\nוזה חוזר על עצמו בכל כך הרבה אתרים:\n\nקבלן או יזם - בוחרים מערכת פחות מתקדמת כי היא ״זולה יותר״ באקסל.\nאבל בשטח?\n\nאחרי שנה-שנתיים מתחילים לראות את הנזקים:\n\nהתקלפויות, חדירות מים, ליקויים שדורשים שיקום, פתאום אין גישה לניקוי, פתאום צריך להחליף פרופילים או לעשות חיזוקים.\n\nאז מה היה זול פה אם עכשיו משלמים את המחיר?\n\nהסיפור הזה יקר גם בכסף, גם בזמן, וגם במוניטין של כל מי שחתום על הפרויקט.\n\nאז מה עושים?\n\nמתכננים נכון ולא חוסכים על חומרים כי זה זול ״רק״ עכשיו.\n\nבמעטפת, כמו בחיים - ההשקעה האמיתית היא זאת שמשלמים פעם אחת, קצת תחזוקה ונהנים מזה לנצח.\n\n#מעטפת_בניין #טיפים_מהשטח #חיפויים #תכנון_נכון #חזיתות #יזמות_בבנייה",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadgabrachacwacpacpacv-acoacpadaacpactabracuackadfacoacn-activity-7361607529073668096-b7Wd?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 13,
+      "like": 12,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 3,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHYkTm-Jmn3VA/feedshare-shrink_1280/B4DZikfkBYH8Ak-/0/1755106397338?e=1775088000&v=beta&t=-8NH1ac77MiXKze2dfYuMaGIwZUZw1Mq_eoKq0tF9LY",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHYkTm-Jmn3VA/feedshare-shrink_1280/B4DZikfkBYH8Ak-/0/1755106397338?e=1775088000&v=beta&t=-8NH1ac77MiXKze2dfYuMaGIwZUZw1Mq_eoKq0tF9LY",
+          "width": 1280,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7361063612062277634",
+      "share_urn": null,
+      "ugcPost_urn": "7361063611114364929"
+    },
+    "full_urn": "urn:li:ugcPost:7361063611114364929",
+    "posted_at": {
+      "date": "2025-08-12 17:58:47",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1755014327064
+    },
+    "text": "במשך שנים, גובה ורוחב היו מגבלה בכל מה שקשור לגודל של קירות מסך.\n\nרוצים קיר מסך בגובה 15 מטר ללא תמיכה קומתית במפתח עמוד אחד ? תתכוננו לקונסטרוקציה כבדה, עמודים מסיביים ו״עמוקים״ ומסגרות שפוגעות באסתטיות של החזית.\n\nזה השלב שבו אני מציע לפתוח את התמונות ולהסתכל על הפרטים. \n\nמה שאתם רואים זו מערכת שבמקום קונסטרוקציה מאסיבית וכבדה, עובדת עם כבלי פלדה מתוחים שמחזיקים קיר זכוכית עצום שבוצע על ידי חברת W&W Glass.\n\nמערכת הכבלים יוצרת רשת שתומכת בקירות המסך והיא כמעט בלתי נראת לעין. הרשת מייצרת חזית שקופה לחלוטין, בגובה של שלוש קומות, שמכניסה אור טבעי לכל הקומה התחתונה.\n\nהתקנה כזו דורשת תכנון ברמה גבוהה מאוד. כל פרט חייב להיות מדויק. התוצאה פשוט שווה את זה.\n\nכדי לראות את המבנה - מוזמנים לקפוץ לשם בפעם הבאה כשאתם בניו יורק, תשמרו לכם את בניין Manhattan West.\n\nעוד דוגמה מעולה לאיך טכנולוגיה משנה את גבולות היצירתיות.\n\nוכמובן תשימו לב לחיפויי פח המדהים והתלת מימדי שבוצע כמסגרת ״תומכת״ ויזואלית מסביב לכלל הפתחים בקרקע !!!\n\n#חדשנות_במעטפת #חזיתות #קירמסך #GlassFaçade #FaçadeEngineering#קונסטרוקציה_מתקדמת #ManhattanWest",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachacuacyacoadaadg-acnacmacpadgacladg-activity-7361063612062277634-dp0e?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 31,
+      "like": 30,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 1,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQHAMFyGlKrN_Q/feedshare-shrink_2048_1536/B4EZifAWDlGUAs-/0/1755014325443?e=1775088000&v=beta&t=owZIQUwihY1SzKx6Cfk_thFXanroMIVKczrg77oTU7U",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHAMFyGlKrN_Q/feedshare-shrink_2048_1536/B4EZifAWDlGUAs-/0/1755014325443?e=1775088000&v=beta&t=owZIQUwihY1SzKx6Cfk_thFXanroMIVKczrg77oTU7U",
+          "width": 1920,
+          "height": 922
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHr4IO_7x3mGQ/feedshare-shrink_2048_1536/B4EZifAWEHHoCQ-/0/1755014325529?e=1775088000&v=beta&t=SqYgoInYPb8i56NRG84qWbL9uISPOlcIXmMlziEjvdA",
+          "width": 1920,
+          "height": 922
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQGR-bthYHC0PQ/feedshare-shrink_2048_1536/B4EZifAWDKHEAw-/0/1755014325875?e=1775088000&v=beta&t=aTUgBumpu9elVi4AUvP3TEV-sssOkmBIIS5CvPs-yS8",
+          "width": 1920,
+          "height": 922
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQGiwE_VjcPWsw/feedshare-shrink_2048_1536/B4EZifAWEHHoAs-/0/1755014325452?e=1775088000&v=beta&t=IzmiwAdfwnEdaX9NfdBWurrWdRCBLHWfharj-lQxM7U",
+          "width": 1920,
+          "height": 922
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7360716666164469760",
+      "share_urn": "7360660413929127936",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7360716666164469760",
+    "posted_at": {
+      "date": "2025-08-11 19:00:08",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1754931608716
+    },
+    "text": "אחד הדברים הכי יקרים בכל פרויקט מתחיל אחרי שהוא מסתיים…\n\nחזית הבניין שלך נראית מצוין בשנה הראשונה השנייה או השלישית אחרי סיום הבנייה - וזה מובן מאליו.\n\nאבל כשהיא ממשיכה להיראות טוב גם אחרי 10 שנים - זה כבר עניין של תכנון חכם.\n\nבהמשך לפוסט על תחזוקה שכתבתי לא מזמן, יש עוד משהו שצריך להגיד:\nאם המעטפת יצאה יפה אבל לא חשבת מראש איך בעלי המקצוע יתחזקו אותן - \nזה יעלה לך ביוקר.\n\nזו לא חוכמה לשלם יומית לצוות סנפלינג שינקה את החזית.\n(וממש בלי לזלזל בהם, זה פשוט לא יעיל).\n\nאפשר לחסוך, ואפשר לייעל - אם רק מתכננים נכון.\n\nהיום אנחנו רואים ברחבי העולם איך כבר מראש, לוקחים בחשבון כיווני רוח וזיהום אוויר, בודקים גישה לניקיון, והכי חשוב, מראש מתכננים אמצעי הרמה בגגות הטכניים - ולא, לא רק לבניינים מוסדיים/משרדיים אלא גם למגורים ורוויה !\n\nכשחברת הניהול או הוועד יקבלו בניין עם אמצעי הרמה לניקוי חזיתות, וכן התכנון מראש יהיה חכם, הם לא יחסכו לעולם לבצע את הניקיון חזיתות כי הוא יהיה פשוט, קל ובעיקר נגיש ובמסגרת תשלומי וועד/ניהול לא יהיה ״קושי״ כלכלי לבצע זאת.\n\n80% מהעבודה יכולה להיחסך אם יטרחו להבין את הצרכים העתידיים של הבניין, ויתכננו בהתאם, ולא ההפך...\n\nזו תזכורת לנו כאנשי תכנון וביצוע - תתחילו דווקא עם הסוף בראש:\nאיך החזית תראה חדשה גם בעוד 10-20-30 שנה ?\nאם תתכננו נכון - תחסכו כסף ודאגות.\n\nנ.ב. \n\nגם בחירת חומרים נכונים לאזורים גאוגרפיים ספציפיים נושא חשוב שנגע בו בהמשך שגם זה משפיע על נראות החזית והיופי שלה לאורך שנים.\n\n#חזיתות_בניין #מעטפת_חכמה #תכנון_אדריכלי #נדלן\n #יעוץ_מעטפת #תחזוקה_חזויה #פרויקטים_יוקרתיים #אדריכלות_מתקדמת",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacmacpadgacladgabrachacwacpacpacv-acuacyacoadaadgabracnacracuack-activity-7360716666164469760-SD0C?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 9,
+      "like": 9,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEefcjUO0W90g/feedshare-shrink_800/B4DZiZRpHzH8Ag-/0/1754918196557?e=1775088000&v=beta&t=-SZ3Of7l3wUkvM-6c3mUpddI5esgakLf7L8892N9rZE",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEefcjUO0W90g/feedshare-shrink_800/B4DZiZRpHzH8Ag-/0/1754918196557?e=1775088000&v=beta&t=-SZ3Of7l3wUkvM-6c3mUpddI5esgakLf7L8892N9rZE",
+          "width": 773,
+          "height": 1030
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7359293138730967040",
+      "share_urn": "7359293137564921857",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7359293138730967040",
+    "posted_at": {
+      "date": "2025-08-07 20:43:33",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1754592213328
+    },
+    "text": "מה הקשר בין אבו גוש, האנשים בתמונה ומעטפת בניין ? עדכונים מעניינים בהמשך...",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%9E%D7%94-%D7%94%D7%A7%D7%A9%D7%A8-%D7%91%D7%99%D7%9F-%D7%90%D7%91%D7%95-%D7%92%D7%95%D7%A9-%D7%94%D7%90%D7%A0%D7%A9%D7%99%D7%9D-%D7%91%D7%AA%D7%9E%D7%95%D7%A0%D7%94-%D7%95%D7%9E%D7%A2%D7%98%D7%A4%D7%AA-activity-7359293138730967040-Lcim?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 6,
+      "like": 6,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQE1BVYkBQcY5Q/feedshare-shrink_2048_1536/B4DZiF2HPUHwAo-/0/1754592212885?e=1775088000&v=beta&t=B0xHJYyTkUih-Kkt5ZuizF-8P0qO1to1CER8di8DBhE",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE1BVYkBQcY5Q/feedshare-shrink_2048_1536/B4DZiF2HPUHwAo-/0/1754592212885?e=1775088000&v=beta&t=B0xHJYyTkUih-Kkt5ZuizF-8P0qO1to1CER8di8DBhE",
+          "width": 2048,
+          "height": 1536
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7358915197182402560",
+      "share_urn": null,
+      "ugcPost_urn": "7358915196074999808"
+    },
+    "full_urn": "urn:li:ugcPost:7358915196074999808",
+    "posted_at": {
+      "date": "2025-08-06 19:41:45",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1754502105041
+    },
+    "text": "אנטוורפן, בלגיה | Port House  Zaha Hadid Architects\n\nהמבנה הזה שמזכיר חללית הוא מבנה משרדים ציבורי שתוכנן כמרכז ניהולי חדש עבור נמל אנטוורפן - אחד מהנמלים הגדולים באירופה.\n\nקצת נתונים:\n\n- שטח בנוי מעל האדמה: כ-12,800 מ״ר\n\n- קומות: 5 קומות חדשות במבנה החדש מעל מבנה לשימור בן 4 קומות\n\n- אורך המבנה העליון: כ-111 מטר\n\n- גובה המבנה הכולל: 46 מטר\n\n- חזית: מערכת קירות מסך מזכוכית ייחודית ב-2 סוגי משולשים - שקופים ואטומים - ליצירת האפקט הגבישי\n\n- משקל שלד הפלדה: כ-1,600 טון\n\n- תקן: BREEAM \"Excellent\"\n\nהמבנה מחבר בין העבר התעשייתי של הנמל לאדריכלות עתידנית, וכמו כל מבנה של זאהה חדיד, אי אפשר להישאר אליו אדישים\n\n#חזיתות #PortHouse #ZahaHadid  #מעטפת_בניין #אדריכלות_בלגיה #SteelStructure #BREEAM #FacadeEngineering",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacmacpadgacladg-porthouse-zahahadid-activity-7358915197182402560-XmLN?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 17,
+      "like": 17,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 1
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGFMmI6JiRN4A/feedshare-shrink_2048_1536/B4DZiAeXknH4As-/0/1754502103261?e=1775088000&v=beta&t=cuc9Mq0WbwHYiSoXLJOd9EkE7V2bEdl_5m7sTrzZc0s",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGFMmI6JiRN4A/feedshare-shrink_2048_1536/B4DZiAeXknH4As-/0/1754502103261?e=1775088000&v=beta&t=cuc9Mq0WbwHYiSoXLJOd9EkE7V2bEdl_5m7sTrzZc0s",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQG5sCigvLHRdQ/feedshare-shrink_2048_1536/B4DZiAeXkvGQAs-/0/1754502103657?e=1775088000&v=beta&t=J3gPTVeD5stMpndid-gx2K9EPNNAbn_IhT_xcFoMKUQ",
+          "width": 1500,
+          "height": 1000
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH27iao-dJL8g/feedshare-shrink_2048_1536/B4DZiAeXkQH8Aw-/0/1754502102352?e=1775088000&v=beta&t=IdoNy_tuYJdzp_YpJkI_C2AaAJjCHx41j2xOE7O7oBE",
+          "width": 640,
+          "height": 800
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFV7jsiFGhSow/feedshare-shrink_1280/B4DZiAeXkSGkAo-/0/1754502102578?e=1775088000&v=beta&t=3mLYsUrqxCHkdoMCmYLkjhverjNOcVWnKUGASiuXFMU",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHD3yN5qCmDkw/feedshare-shrink_1280/B4DZiAeXkLHwAw-/0/1754502102392?e=1775088000&v=beta&t=8pRrDG7h3D-CdW4AiudBtRhCMHZi1d047yikJIsfPfg",
+          "width": 720,
+          "height": 900
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7358552671210868736",
+      "share_urn": "7358552670158151684",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7358552671210868736",
+    "posted_at": {
+      "date": "2025-08-05 19:41:12",
+      "relative": "7 months ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1754415672114
+    },
+    "text": "מבשלים תוכן לפרק פודקאסט חדש...\nעם Moti Laufer מנהל פעילות חברת ROLLMAT מבית Golmat Group Israel.",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%9E%D7%91%D7%A9%D7%9C%D7%99%D7%9D-%D7%AA%D7%95%D7%9B%D7%9F-%D7%9C%D7%A4%D7%A8%D7%A7-%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%97%D7%93%D7%A9-%D7%A2%D7%9D-moti-laufer-activity-7358552671210868736-DXJS?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 10,
+      "like": 10,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHrYK2aXmcEFQ/feedshare-shrink_2048_1536/B4DZh7UqYmHsAo-/0/1754415671481?e=1775088000&v=beta&t=1Y3HOClp0NiEkzyrUQ9sKmhwdQY_iUgks1PZaNHwY68",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHrYK2aXmcEFQ/feedshare-shrink_2048_1536/B4DZh7UqYmHsAo-/0/1754415671481?e=1775088000&v=beta&t=1Y3HOClp0NiEkzyrUQ9sKmhwdQY_iUgks1PZaNHwY68",
+          "width": 1600,
+          "height": 1200
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7357823509198159872",
+      "share_urn": "7357823507986051072",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7357823509198159872",
+    "posted_at": {
+      "date": "2025-08-03 19:23:46",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1754241826343
+    },
+    "text": "״הכלב אכל לי את השיעורים, הקיר מסך לקח לי את הקסדה״🤣\n\nאם זה לא היה עצוב זה היה מצחיק\n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #חזיתות_בניין #ניהול_פרויקטים #אדריכלות #בטיחות_בנייה",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7357823509198159872-R4Vb?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 13,
+      "like": 13,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQG2BCPsVNfWfg/feedshare-shrink_1280/B4DZhw9fZIGsAo-/0/1754241825118?e=1775088000&v=beta&t=tcShmM9mxLugSuxoC89WdfeDmCJ9hZP5EW3926Lr60g",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQG2BCPsVNfWfg/feedshare-shrink_1280/B4DZhw9fZIGsAo-/0/1754241825118?e=1775088000&v=beta&t=tcShmM9mxLugSuxoC89WdfeDmCJ9hZP5EW3926Lr60g",
+          "width": 990,
+          "height": 1417
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7357454844195987456",
+      "share_urn": null,
+      "ugcPost_urn": "7357454783382806528"
+    },
+    "full_urn": "urn:li:ugcPost:7357454783382806528",
+    "posted_at": {
+      "date": "2025-08-02 18:58:49",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1754153929757
+    },
+    "text": "קודם כל ומעל הכל זה הנושא הכי חשוב - \n\nבטיחות וחיי אדם. \n\nבפרק Meir Twik מנכ״ל ובעלים Anak Group קבוצת ענק אמר את זה הכי טוב: בטיחות זו האחריות שלנו כלפי העובדים וכלפי כל מי שיבקר בעתיד בבניין\n\nלהאזנה לפרק המלא - בתגובה הראשונה\n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #חזיתות_בניין #ניהול_פרויקטים #אדריכלות #בטיחות",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7357454844195987456-Xsku?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 2,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHNJf0-PJTeFw/mp4-720p-30fp-crf28/B4DZhruJIAG8Bw-/0/1754153926108?e=1773982800&v=beta&t=vlZPha8UI7iV8xd--DFk-uJMJYKxubJQVijW3QavDjg",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQHNJf0-PJTeFw/videocover-high/B4DZhruJIAG8CI-/0/1754153921267?e=1773982800&v=beta&t=TQWUMlN0kCY1XTXurGqZd9Ch3Y9NPxn8OxC2mngYyIk"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7356718899956006914",
+      "share_urn": null,
+      "ugcPost_urn": "7356718898655768576"
+    },
+    "full_urn": "urn:li:ugcPost:7356718898655768576",
+    "posted_at": {
+      "date": "2025-07-31 18:14:26",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1753978466977
+    },
+    "text": "גרנפל - בניין של אש, תאוות בצע, והפקרות מערכות שהוביל למוות של 72 אנשים.\n\n14 ביוני 2017, שעה אחרי חצות.\n\nבבניין גרנפל שבמערב לונדון פורצת שריפה בדירה בקומה 4. תוך חצי שעה האש מטפסת לגג דרך החיפוי החיצוני של הבניין - העשוי מחומר דליק מאוד בשם ACM או בשפת העם ״אלוקובונד״ ובשפה נכונה חומר מרוכב - ומתחילה להתפשט.\n\nתוך כחצי שעה בלבד , האש מטפסת 19 קומות וכחצי מהדירות בוערות. עשן רעיל סמיך ממלאה קומות ודירות ואנשים נחנקים למוות.\n\nובשעה 04:30 כל המגדל בוער.\n223 דיירים הצליחו לברוח.\n72 נשרפו למוות.\nחלקם ילדים. חלקם נכים. חלקם נותרו בדירות על פי הנחיית “Stay Put” - להישאר במקום.\n\n🔻 איך זה קרה?\n\nכי מישהו רצה לחסוך חצי מיליון פאונד.\nכי העירייה (אחת העשירות במדינה) שיפצה בזול את הבניין שנמצא דווקא בשכונה הענייה שלה.\nכי הקבלן Rydon בחר בחיפוי פלסטי וזול שידוע כדליק - למרות שהיו חלופות בטוחות יותר.\nכי היצרנית Arconic הסתירה תוצאות בדיקות אש שכשלו - ובכל זאת המשיכה למכור את החומר.\nכי החברות Celotex ו-Kingspan סיפקו חומרי בידוד דליקים - ושיקרו על תקני הבטיחות.\nכי הממשלה ידעה כבר ב-2005 על הסכנות - ולא עשתה דבר.\nכי מערכת שלמה, מהעירייה ועד משרד הבינוי - פעלה ברשלנות, בזלזול ובשקרים.\n\n🔻 השריפה הייתה צפויה.\nבלוג שכתבו הדיירים חצי שנה לפני השריפה התריע:\n“זה ייקח שריפה גדולה ואובדן חיי אדם לפני שיטפלו בליקויים בבניין שלנו.”\nוכך היה.\n\n🔻 ומה קרה מאז?\n◾ ב־2022 חוקקו חוק חדש (Building Safety Act)\n◾ ב־2025 הוקמה רגולציה חדשה ואושרו 58 המלצות ועדת החקירה\n◾ ב־2025 עדיין קיימים כ-2,000 בנייני דיור ציבורי עם חיפויים מסוכנים\n◾ כמעט 500 מהם אפילו בלי תוכנית שיקום\n◾ לפי דו”ח רשמי 60% מהמבנים המסוכנים בכלל לא אותרו עדיין\n\n🔻 המחיר לתקן את כולם? מעל 16 מיליארד פאונד.\nהמדינה מממנת רק 5.1 מיליארד.\n\nגרנפל הוא לא טרגדיה - הוא פשע.\nפשע תכנוני, מוסרי, כלכלי - שכולו על גבם של אנשים שקופים.\nעד היום, אלפי משפחות בבריטניה ישנות בתוך מלכודת מוות.\n\n\n🇮🇱 ומה אצלנו בישראל?\n🔹 גם כאן אלפי בניינים מחופים באלומיניום או חומרים אחרים שלא עברו בדיקות אש.\n🔹 מגדל מגורים ברמת גן נשרף בגלל חיפוי דליק — ועד היום לא תוקן. הביטוח התנער, אף אחד לא לקח אחריות.\n🔹 בדיקות בטיחות בישראל הן מינימליות, הפיקוח כמעט לא קיים, והאחריות נופלת על הדיירים.\n🔹 לפי מבקר המדינה – אין אפילו מיפוי של המבנים המסוכנים.\n🔹 עשרות בניינים עם חיפויים מתנדנדים, רופפים או דליקים – ממשיכים להתקיים סביבנו בכל יום.\n\nוהשאלה האמיתית היא לא אם זה יקרה – אלא מתי.\nהאם נלמד מגורל גרנפל, או נמתין לאסון משלנו כדי להתעורר?\n\nאם אתם רוצים לשמוע על המקרה, ממליץ לכם לראות את הסרט המלא בנטפליקס - גרנפל: חשיפה. חובה לכל מי שבתחום.\n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #חזיתות_בניין #ניהול_פרויקטים #אדריכלות #בטיחות_בנייה #גרנפל",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7356718899956006914-9kCi?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 11,
+      "like": 10,
+      "support": 0,
+      "love": 0,
+      "insight": 1,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 16,
+      "reposts": 1
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQFu99JYEvk6VA/mp4-720p-30fp-crf28/B4DZhgsFzzHwCA-/0/1753968866857?e=1773982800&v=beta&t=g03l_PZbhnEkOqdqjDiP7AJs4asHYgPpEIObELBVXig",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQFu99JYEvk6VA/videocover-high/B4DZhgsFzzHwCY-/0/1753968842363?e=1773982800&v=beta&t=YhZb71fkGw_iMfT9x5iva-vijgkZIFha72MI2UgVCK4"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7356188538079444992",
+      "share_urn": null,
+      "ugcPost_urn": "7356188536854691840"
+    },
+    "full_urn": "urn:li:ugcPost:7356188536854691840",
+    "posted_at": {
+      "date": "2025-07-30 07:06:58",
+      "relative": "7 months ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1753852018852
+    },
+    "text": "מונטריאול - בניין Îlot Balmoral\n\nהבניין Îlot Balmoral הוא מבנה משרדים בן 13 קומות בלב Quartier des Spectacles, רובע התרבות של מונטריאול. המבנה תוכנן על ידי Provencher Roy, ומעבר ליופי יוצא הדופן, יש עוד כמה פרטים ששווה להכיר:\n\n🔸 החזית עשויה קירות מסך בשילוב זכוכית (SunGuard SN68 UltraClear) - עם מאפייני סינון קרינה וחום ברמה גבוהה. \n\n🔸הדפס קרמי לאורך כל החזית (ceramic pattern) - הדפס לבן עדין על הזכוכית שמווסת את מעבר קרני השמש. פתרון מושלם לאיזון תרמי מבלי לפגוע בראות דרך החזיתות.\n\n🔸 האטריום המרכזי חוצה את המבנה באלכסון בצבע אדום בוהק שתופס את העין והפך לסימן ההיכר של המבנה.\n\n🔸 שני גושים (13 ו-12 קומות) מחוברים בגשר פנימי. בעצם מדובר בשני מבנים שונים שלכל אחד שימוש אחר ומאפשרים חלוקה פנימית,  שיוצרים יחד את רובע התרבות של מונטריאול.\n\n🔸 בעל תקן LEED Gold.\n\nובלילה ? החזית הופכת למסך הקרנה ענק כחלק מהפסטיבלים של הרובע - שילוב נדיר של מעטפת תפקודית עם חוויה אורבנית.\n\n#חזיתות #מעטפת_בניין #חיפוי_זכוכית #LEED #פרויקטים_מהעולם #חדשנות_בתכנון #אדריכלות_קנדה",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacmacpadgacladg-acuacyacoadaadgabrachacwacpacpacv-activity-7356188538079444992-AVX8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 21,
+      "like": 21,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFS8RxfYs3x5A/feedshare-shrink_2048_1536/B4DZhZufGlG8Aw-/0/1753852016777?e=1775088000&v=beta&t=X3d_qAaIQYBKUIsmR-x65UT9AUk3dkhNX6tLgXEomYI",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFS8RxfYs3x5A/feedshare-shrink_2048_1536/B4DZhZufGlG8Aw-/0/1753852016777?e=1775088000&v=beta&t=X3d_qAaIQYBKUIsmR-x65UT9AUk3dkhNX6tLgXEomYI",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGAGe590yOYsw/feedshare-shrink_2048_1536/B4DZhZufHdGgAs-/0/1753852016969?e=1775088000&v=beta&t=cTgbAJoD_0wcyg-MZz4AQpU2PcPm53sBIoMzk86WTBM",
+          "width": 1080,
+          "height": 1349
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEGh-yIhs591g/feedshare-shrink_1280/B4DZhZufH9GQAk-/0/1753852016923?e=1775088000&v=beta&t=gANCIZ71O1MJo7sKqfncNH7PslR8gBIZSW25i5tkoUQ",
+          "width": 1080,
+          "height": 1349
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEsec1UOSg8gw/feedshare-shrink_1280/B4DZhZufGjHwAo-/0/1753852016813?e=1775088000&v=beta&t=GF7nhr-c_MdNYskaokvdAgs5ywQNh_Ne4IvTX53wd7Q",
+          "width": 1080,
+          "height": 1349
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEU5ZurfW5mBw/feedshare-shrink_1280/B4DZhZufHVHYAw-/0/1753852016740?e=1775088000&v=beta&t=l_tX6lteaDlz99mpNMhFD4lLLcQnMRxSARqhrayrVYw",
+          "width": 1080,
+          "height": 1349
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHLd1-peYQySg/feedshare-shrink_1280/B4DZhZufHUGkAk-/0/1753852016498?e=1775088000&v=beta&t=ugSlEqIk5YO2NCmm0aHCCo_C-qfSxOkwc2M0aEn7qxQ",
+          "width": 1080,
+          "height": 1349
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEA1hEbfIBiyw/feedshare-shrink_2048_1536/B4DZhZufHXHsAo-/0/1753852016928?e=1775088000&v=beta&t=R5ud-a_KouXNo_Kx9SL-o4AFwALBB966teU25f465aQ",
+          "width": 1080,
+          "height": 1349
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7355464617470439424",
+      "share_urn": "7355464616056913920",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7355464617470439424",
+    "posted_at": {
+      "date": "2025-07-28 07:10:22",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1753679422729
+    },
+    "text": "״קבלן״ חיפויים ?! \n\nתוספת המילה ״קבלן״ בתחילת המשפט לא באמת משקפת את כל האחריות, הרצינות, המומחיות והידע\n\nיש לנו בארץ בעיה גדולה -\nבתחום חיפויי הבניין אין רגולציה. אין תקן שמגדיר מה ההכשרה הנדרשת. אין גוף שמסמיך קבלן חיפויים. להיות שכזה, אין רישיון. אין פיקוח. אין אכיפה - ובעיקר חסר ידע בצד של קבלני בנייה ויזמים כדי ״לסנן״\n\nוזה נכון גם היום, בשנת 2025.\n\nזה אומר שכל אדם שרוצה - יכול להציע שירותי תכנון, ייצור והתקנת חיפויים.\nוכשהוא טועה - מי שמשלם את המחיר הם היזמים, קבלני ביצוע ובסוף - דיירים ובטיחותם.\n\nהטעות לא נראית לעין ביום הראשון ולא ביום השני - לפעמים זה אחרי שנתיים, לפעמים אחרי עשר.\n\nויש סיכוי מעל הסביר שחלקי חיפוי יפלו, אריחים יסדקו, צבע יתקלף או קורוזיה תתפתח … \n\nוזה בלי קשר שכנראה ההתנהלות במהלך הביצוע הייתה במקרה הטוב לא משהו ובמקרה הכמעט ודאי חסרת מקצועיות שלא הניחו את דעתם של צוות האתר, הקבלן, היזם ומנהל הפרויקט שנלחם, ״ירק דם״, לא ישן בלילות ובסוף ב״שן ועין״ סיים את האתר באיחור של ״רק״ איזה חודשיים מטופס 4 המיוחל ….\n\nאנחנו מדברים על מעטפת הבניין - אחד האלמנטים הכי קריטיים ובין היקרים ב״רשימת הקניות״ בביצוע הן מבחינת בטיחות, איכות, יופי חזותי, איטום ובידוד - ולמרות הכל התחום הזה עדיין מתנהל כמו שכונה.\n\nהבעיה היא לא טכנית - היא מערכתית.\n\nוהיא תישאר כל עוד לא יהיה סטנדרט מחייב !\n\nנ.ב. אני חלילה לא רוצה לפגוע, להצביע, להאשים או לזלזל בפרנסתם של אנשי מקצוע כאלה או אחרים. זו לא הכוונה - התוכן מקצועי בלבד כדי לשפר ולא חלילה לגרוע.\n\n#חדשנות_בבנייה #מעטפת_הבניין #תכנון_חכם #ניהול_פרויקטים #פתרונות_מהשטח #בנייה_עירונית #קבלנים #אדריכלות_מודרנית #חיפויים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachachacwacpacpack-acuacyacoadaadgabrackachacwacpacpacv-activity-7355464617470439424-LuM5?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 22,
+      "like": 22,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 6,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHIQnneuCCZHQ/feedshare-shrink_800/B4DZhPcGAIG8Ao-/0/1753679421938?e=1775088000&v=beta&t=JIhCisJLrKvtAJeqPT3IWhoGzq02y4CqWSrs2jEViLo",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHIQnneuCCZHQ/feedshare-shrink_800/B4DZhPcGAIG8Ao-/0/1753679421938?e=1775088000&v=beta&t=JIhCisJLrKvtAJeqPT3IWhoGzq02y4CqWSrs2jEViLo",
+          "width": 500,
+          "height": 752
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7354928739723415552",
+      "share_urn": null,
+      "ugcPost_urn": "7354928671377305601"
+    },
+    "full_urn": "urn:li:ugcPost:7354928671377305601",
+    "posted_at": {
+      "date": "2025-07-26 19:40:59",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1753551659518
+    },
+    "text": "מתי בוחרים בפח 2 מילימטר ומתי באלוקובונד?\n\nולמה כולנו קוראים לזה אלוקובונד שזה בכלל שם של מותג גרמני?\n\nאת כל התשובות, ועוד המון מידע שרלוונטי לכל מי שעוסק במעטפת הבניין, אתם תקבלו מהפרק המלא שהקלטנו אני ו- Meir Twik מנכ״ל Anak Group קבוצת ענק ביחד.\n\nרוצים להאזין? הקישור לפרק המלא בתגובה הראשונה\n\n#חדשנות_בבנייה #מעטפת_הבניין #תכנון_חכם #ניהול_פרויקטים #פתרונות_מהשטח #בנייה_עירונית #קבלנים  #חיפויים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachachacwacpacpack-acuacyacoadaadgabrackachacwacpacpacv-activity-7354928739723415552-88Uv?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 10,
+      "like": 10,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGSN6UEwFOy9Q/mp4-720p-30fp-crf28/B4DZhH0qDFH4Bw-/0/1753551657446?e=1773982800&v=beta&t=CquDVkVWEJXB-cxe8hC8AED4zzg6pyBEKntwxXEuEs0",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQGSN6UEwFOy9Q/videocover-high/B4DZhH0qDFH4CI-/0/1753551649418?e=1773982800&v=beta&t=z1ySwowNjmAkHvrtBE_WcrRXOKl1TDIt1rYE36cca64"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7354196139081949186",
+      "share_urn": null,
+      "ugcPost_urn": "7354196137802657792"
+    },
+    "full_urn": "urn:li:ugcPost:7354196137802657792",
+    "posted_at": {
+      "date": "2025-07-24 19:09:53",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1753376993914
+    },
+    "text": "כשמדברים על מעטפת יוצאת דופן - HARPA היא הרפרנס העולמי.\n\nהמבנה משמש כאולם קונצרטים ומרכז כנסים אבל רוב האנשים מגיעים אליו בכלל בגלל התכנון והחזית שלו שהיא אחת האטרקציות הידעות בעיר.\n\nמה הופך את החזית הזו לכל כך מרשימה?\n\n- מעל ל-1000 מודולים תלת-ממדיים מזכוכית ומתכת, שנקראים Quasi-Bricks - מבנה גאומטרי שמגיב לאור, לשלג ולשמיים, בדיוק כמו הבזלת של איסלנד (מה שרואים בתמונות).\n\n- 10 סוגי זכוכית, כולל זכוכית דיכרואית שמשנה צבע בהתאם לזווית התאורה - ככה שהחזית משנה צבע לאורך היום.\n\n- מערכת תאורה פנימית חכמה (LED) שמאפשרת להשתמש בחזיתות כמו מסך בעיקר בחורפים הארוכים עם ימים של 20 שעות חושך שיש באיסלנד.\n\n- החזית עצמה היא חלק מהקונסטרוקציה -היא חלק משלד חכם שמחזיק את עצמו, שומר על אטימות ויוצר חוויה מהכניסה ועד האולמות.\n\n- תכנון לעמידות תרמית מלאה - קיר המסך משלב פתרונות אטימה עם בידוד כפול ופרופילים מותאמים. עמידות רמה A לביצועים טרמיים בקור האיסלנדי.\n\nוהתמונות פשוט מדברות בעד עצמן…\n\n#מעטפת #FaçadeDesign #מעטפת_בניין #חזיתות #אדריכלות #חיפויים #תכנון_אינטגרטיבי #BIPV #Harpa #ArchitectureInspiration #OlafurEliasson #HenningLarsen #FacadeEngineering #BuildingEnvelop",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadg-faaexadedesign-acuacyacoadaadgabrachacwacpacpacv-activity-7354196139081949186-nr3l?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 20,
+      "like": 20,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFDpT7smWJZmA/feedshare-shrink_1280/B4DZg9aaeGHwAk-/0/1753376991938?e=1775088000&v=beta&t=3Qf-Cvw3HX7KHz_aDd2SmO7MiSxvek1YPJJzlJgJu_8",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFDpT7smWJZmA/feedshare-shrink_1280/B4DZg9aaeGHwAk-/0/1753376991938?e=1775088000&v=beta&t=3Qf-Cvw3HX7KHz_aDd2SmO7MiSxvek1YPJJzlJgJu_8",
+          "width": 887,
+          "height": 582
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEj2O4oykL8sg/feedshare-shrink_1280/B4DZg9aae5G8Ao-/0/1753376991778?e=1775088000&v=beta&t=8hW6RZbhld8AzG-hO6mFsvnAM2gBMydCQyP6uB6IuSc",
+          "width": 881,
+          "height": 587
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEnGreJaDTB0A/feedshare-shrink_1280/B4DZg9aaeQG8Ak-/0/1753376991738?e=1775088000&v=beta&t=rJzne2aWP4FybVPZFBLHeieGkNlByohk09H8jR2DDJE",
+          "width": 877,
+          "height": 582
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGNU1ynOihyGA/feedshare-shrink_1280/B4DZg9aad4GgAs-/0/1753376991906?e=1775088000&v=beta&t=6v0ugdz6bAJ5RF2Wyo6QOiGv9UUFH8d6TS67DzupUEo",
+          "width": 902,
+          "height": 663
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7353463290137587712",
+      "share_urn": null,
+      "ugcPost_urn": "7353463250585292801"
+    },
+    "full_urn": "urn:li:ugcPost:7353463250585292801",
+    "posted_at": {
+      "date": "2025-07-22 18:37:49",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1753202269110
+    },
+    "text": "מעטפת ? אם כבר אז לאתר בנייה כולו ולא רק לחזיתות\n\nמה שאתם רואים בסרטון - זה בדיוק זה. כיפה ענקית שמתנפחת מעל אתר בנייה שלם שהוקמה בג'ינאן, סין.\n\n- עלות מדווחת להקמה - 50 מיליון דולר!\n\n- גובה: כ-50 מטר\n\n- שטח כיסוי: כ-20,000 מ״ר\n\n- חומר: בד פוליאסטר מצופה PVDF\n\n- מבנה: נתמך על ידי לחץ אוויר שלילי, נשמר באמצעות ארבעה מאווררים חזקים\n\n- פתרונות סביבתיים: מערכת סינון אבק, מאווררים להחלפת אוויר ושמירה על לחות/טמפרטורה\n\n\nלמה לעשות כזה מהלך (מקווה שזה ברור לכולנו אבל…)?\n\n- בידוד של רעש ואבק: התושבים הסמוכים כמעט שלא מרגישים את פעילות האתר עם ירידה ב80% ברעש וכמעט 100% בפליטות אבלק\n\n- מהירות פריסה: בעת הצורך ניתן להקים ולפרק במהירות, מה שמאפשר גמישות בתפעול בלב סביבה עירונית\n\n- תנאי עבודה פנימיים נאותים: מאפשר עבודה תחת מבנה סגור ומגן על העובדים מחשיפה לשמש ואקלים בעייתי\n\nזה פתרון שעושה לכולם חיים קלים-  לקבלנים לעמוד בזמנים בלי לחכות לאישורים מיוחדים, ולתושבים להמשיך לישון בלילה.\n\nהסינים באמת מקדימים את העולם, ואצלנו זה כנראה לא יקרה… כי תראו כמה זה יקר\n\nאבל אולי הגיע הזמן לחשוב גם בארץ על פתרונות כאלה שיקלו לכולם על החיים.\n\n#חדשנות_בבנייה #מעטפת_הבניין #תכנון_חכם #ניהול_פרויקטים #פתרונות_מהשטח #בנייה_עירונית #קבלנים #אדריכלות_מודרנית #חיפויים #רעש_אתרי_בנייה",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachachacwacpacpack-acuacyacoadaadgabrackachacwacpacpacv-activity-7353463290137587712-56xl?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 5,
+      "like": 5,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGbjh9Na6lruQ/mp4-720p-30fp-crf28/B4DZgy_3VNHsBw-/0/1753202266093?e=1773982800&v=beta&t=z5T45U2zVQKhcgFyDPMS2RwdyR4CCPzBEBNy9EJSexw",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQGbjh9Na6lruQ/videocover-high/B4DZgy_3VNHsCI-/0/1753202261584?e=1773982800&v=beta&t=sU3kdupqnUOBL5Gj_89TZY2fCbfvdefi8iL4Cd9odvc"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7352755941060022273",
+      "share_urn": "7352755939705290755",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7352755941060022273",
+    "posted_at": {
+      "date": "2025-07-20 19:47:03",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1753033623948
+    },
+    "text": "איזה שאלות לשאול לגבי החומר כשאתם בוחרים לבצע מעטפת באלומיניום או בונד ACP ?\n\nזו שאלה שאני שומע לא מעט.\n\nאז אני עונה: זה לא רק המחיר. זה לדעת לשאול את השאלות הנכונות.\n\nהנה כמה דברים שאסור להתעלם מהם כשאתם בוחרים את ספק החומרים הפעם בדגש על אלומיניום או בונד ACP (״אלוקובונד״ בשפת העם)\n\n✅ מה עובי הפח?\n שני מילימטר זה הסטנדרט בארץ, אבל זה חייב להיות גם המוצר שאתה מקבל בפועל.\n יש כאלה שמורידים לעובי של 1.8 וגם ראיתי 1.6 חייבים להיות ערניים ולדרוש תעודות \n\n✅ איזו סגסוגת?\n אלומיניום זה לא רק ״אלומיניום״.\n יש סגסוגות שונות, ויש כאלה שפשוט לא מחזיקות במלח ולחות כמו שיש לנו בארץ.\n\n✅ איפה מייצרים את החומר?\nסין, טורקיה, אירופה - זה לא אותו דבר.\nואני לא רומז מה לבחור בכל מקום אפשר להשיג איכותי ולא איכותי \n(הבחירה בידכם - רק תשאלו את השאלות הנכונות)\n\n✅ איזה צבע? ואיך הוא נצבע?\nיש צביעה בגליל (coil coating) ויש צביעה ידנית - הבדל של שמיים וארץ.\nויש הבדל בין צבע של 2 שכבות לבין 3. עם מיקרונאז׳ גבוהה מספיק ולפעמים לא מספיק\nפוליאסטר, PVDF, - לא הכל אותו הדבר.\nתוודא שאתה יודע מה ההבדל\n\n✅ (טיפ למתקדמים) אפילו מה סוג הניילון שמגיע על החיפוי אפשר ואפילו חשוב לבדוק !?\nרוב האנשים לא יודעים, אבל אם לא מסירים את הניילון תוך חודש-חודשיים מהחיפוי הוא נשאר על הפח, ואז לפרק אותו זה כמו לגרד פצפצים עם פינצטה.\nניילון עם עובי נכון עם שכבת הגנה טובה יותר לUV זה חובה ולא המלצה.\nאל תתפתו לבחור קבלן רק לפי הצעת מחיר.\n\nתשאלו שאלות. תבקשו ניירת, תדרשו מסמכים מהיצרן ומעבדות.\n\nכי כשזה על הקיר - כבר מאוחר מדי.\n\n#חדשנות_בבנייה #מעטפת_הבניין #תכנון_חכם #ניהול_פרויקטים #פתרונות_מהשטח #בנייה_עירונית #קבלנים #אדריכלות_מודרנית #חיפויים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachachacwacpacpack-acuacyacoadaadgabrackachacwacpacpacv-activity-7352755941060022273-Dkqt?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 9,
+      "like": 9,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGZfB9xtuT1XQ/feedshare-shrink_1280/B4DZgo8fYvHYAk-/0/1753033622926?e=1775088000&v=beta&t=o2vu3Rv0oaeZsclWsbEuJJ5dtdFnD8IT4FN1zwg7usw",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGZfB9xtuT1XQ/feedshare-shrink_1280/B4DZgo8fYvHYAk-/0/1753033622926?e=1775088000&v=beta&t=o2vu3Rv0oaeZsclWsbEuJJ5dtdFnD8IT4FN1zwg7usw",
+          "width": 1280,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7351652034472820736",
+      "share_urn": "7351652033113767936",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7351652034472820736",
+    "posted_at": {
+      "date": "2025-07-17 18:40:32",
+      "relative": "7 months ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1752770432108
+    },
+    "text": "פרויקט תכנון ופיקוח עליון מעטפת מוק-אפ בפרויקט אלתא באר שבע שביצענו בשיתוף פעולה עם Yael Gur ו- Giora Gur.\n\nייצור האלומניום: Anak Group קבוצת ענק Meir Twik.\nספקית HPL: חברת סוכית. \n\nאתמול ירדנו יחד לשטח.\n\nשמחים לשתף איתכם פעולה!\n\n#חדשנות_בבנייה #מעטפת_בניין #תכנון #ניהול_פרויקטים  #קבלנים #אדריכלות_מודרנית #חיפויים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachachacwacpacpack-acuacyacoadaadgabrachacwacpacpacv-activity-7351652034472820736-q2AH?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 12,
+      "like": 12,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFkUAlkVfbz_A/feedshare-shrink_1280/B4DZgZQkZYHsAk-/0/1752770431241?e=1775088000&v=beta&t=WVybGYLMlrbiMeZ5I-FDFhSwcje6rE7hxzCpH3nKBIA",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFkUAlkVfbz_A/feedshare-shrink_1280/B4DZgZQkZYHsAk-/0/1752770431241?e=1775088000&v=beta&t=WVybGYLMlrbiMeZ5I-FDFhSwcje6rE7hxzCpH3nKBIA",
+          "width": 714,
+          "height": 1291
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7351306787007979521",
+      "share_urn": null,
+      "ugcPost_urn": "7351306684113334272"
+    },
+    "full_urn": "urn:li:ugcPost:7351306684113334272",
+    "posted_at": {
+      "date": "2025-07-16 19:48:38",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1752688118698
+    },
+    "text": "משבר כוח האדם בענף הבנייה הוא מטורף. \n\nלפעמים זה מרגיש שאפילו קשה לגייס פקידה. \n\nאיך מתמודדים עם זה?\n\nנגענו בכך בפרק שצילמתי עם Meir Twik מנכ״ל Anak Group קבוצת ענק. \n\nרוצים לצפות בפרק המלא? הקישור בתגובה הראשונה.\n\n#חדשנות_בבנייה #מעטפת_הבניין #תכנון_חכם #ניהול_פרויקטים #פתרונות_מהשטח #בנייה_עירונית #קבלנים #אדריכלות_מודרנית #חיפויים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachachacwacpacpack-acuacyacoadaadgabrackachacwacpacpacv-activity-7351306787007979521-Kmqf?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 5,
+      "like": 5,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 4,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF4XaIqi5KiYA/mp4-720p-30fp-crf28/B4DZgUWeopH8Bw-/0/1752688115554?e=1773982800&v=beta&t=BV7bDl3SN4sA4xkQjZWNcLR2Nc5t6EYhX7Ny2Zh0Fsw",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQF4XaIqi5KiYA/videocover-high/B4DZgUWeopH8CI-/0/1752688113116?e=1773982800&v=beta&t=6Ou5FCJa6vTAJoXsaj1lWZhvatapm3OjaLWErJcw6t4"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7350931928352526339",
+      "share_urn": null,
+      "ugcPost_urn": "7350931927031332866"
+    },
+    "full_urn": "urn:li:ugcPost:7350931927031332866",
+    "posted_at": {
+      "date": "2025-07-15 18:59:05",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1752598745430
+    },
+    "text": "סגרת קבלן לביצוע עבודות מעטפת וביום הראשון לעבודה אתה רואה את זה: (וידאו מצורף)\n\nדופק, טנדר וסט כלים - \n \nלא תמיד רואים את זה במפגש הראשון או השני \nאבל רואים את זה בבירור כבר בחודש הראשון של העבודה \nהוותיקים כאן בטוח מכירים מה הסימפטומים של קבלנים לא איכותיים, חסרי אחריות, שאין להם שום פחד או מחשבה בענייני איכות בטיחות ולוחות זמנים.\n\nאל תוותרו על תיכנון חכם, על ליווי מקצועי ופיקוח עליון במהלך הפרויקטים שלכם במעטפת - כי מהר מאוד זה ״עולה״ לנתיב הקריטי וכל עשר אלף שחסכת עולה לך 100,000 אלף - המכפלות ברורות.\n\nהזול = עולה ביוקר.\n\n#חדשנות_בבנייה #מעטפת_הבניין #תכנון_חכם #ניהול_פרויקטים #פתרונות_מהשטח #בנייה_עירונית #קבלנים #אדריכלות_מודרנית #חיפויים",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacjadfacwacladgabrachachacwacpacpack-acuacyacoadaadgabrackachacwacpacpacv-activity-7350931928352526339-2Cin?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 8,
+      "like": 5,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 3,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEGeCyO9FOjyw/mp4-720p-30fp-crf28/B4EZgMnbghGYB4-/0/1752558323124?e=1773982800&v=beta&t=7L_apvYhOoMf_RHs88EQl9LMnfexfEc5M6og3wHr0fA",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4E05AQEGeCyO9FOjyw/videocover-high/B4EZgMnbghGYCQ-/0/1752558322076?e=1773982800&v=beta&t=YPuAWqF4TnT2PxRiR6Pv11c4CJZdGOLlzPdIu9rf2xg"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7350211465544368128",
+      "share_urn": null,
+      "ugcPost_urn": "7350211464537767936"
+    },
+    "full_urn": "urn:li:ugcPost:7350211464537767936",
+    "posted_at": {
+      "date": "2025-07-13 19:16:13",
+      "relative": "7 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1752426973711
+    },
+    "text": "אם הייתה לך ספרייה כזו בשכונה - היית מתחיל לקרוא ספרים …\n\nבפרויקט Liverpool Civic Place באוסטרליה נבנתה Yellamundie Library - אחת הספריות הציבוריות המרשימות בעולם.\n\nמה כל כך מיוחד בה?\n\nמעטפת קירות מסך ביוניטים בעלי מערכת שלוש שכבות עם הדפסות קרמיות ופינויים בתוך הזכוכיות בגדלים וצורות:\n- רמת בידוד תרמי ואקוסטי\n- הפחתת מעבר חום השמש בקיץ וסינון קרינת UV\n- שימור על טמפרטורת המבנה הפנימי בחורף\n- ההצללה הפנימית יוצאת דופן שבוצע בצורה פנומנלית על ידי הדפסה קרמית סופר מדוייקת\n- כמובן הכי חשוב מבחינה אדריכלית זה העיצוב והמראה החיצוני והפנימי\n\nאם זה לא מספיק - חיפוי האלומיניום בתלייה יבשה, שבוצע בחלקים שונים בפרויקט בצורות גיאומטריות מורכבות הוא שיוצר ״זרימה״ יפה על החזיתות והכי חשוב השילוב של החיפוי בכל הפינויים הגדולים העגולים בכל היוניטים של קירות המסך.\n\nבנוסף בכל יוניט ויוניט משולב סוג של ״בד-גלילה״ שגם הוא בוצע בצורה מיוחדת עם בד שמוטבעות עליו צורות שונות שמופעל ידני ו/או אוטומטי והוא נותן שכבת הגנה למעבר אור חזק לתוך אולמי הקריאה של הספרייה.\n\nתכנון מדוקדק, משרד אדריכלים fjcstudio ברמה גבוהה והרבה מחשבה לפני מעשה יוצרים - יצירות מופת.\n\nחשוב לציין,\nהמבנה כולו עומד בסטנדרטים הכי מחמירים של בנייה ירוקה שגם חוסכת כסף לקבלן: דירוג 6 כוכבים של Green Star (דירוג אוסטרלי מקביל ל-LEED Platinum)\n\nומעבר לכל זה - הספרייה נכנסה לרשימת 4 הספריות הציבוריות היפות בעולם לשנת 24. \n\nאני אחד שקורא - ולא יודע מה איתכם אבל אני רוצה לקרוא יותר כשיש ספרייה כזאת בעיר \n\n#מעטפת_בניין #ספרייה_ציבורית #חזיתות #אדריכלות #עיצוב_עירוני #תכנון_עירוני #אוסטרליה #חדשנות_אדריכלית #YellamundieLibrary #LiverpoolCivicPlace #FacadeDesign #UrbanArchitecture #GreenBuilding",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadgabrachacwacpacpacv-acxadaadeacpacpackabradcacpachacladeacpadg-activity-7350211465544368128-kts6?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 14,
+      "like": 13,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQE2cj6OVGEfMg/feedshare-shrink_2048_1536/B4DZgEyX7sGkAw-/0/1752426972074?e=1775088000&v=beta&t=i0tvHc4JmxXo0RktlU59u4hd32ZPnKizwCi9Oj_zF1o",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE2cj6OVGEfMg/feedshare-shrink_2048_1536/B4DZgEyX7sGkAw-/0/1752426972074?e=1775088000&v=beta&t=i0tvHc4JmxXo0RktlU59u4hd32ZPnKizwCi9Oj_zF1o",
+          "width": 2048,
+          "height": 1366
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFzP24JqCtd9A/feedshare-shrink_1280/B4DZgEyX76HkAo-/0/1752426971917?e=1775088000&v=beta&t=Z-DwGWulKdU_y0HN9T3SxS2o6-ZzfPAlkzZZfG06TIU",
+          "width": 1280,
+          "height": 1919
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEdbRmzm0CJoQ/feedshare-shrink_2048_1536/B4DZgEyX7_GsAo-/0/1752426972540?e=1775088000&v=beta&t=LIl0_bdF37gxo-_JdQ3LSvDVDVFGO4UcnycjfN0s1mA",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFXSgjvqFOgKA/feedshare-shrink_2048_1536/B4DZgEyX6sHAAo-/0/1752426972212?e=1775088000&v=beta&t=fDrUWUkFTvVRcxY9U3zQyQZoe_gyPI6NRDC0QBo03o4",
+          "width": 750,
+          "height": 422
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7349452681259671552",
+      "share_urn": null,
+      "ugcPost_urn": "7349452680194330624"
+    },
+    "full_urn": "urn:li:ugcPost:7349452680194330624",
+    "posted_at": {
+      "date": "2025-07-11 17:01:05",
+      "relative": "8 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1752246065440
+    },
+    "text": "רואים את המבנה הזה? כנראה העתיד כבר כאן !\n\nברוב הפרויקטים שאנחנו מכירים חזית זה קודם כל “הקליפה”  - יפה מבחוץ, מבודדת מבפנים.\n\nאבל מה קורה כשמחליטים שהחזית היא הלב של הפרויקט?\n\nSun Rock בטייוואן הוא דוגמה בדיוק לזה. הם לקחו את זה הרבה צעדים כדי קדימה\nלמה זה העתיד? \n\n1. פאנלים על כל החזיתות ולא רק על הגג - 4,000 מ״ר חיפוי חזיתות, היקפיות ופנימיות. כל לוח תוכנן לפי זווית השמש כדי לספק מקסימום אנרגיה. וכל זה בשליטה ממוחשבת מלאה.\n\n2. תכנון מבוסס אנליזה\nהצורה הכדורית של החזית נבחנה באמצעות מודלים של קרינת שמש לאורך שעות ותקופות - לפי זה נקבעה הצורה הסופית כדי להרוויח ממנה הכי הרבה אנרגיה וחסכון.\n\n3. חשמל לשימוש עצמי ולא רק, הבניין מפיק כ־1.7 מיליון קו״ש בשנה -שווה לשריפה של 85 טון נפט במובנים של אנרגיה!\n\n4. זוויות וכיוון 10 עד 45 מעלות בצורה מבוקרת וחכמה תלוי כיווני השמש\n\nלמה זה חשוב לנו?\n\nכי ככה נראה העתיד. החזית היא חלק מהדרך להרוויח מהמבנה. ולשמור על הסביבה.\n\nמה המשמעות לישראל?\n\nאנחנו שטופי שמש - והרבה מבנים עם פוטנציאל להתלבש על חזיתות סולאריות.\nSun Rock הוא מודל שאפשר להפוך אותו להשראה.\n\nלאט לאט יגיע אלינו.\n\n#חזיתות #חדשנות_בבנייה #מעטפת_הבניין #אדריכלות_בתקציב #תכנון_חכם #אנרגיה_מתחדשת #solar_facade #בנייה_ירוקה #building_envelope #facadedesign #אדריכלות #פוטוולטאי #טכנולוגיה_בבנייה #cladding #sustainablearchitecture #mvrdv #sunrock",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacmacpadgacladg-acnacjadfacwacladgabrachachacwacpacpack-activity-7349452681259671552-dIyL?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 13,
+      "like": 13,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 2,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGCW3q2EYN7Lg/feedshare-shrink_2048_1536/B4DZf6AQycG8Ao-/0/1752246063924?e=1775088000&v=beta&t=ISxqqtTMgW5z8NwkOnryBdZ9Q4UGU6diYIWfaPQyggs",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGCW3q2EYN7Lg/feedshare-shrink_2048_1536/B4DZf6AQycG8Ao-/0/1752246063924?e=1775088000&v=beta&t=ISxqqtTMgW5z8NwkOnryBdZ9Q4UGU6diYIWfaPQyggs",
+          "width": 1920,
+          "height": 1356
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH0Bdfr4iIPpw/feedshare-shrink_2048_1536/B4DZf6AQxdGgAo-/0/1752246063542?e=1775088000&v=beta&t=Glwpy9k1yIQ1KS_b_6nMT4MjzmWfPZmGbtI3VlhaBBM",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEumxZbscw6Pw/feedshare-shrink_1280/B4DZf6AQyGGYAk-/0/1752246062749?e=1775088000&v=beta&t=sC8AohkQ-UqZdmvO0VU06OjDpbiBOb_t8o0OGxt7B-4",
+          "width": 848,
+          "height": 1200
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE3t-TOWDSpuw/feedshare-shrink_1280/B4DZf6AQxpGkAk-/0/1752246063291?e=1775088000&v=beta&t=xx-EfWCXYUqZ1FrO18fHELou9mMQAgNYBFPFffAC-E4",
+          "width": 1280,
+          "height": 1541
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjczMDk2MzM5OTgwMjcxNjk3OTItMTc0Mjc1MjU1MTUwNg=="
+  }
+]

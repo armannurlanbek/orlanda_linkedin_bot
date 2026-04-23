@@ -1,0 +1,537 @@
+{
+  "generated_at": "2026-03-18T11:41:14.556530+00:00",
+  "input_posts": 148,
+  "overall": {
+    "engagement_sum": 2372,
+    "engagement_avg": 16.027027027027028,
+    "engagement_median": 10.0,
+    "reactions_sum": 2081,
+    "reactions_avg": 14.06081081081081,
+    "comments_sum": 252,
+    "comments_avg": 1.7027027027027026,
+    "reposts_sum": 39,
+    "reposts_avg": 0.2635135135135135,
+    "engagement_p90": 41.0
+  },
+  "reaction_mix_total": {
+    "like": 1987,
+    "love": 30,
+    "support": 2,
+    "insight": 25,
+    "celebrate": 31,
+    "funny": 6
+  },
+  "by_month": {
+    "2024-01": {
+      "count": 8,
+      "engagement_sum": 5,
+      "engagement_avg": 0.625
+    },
+    "2024-02": {
+      "count": 7,
+      "engagement_sum": 8,
+      "engagement_avg": 1.1428571428571428
+    },
+    "2024-03": {
+      "count": 4,
+      "engagement_sum": 11,
+      "engagement_avg": 2.75
+    },
+    "2024-04": {
+      "count": 5,
+      "engagement_sum": 11,
+      "engagement_avg": 2.2
+    },
+    "2025-01": {
+      "count": 5,
+      "engagement_sum": 90,
+      "engagement_avg": 18.0
+    },
+    "2025-02": {
+      "count": 10,
+      "engagement_sum": 102,
+      "engagement_avg": 10.2
+    },
+    "2025-03": {
+      "count": 9,
+      "engagement_sum": 69,
+      "engagement_avg": 7.666666666666667
+    },
+    "2025-07": {
+      "count": 12,
+      "engagement_sum": 184,
+      "engagement_avg": 15.333333333333334
+    },
+    "2025-08": {
+      "count": 18,
+      "engagement_sum": 344,
+      "engagement_avg": 19.11111111111111
+    },
+    "2025-09": {
+      "count": 19,
+      "engagement_sum": 363,
+      "engagement_avg": 19.105263157894736
+    },
+    "2025-10": {
+      "count": 1,
+      "engagement_sum": 3,
+      "engagement_avg": 3.0
+    },
+    "2025-12": {
+      "count": 8,
+      "engagement_sum": 264,
+      "engagement_avg": 33.0
+    },
+    "2026-01": {
+      "count": 19,
+      "engagement_sum": 470,
+      "engagement_avg": 24.736842105263158
+    },
+    "2026-02": {
+      "count": 16,
+      "engagement_sum": 316,
+      "engagement_avg": 19.75
+    },
+    "2026-03": {
+      "count": 7,
+      "engagement_sum": 132,
+      "engagement_avg": 18.857142857142858
+    }
+  },
+  "by_post_type": {
+    "quote": {
+      "count": 6,
+      "engagement_sum": 14,
+      "engagement_avg": 2.3333333333333335
+    },
+    "regular": {
+      "count": 142,
+      "engagement_sum": 2358,
+      "engagement_avg": 16.6056338028169
+    }
+  },
+  "by_media_type": {
+    "image": {
+      "count": 59,
+      "engagement_sum": 515,
+      "engagement_avg": 8.728813559322035
+    },
+    "images": {
+      "count": 47,
+      "engagement_sum": 1400,
+      "engagement_avg": 29.78723404255319
+    },
+    "video": {
+      "count": 35,
+      "engagement_sum": 441,
+      "engagement_avg": 12.6
+    },
+    "unknown": {
+      "count": 7,
+      "engagement_sum": 16,
+      "engagement_avg": 2.2857142857142856
+    }
+  },
+  "top_posts": {
+    "by_engagement": [
+      {
+        "posted_at": "2025-08-31T18:30:02+00:00",
+        "month": "2025-08",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 94,
+        "total_reactions": 81,
+        "comments": 13,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acgacjadeacpacracsacladg-acnacmacpadgacladg-activity-7367956848940847104-_ZGM?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "3 מיליארד דולר לבניין אחד שהושק בניו יורק השבוע!   ב-Midtown East בניו יורק הושלם השבוע אחד המגדלים המורכבים בעולם - המטה החדש של JPMorganChase  ב- park avenue בעלות משוערת של 3 מיליארד דולר!  אתם בטח שואלים לאן הכסף הל…",
+        "full_urn": "urn:li:ugcPost:7367950670420799488"
+      },
+      {
+        "posted_at": "2025-01-28T20:23:23+00:00",
+        "month": "2025-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 72,
+        "total_reactions": 70,
+        "comments": 1,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%96%D7%94-%D7%94%D7%AA%D7%97%D7%99%D7%9C-%D7%9E%D7%A1%D7%95%D7%91%D7%9A-%D7%96%D7%94-%D7%94%D7%9E%D7%A9%D7%99%D7%9A-%D7%9E%D7%A1%D7%95%D7%91%D7%9A-%D7%90%D7%91%D7%9C-%D7%94%D7%AA%D7%95%D7%A6%D7%90%D7%94-activity-7290087081802948608-lYNs?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+        "text_preview": "זה התחיל מסובך, זה המשיך מסובך, אבל התוצאה שווה מיליון תמונות!  מגדל ב.ס.ר \"שמש אדומה\" פח אלומיניום 2 מ״מ ראשון לציון ביצוע: קבוצת רב בריח מרחק מהים: כ-1 ק״מ קו אווירי גובה כ-120 מטר כותרת פלדה עם אגד: 33×33 מ׳ משקל הכו…",
+        "full_urn": "urn:li:ugcPost:7290087080850870272"
+      },
+      {
+        "posted_at": "2025-12-21T17:24:03+00:00",
+        "month": "2025-12",
+        "post_type": "regular",
+        "media_type": "video",
+        "engagement": 61,
+        "total_reactions": 48,
+        "comments": 12,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7408542781326991360-xfkG?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "למי שפספס את יצירת המופת שפרסמתי בשבוע שעבר, עוד הצצה על המבנה מבית Zaha Hadid Architects. ממליץ לצפות עד הסוף  הפוסט הקודם בתגובה עם כל הפרטים על המבנה  #נדלן #מעטפת",
+        "full_urn": "urn:li:ugcPost:7408542687651573762"
+      },
+      {
+        "posted_at": "2025-12-24T18:28:18+00:00",
+        "month": "2025-12",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 56,
+        "total_reactions": 51,
+        "comments": 5,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%94%D7%9E%D7%92%D7%94-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A9%D7%9C-nvidia-%D7%99%D7%95%D7%A6%D7%90-%D7%9C%D7%93%D7%A8%D7%9A-%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA-activity-7409646114741800960-RocF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "המגה-פרויקט של NVIDIA יוצא לדרך: \"החללית\" נוחתת בקריית טבעון!  עכשיו אחרי שזה רשמי וחתום: ענקית הטכנולוגיה בעלת השווי הגבוה בעולם, NVIDIA, בחרה בקריית טבעון להקמת קמפוס הענק החדש שלה. מדובר באחד המיזמים ההנדסיים השאפתני…",
+        "full_urn": "urn:li:ugcPost:7409646113831636992"
+      },
+      {
+        "posted_at": "2026-01-11T17:57:02+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 54,
+        "total_reactions": 47,
+        "comments": 6,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7416161226965114880-6W8L?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "כבר כתבתי פה בעבר על בניינים ששואבים השראה מהסביבה הטבעית שלהם, אבל חברת האדריכלים MAD Architects לקחה את הרעיון צעד אחד קדימה עם המבנה המטורף הזה.   שם הפרויקט: One River North מיקום: רובע האומנות בדנוור, קולוראדו  שנת…",
+        "full_urn": "urn:li:ugcPost:7416161225639682048"
+      },
+      {
+        "posted_at": "2026-01-05T07:00:06+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 51,
+        "total_reactions": 45,
+        "comments": 5,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7413821580427911169-Up0Q?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "בא לכם קפה? אז שווה לכם לקפוץ למשרדים בפרויקט  מיקום: Conegliano איטליה  אדריכל מעטפת: Karim Zambon שנת בנייה: 2024  ספקי מתכת: Trespa   לא עוד Super tall building,  באיזור שקט בצפון איטליה נבנו המשרדים הראשיים של חברת…",
+        "full_urn": "urn:li:ugcPost:7413704545236783104"
+      },
+      {
+        "posted_at": "2026-02-17T18:30:06+00:00",
+        "month": "2026-02",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 51,
+        "total_reactions": 43,
+        "comments": 6,
+        "reposts": 2,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-adaaclacjaddacgacxaco-acuacyacoadaadg-activity-7429577901886308352-Fr82?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "היישר ממשרדיה של Zaha Hadid Architects בלונדון הגיע אלי לפודקאסט יצחק בלפור סמון (Yitzhak B Samoun), אדריכל שותף בכיר של המשרד!  השבוע עולה פרק באמת יוצא דופן בסידרת הפודקאסטים שלי בנושא המעטפת, עם איש מיוחד, אדריכל מוכ…",
+        "full_urn": "urn:li:ugcPost:7429565627100733441"
+      },
+      {
+        "posted_at": "2025-12-30T17:30:04+00:00",
+        "month": "2025-12",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 49,
+        "total_reactions": 47,
+        "comments": 1,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7411805786059784193--W0L?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "אחרי 3 שיפוצים מאז שהוקם, ממשלת קנדה שילמה עוד 500 מיליון דולר כדי להפוך את מרכז הכנסים הזה לאחד ממרכזי הכנסים הגדולים והמרשימים ביותר בקנדה, והיחיד בקנה מידה בינלאומי במערב קנדה.    +מיקום: קלגרי, קנדה +אדריכלים:, STAN…",
+        "full_urn": "urn:li:ugcPost:7411794943913918465"
+      },
+      {
+        "posted_at": "2025-09-09T19:48:50+00:00",
+        "month": "2025-09",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 46,
+        "total_reactions": 42,
+        "comments": 4,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%91%D7%A0%D7%99%D7%99%D7%9F-%D7%94%D7%A1%D7%A4%D7%99%D7%A8%D7%9C%D7%94-%D7%9E%D7%98%D7%99%D7%95%D7%95%D7%90%D7%9F-tao-zhu-yin-yuan-activity-7371238168227995648-duXE?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "בניין הספירלה מטיוואן - Tao Zhu Yin Yuan  הפרויקט שתוכנן על ידי האדריכל Vincent Callebaut Architectures, Paris ונבנה בין השנים 2013-2018 תופס את העין גם בצורה המיוחדת וגם בחזית   תחשבו על המגדלים של כיכר המדינה של Alume…",
+        "full_urn": "urn:li:ugcPost:7371238166940454912"
+      },
+      {
+        "posted_at": "2025-08-19T05:30:03+00:00",
+        "month": "2025-08",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 46,
+        "total_reactions": 39,
+        "comments": 7,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadgabrachacwacpacpacv-facadeengineering-activity-7363411904540684288-YqPo?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "שלוש שכבות של מעטפת ?! רק בסינגפור | Oasia Hotel Downtown    במרכז סינגפור, מתנשא המגדל הזה לגובה של 27 קומות (193 מ׳) שמגדיר מחדש מהי מעטפת בניין.  WOHA Architects תכננו כאן מערכת מעטפת תלת-שכבתית שאולי נראה בעתיד ביות…",
+        "full_urn": "urn:li:ugcPost:7363190928511033345"
+      }
+    ],
+    "by_reactions": [
+      {
+        "posted_at": "2025-08-31T18:30:02+00:00",
+        "month": "2025-08",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 94,
+        "total_reactions": 81,
+        "comments": 13,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acgacjadeacpacracsacladg-acnacmacpadgacladg-activity-7367956848940847104-_ZGM?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "3 מיליארד דולר לבניין אחד שהושק בניו יורק השבוע!   ב-Midtown East בניו יורק הושלם השבוע אחד המגדלים המורכבים בעולם - המטה החדש של JPMorganChase  ב- park avenue בעלות משוערת של 3 מיליארד דולר!  אתם בטח שואלים לאן הכסף הל…",
+        "full_urn": "urn:li:ugcPost:7367950670420799488"
+      },
+      {
+        "posted_at": "2025-01-28T20:23:23+00:00",
+        "month": "2025-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 72,
+        "total_reactions": 70,
+        "comments": 1,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%96%D7%94-%D7%94%D7%AA%D7%97%D7%99%D7%9C-%D7%9E%D7%A1%D7%95%D7%91%D7%9A-%D7%96%D7%94-%D7%94%D7%9E%D7%A9%D7%99%D7%9A-%D7%9E%D7%A1%D7%95%D7%91%D7%9A-%D7%90%D7%91%D7%9C-%D7%94%D7%AA%D7%95%D7%A6%D7%90%D7%94-activity-7290087081802948608-lYNs?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+        "text_preview": "זה התחיל מסובך, זה המשיך מסובך, אבל התוצאה שווה מיליון תמונות!  מגדל ב.ס.ר \"שמש אדומה\" פח אלומיניום 2 מ״מ ראשון לציון ביצוע: קבוצת רב בריח מרחק מהים: כ-1 ק״מ קו אווירי גובה כ-120 מטר כותרת פלדה עם אגד: 33×33 מ׳ משקל הכו…",
+        "full_urn": "urn:li:ugcPost:7290087080850870272"
+      },
+      {
+        "posted_at": "2025-12-24T18:28:18+00:00",
+        "month": "2025-12",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 56,
+        "total_reactions": 51,
+        "comments": 5,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%94%D7%9E%D7%92%D7%94-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A9%D7%9C-nvidia-%D7%99%D7%95%D7%A6%D7%90-%D7%9C%D7%93%D7%A8%D7%9A-%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA-activity-7409646114741800960-RocF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "המגה-פרויקט של NVIDIA יוצא לדרך: \"החללית\" נוחתת בקריית טבעון!  עכשיו אחרי שזה רשמי וחתום: ענקית הטכנולוגיה בעלת השווי הגבוה בעולם, NVIDIA, בחרה בקריית טבעון להקמת קמפוס הענק החדש שלה. מדובר באחד המיזמים ההנדסיים השאפתני…",
+        "full_urn": "urn:li:ugcPost:7409646113831636992"
+      },
+      {
+        "posted_at": "2025-12-21T17:24:03+00:00",
+        "month": "2025-12",
+        "post_type": "regular",
+        "media_type": "video",
+        "engagement": 61,
+        "total_reactions": 48,
+        "comments": 12,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7408542781326991360-xfkG?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "למי שפספס את יצירת המופת שפרסמתי בשבוע שעבר, עוד הצצה על המבנה מבית Zaha Hadid Architects. ממליץ לצפות עד הסוף  הפוסט הקודם בתגובה עם כל הפרטים על המבנה  #נדלן #מעטפת",
+        "full_urn": "urn:li:ugcPost:7408542687651573762"
+      },
+      {
+        "posted_at": "2026-01-11T17:57:02+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 54,
+        "total_reactions": 47,
+        "comments": 6,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7416161226965114880-6W8L?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "כבר כתבתי פה בעבר על בניינים ששואבים השראה מהסביבה הטבעית שלהם, אבל חברת האדריכלים MAD Architects לקחה את הרעיון צעד אחד קדימה עם המבנה המטורף הזה.   שם הפרויקט: One River North מיקום: רובע האומנות בדנוור, קולוראדו  שנת…",
+        "full_urn": "urn:li:ugcPost:7416161225639682048"
+      },
+      {
+        "posted_at": "2025-12-30T17:30:04+00:00",
+        "month": "2025-12",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 49,
+        "total_reactions": 47,
+        "comments": 1,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7411805786059784193--W0L?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "אחרי 3 שיפוצים מאז שהוקם, ממשלת קנדה שילמה עוד 500 מיליון דולר כדי להפוך את מרכז הכנסים הזה לאחד ממרכזי הכנסים הגדולים והמרשימים ביותר בקנדה, והיחיד בקנה מידה בינלאומי במערב קנדה.    +מיקום: קלגרי, קנדה +אדריכלים:, STAN…",
+        "full_urn": "urn:li:ugcPost:7411794943913918465"
+      },
+      {
+        "posted_at": "2026-01-05T07:00:06+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 51,
+        "total_reactions": 45,
+        "comments": 5,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7413821580427911169-Up0Q?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "בא לכם קפה? אז שווה לכם לקפוץ למשרדים בפרויקט  מיקום: Conegliano איטליה  אדריכל מעטפת: Karim Zambon שנת בנייה: 2024  ספקי מתכת: Trespa   לא עוד Super tall building,  באיזור שקט בצפון איטליה נבנו המשרדים הראשיים של חברת…",
+        "full_urn": "urn:li:ugcPost:7413704545236783104"
+      },
+      {
+        "posted_at": "2026-02-17T18:30:06+00:00",
+        "month": "2026-02",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 51,
+        "total_reactions": 43,
+        "comments": 6,
+        "reposts": 2,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-adaaclacjaddacgacxaco-acuacyacoadaadg-activity-7429577901886308352-Fr82?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "היישר ממשרדיה של Zaha Hadid Architects בלונדון הגיע אלי לפודקאסט יצחק בלפור סמון (Yitzhak B Samoun), אדריכל שותף בכיר של המשרד!  השבוע עולה פרק באמת יוצא דופן בסידרת הפודקאסטים שלי בנושא המעטפת, עם איש מיוחד, אדריכל מוכ…",
+        "full_urn": "urn:li:ugcPost:7429565627100733441"
+      },
+      {
+        "posted_at": "2025-09-09T19:48:50+00:00",
+        "month": "2025-09",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 46,
+        "total_reactions": 42,
+        "comments": 4,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%91%D7%A0%D7%99%D7%99%D7%9F-%D7%94%D7%A1%D7%A4%D7%99%D7%A8%D7%9C%D7%94-%D7%9E%D7%98%D7%99%D7%95%D7%95%D7%90%D7%9F-tao-zhu-yin-yuan-activity-7371238168227995648-duXE?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "בניין הספירלה מטיוואן - Tao Zhu Yin Yuan  הפרויקט שתוכנן על ידי האדריכל Vincent Callebaut Architectures, Paris ונבנה בין השנים 2013-2018 תופס את העין גם בצורה המיוחדת וגם בחזית   תחשבו על המגדלים של כיכר המדינה של Alume…",
+        "full_urn": "urn:li:ugcPost:7371238166940454912"
+      },
+      {
+        "posted_at": "2026-01-10T19:34:33+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 40,
+        "total_reactions": 40,
+        "comments": 0,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7415823381691883520-SNtK?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "מעטפת שזזה לפי השמש - יש כזה דבר!  מיקום: מערב פריז אדריכלים: Shigeru Ban Architects & Jean de Gastines Architectes שנת בנייה: 2017 גובה:  המבנה מגיע לגובה של כשלושים מטרים כאשר המפרש הסולארי המסתובב מגיע לגובה כולל של…",
+        "full_urn": "urn:li:ugcPost:7415823378852409346"
+      }
+    ],
+    "by_comments": [
+      {
+        "posted_at": "2025-07-31T18:14:26+00:00",
+        "month": "2025-07",
+        "post_type": "regular",
+        "media_type": "video",
+        "engagement": 28,
+        "total_reactions": 11,
+        "comments": 16,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7356718899956006914-9kCi?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "גרנפל - בניין של אש, תאוות בצע, והפקרות מערכות שהוביל למוות של 72 אנשים.  14 ביוני 2017, שעה אחרי חצות.  בבניין גרנפל שבמערב לונדון פורצת שריפה בדירה בקומה 4. תוך חצי שעה האש מטפסת לגג דרך החיפוי החיצוני של הבניין - העש…",
+        "full_urn": "urn:li:ugcPost:7356718898655768576"
+      },
+      {
+        "posted_at": "2025-08-31T18:30:02+00:00",
+        "month": "2025-08",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 94,
+        "total_reactions": 81,
+        "comments": 13,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acgacjadeacpacracsacladg-acnacmacpadgacladg-activity-7367956848940847104-_ZGM?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "3 מיליארד דולר לבניין אחד שהושק בניו יורק השבוע!   ב-Midtown East בניו יורק הושלם השבוע אחד המגדלים המורכבים בעולם - המטה החדש של JPMorganChase  ב- park avenue בעלות משוערת של 3 מיליארד דולר!  אתם בטח שואלים לאן הכסף הל…",
+        "full_urn": "urn:li:ugcPost:7367950670420799488"
+      },
+      {
+        "posted_at": "2025-12-21T17:24:03+00:00",
+        "month": "2025-12",
+        "post_type": "regular",
+        "media_type": "video",
+        "engagement": 61,
+        "total_reactions": 48,
+        "comments": 12,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7408542781326991360-xfkG?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "למי שפספס את יצירת המופת שפרסמתי בשבוע שעבר, עוד הצצה על המבנה מבית Zaha Hadid Architects. ממליץ לצפות עד הסוף  הפוסט הקודם בתגובה עם כל הפרטים על המבנה  #נדלן #מעטפת",
+        "full_urn": "urn:li:ugcPost:7408542687651573762"
+      },
+      {
+        "posted_at": "2026-02-08T18:38:48+00:00",
+        "month": "2026-02",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 40,
+        "total_reactions": 28,
+        "comments": 12,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7426318599167844352-Gmbx?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "כמו מה המבנה הזה נראה לכם? כנראה שלא תנחשו למה הוא משמש...  מיקום: רייקה, קרואטיה שטח: 10,800 מ״ר גובה: 23 מטרים שנת ביצוע: 2013 אדריכלים: Darko Vlahović, Branko Vučinović  המבנה שבתמונה הוא Islamic Center of Rijeka.  מ…",
+        "full_urn": "urn:li:ugcPost:7426318598073311232"
+      },
+      {
+        "posted_at": "2026-01-07T19:42:58+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 45,
+        "total_reactions": 36,
+        "comments": 9,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7414738334222184448-vi9M?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "באיזור בפרנקפורט שהמקומיים מכנים ״מיינהאטן״- שילוב של ״מיין״ (הנהר שעל גדותיו יושבת פרנקפורט) ומנהטן- נמצא מגדל המגורים הגבוה ביותר בגרמניה. הוא בעל חמישים ואחת קומות ונחשב לפרויקט המגורים היוקרתי ביותר שיש בגרמניה. הכי…",
+        "full_urn": "urn:li:ugcPost:7414738333031165952"
+      },
+      {
+        "posted_at": "2026-01-29T18:00:06+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "image",
+        "engagement": 29,
+        "total_reactions": 20,
+        "comments": 8,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%97%D7%91%D7%A8%D7%99%D7%9D-%D7%91%D7%A9%D7%A2%D7%94-%D7%98%D7%95%D7%91%D7%94-%D7%95%D7%9E%D7%95%D7%A6%D7%9C%D7%97%D7%AA-%D7%A0%D7%9B%D7%A0%D7%A1%D7%A0%D7%95-%D7%9C%D7%AA%D7%97%D7%95%D7%9D-%D7%97%D7%93%D7%A9-activity-7422684980499345408-oQ7Z?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "חברים, בשעה טובה ומוצלחת נכנסנו לתחום חדש עם חברה חדשה: SpotOn!  אחרי שנים שאני נמצא בשטח, בפרויקטים שבהם כל מילימטר משנה, וראיתי את הפערים בתחום המדידה החלטתי שהגיע הזמן לשנות את התחום מבפנים ולהקים יחד עם Aviad Wolff…",
+        "full_urn": "urn:li:activity:7422684980499345408"
+      },
+      {
+        "posted_at": "2025-08-19T05:30:03+00:00",
+        "month": "2025-08",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 46,
+        "total_reactions": 39,
+        "comments": 7,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acuacyacoadaadgabrachacwacpacpacv-facadeengineering-activity-7363411904540684288-YqPo?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "שלוש שכבות של מעטפת ?! רק בסינגפור | Oasia Hotel Downtown    במרכז סינגפור, מתנשא המגדל הזה לגובה של 27 קומות (193 מ׳) שמגדיר מחדש מהי מעטפת בניין.  WOHA Architects תכננו כאן מערכת מעטפת תלת-שכבתית שאולי נראה בעתיד ביות…",
+        "full_urn": "urn:li:ugcPost:7363190928511033345"
+      },
+      {
+        "posted_at": "2026-01-11T17:57:02+00:00",
+        "month": "2026-01",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 54,
+        "total_reactions": 47,
+        "comments": 6,
+        "reposts": 1,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-acuacyacoadaadg-activity-7416161226965114880-6W8L?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "כבר כתבתי פה בעבר על בניינים ששואבים השראה מהסביבה הטבעית שלהם, אבל חברת האדריכלים MAD Architects לקחה את הרעיון צעד אחד קדימה עם המבנה המטורף הזה.   שם הפרויקט: One River North מיקום: רובע האומנות בדנוור, קולוראדו  שנת…",
+        "full_urn": "urn:li:ugcPost:7416161225639682048"
+      },
+      {
+        "posted_at": "2026-02-17T18:30:06+00:00",
+        "month": "2026-02",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 51,
+        "total_reactions": 43,
+        "comments": 6,
+        "reposts": 2,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-adaaclacjaddacgacxaco-acuacyacoadaadg-activity-7429577901886308352-Fr82?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGRmqswB3M4uD_oJwhkwjj3CYZOBHXOWGDs",
+        "text_preview": "היישר ממשרדיה של Zaha Hadid Architects בלונדון הגיע אלי לפודקאסט יצחק בלפור סמון (Yitzhak B Samoun), אדריכל שותף בכיר של המשרד!  השבוע עולה פרק באמת יוצא דופן בסידרת הפודקאסטים שלי בנושא המעטפת, עם איש מיוחד, אדריכל מוכ…",
+        "full_urn": "urn:li:ugcPost:7429565627100733441"
+      },
+      {
+        "posted_at": "2025-09-26T19:19:58+00:00",
+        "month": "2025-09",
+        "post_type": "regular",
+        "media_type": "images",
+        "engagement": 41,
+        "total_reactions": 35,
+        "comments": 6,
+        "reposts": 0,
+        "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acwacjacsacv-jpmorgan-acuacyacoadaadg-activity-7377391499447189504-1ITO?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWjyO8BB20TKn2FjhbFmXcVerMq17mCgaY",
+        "text_preview": "ג׳י פי מורגן - J.P. Morgan אחד מעמודי התווך והאנשים החשובים בהיסטוריה של ארה״ב, שהיה ממקימי ארה״ב - ממשיך גם היום ….  בהמשך לפוסט הקודם, אני בניו יורק, אי אפשר להעביר את העוצמה שיש בניו בכללי ושאתה נמצא מול הבניין הזה ב…",
+        "full_urn": "urn:li:ugcPost:7377391498356568064"
+      }
+    ]
+  },
+  "excluded_post_types": [
+    "repost"
+  ],
+  "input_posts_all": 150
+}

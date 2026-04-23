@@ -1,0 +1,7 @@
+.env
+.env.prod
+postgres_data/
+local_vector_db/
+__pycache__/
+*.pyc
+content_analysis_output/

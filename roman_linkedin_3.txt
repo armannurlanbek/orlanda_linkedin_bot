@@ -1,0 +1,2742 @@
+[
+  {
+    "urn": {
+      "activity_urn": "7308551653547302913",
+      "share_urn": null,
+      "ugcPost_urn": "7308551627613835264"
+    },
+    "full_urn": "urn:li:ugcPost:7308551627613835264",
+    "posted_at": {
+      "date": "2025-03-20 19:15:00",
+      "relative": "11 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1742494500529
+    },
+    "text": "פינת סין  🇨🇳 – איך בונים גשרים יותר עמידים בחצי מהזמן?\n\nהסינים הם הכי יעילים ומדויקים. \n\nיש לנו הרבה מה ללמוד מהם פה בארץ ביכולות ביצוע \n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #ייצור_חיפויים #אדריכלות #ניהול_פרויקטים #חיפוי_מתקדם #ביצוע_בנייה #חיתוך_אלומיניום #חזיתות_בניין #נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7308551653547302913-ju_c?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 3,
+      "like": 3,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQH8wyPvv4d6JQ/mp4-640p-30fp-crf28/B4DZW0w.0tHkBc-/0/1742494496776?e=1773982800&v=beta&t=7XJ_cA0hKQZz-u9XYxEB_JVqjOU7U1uV75z0QieFWOQ",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQH8wyPvv4d6JQ/videocover-high/B4DZW0w.0tHkBs-/0/1742494495696?e=1773982800&v=beta&t=guyab7eS0-LdZh55mr5aAs-1OMfhCYS5jHUvUTPgciE"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7307832496396656640",
+      "share_urn": null,
+      "ugcPost_urn": "7307832495138332672"
+    },
+    "full_urn": "urn:li:ugcPost:7307832495138332672",
+    "posted_at": {
+      "date": "2025-03-18 19:37:20",
+      "relative": "11 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1742323040103
+    },
+    "text": "אתם מתייחסים לחוברת פרטים (Shop Drawings) כעוד שלב בירוקרטי בדרך לאישור הפרויקט? זה כנראה יעלה לכם ביוקר\n\nחוברת פרטים מסודרת יכולה לחסוך לכם המון טעויות, עיכובים ועלויות.\n\nכשכל פרט מתוכנן נכון, צוות ההתקנה יודע בדיוק איך לבצע את העבודה בלי אלתורים.\n\nלמה זה קריטי?\n\n- תכנון שמתאים לשטח – לא רק תכנון רעיוני אלא מפרט ביצוע מדויק.\n- חיסכון בזמן ובכסף – פחות עיכובים, פחות שינויים יקרים.\n- התאמה מלאה בין כלל המערכות – זיגוג, חיפויים סמוכים, קונסטרוקציה, חיבורים וגימורים.\n\nהבעיה?\n\nברוב הפרויקטים, התוכניות האדריכליות לא כוללות את כל הנתונים הנדרשים להתקנה. \n\nואז כשצוות ההתקנה מגיע לשטח עם סט תוכניות חלקי וצריך למלא את החסר בעצמו – מתחילים העיכובים וחריגות תקציב.\n\nתחשבו על זה כמו להרכיב פאזל בלי התמונה.\n\nאפשרי? כן. \n\nיעיל? ממש לא.\n\nאז מה עושים?\n\nמי שעובד עם חוברת פרטים מקצועית ומדויקת – חוסך לעצמו כאב ראש בפרויקט.\n\nזה ההבדל בין עבודה מסודרת לבין בלגן בשטח.\n\nרוצים להבין איך עושים את זה נכון? דברו איתי.\n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #ייצור_חיפויים #אדריכלות #ניהול_פרויקטים #חיפוי_מתקדם #ביצוע_בנייה #חיתוך_אלומיניום #חזיתות_בניין #נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7307832496396656640-hEHh?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 7,
+      "like": 7,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 3,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGh_QHIrWVQlA/feedshare-shrink_1280/B4DZWqi7bIG8Ak-/0/1742323038407?e=1775088000&v=beta&t=LYbNYFpLykwPsDCYn1FZ4siBrZ1ZenlP719xJXldGmk",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGh_QHIrWVQlA/feedshare-shrink_1280/B4DZWqi7bIG8Ak-/0/1742323038407?e=1775088000&v=beta&t=LYbNYFpLykwPsDCYn1FZ4siBrZ1ZenlP719xJXldGmk",
+          "width": 1166,
+          "height": 865
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGiPxSgImfmRg/feedshare-shrink_2048_1536/B4DZWqi7cUGcAo-/0/1742323038416?e=1775088000&v=beta&t=BxJaWRuPxvP0FKFd95HMXKncPVjSq3JxtLMUiRQgxeQ",
+          "width": 1179,
+          "height": 735
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFfgb8DqhDzhw/feedshare-shrink_1280/B4DZWqi7bHHIAk-/0/1742323038327?e=1775088000&v=beta&t=uouyv4kjAg478LVa1NTIh-nm-MI-dlY1rdsp5m91e7I",
+          "width": 760,
+          "height": 420
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFo3Zj5aLy0hQ/feedshare-shrink_2048_1536/B4DZWqi7cRHYAo-/0/1742323038378?e=1775088000&v=beta&t=U9u8tR5xJW-J_FISCyjCeRHRd39ka4SEPcC4ti5E-lU",
+          "width": 488,
+          "height": 398
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7307114580009230336",
+      "share_urn": null,
+      "ugcPost_urn": "7307114579111612417"
+    },
+    "full_urn": "urn:li:ugcPost:7307114579111612417",
+    "posted_at": {
+      "date": "2025-03-16 20:04:35",
+      "relative": "11 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1742151875498
+    },
+    "text": "שם הפרויקט: מרקו פולו\nמיקום: לימסול, קפריסין\nאדריכלות: UHA London & Economides + Akkelidou Architects\nביצוע: BBF Construction Cy Ltd\nחזיתות: Glass & Façades LLC\nפאינליסט בתחרות – World Architecture Festival 2024\n\nמרקו פולו הוא מגדל מגורים בן 12 קומות עם תכנון יוצא דופן בנוף - נטייה של 20° המאפשרת לכל הדיירים נוף פנורמי לים! \n\nאי אפשר לעבור לידו ולהתעלם. ביצוע מדהים שמציב רף חדש למגורי יוקרה וכבר מועמד למספר פרסים.\n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #ייצור_חיפויים #אדריכלות #ניהול_פרויקטים #חיפוי_מתקדם #ביצוע_בנייה #חיתוך_אלומיניום #חזיתות_בניין #נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7307114580009230336-Szt1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 13,
+      "like": 12,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 1,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGBrqJNyyLw6g/feedshare-shrink_1280/B4DZWgV.9QG8Ak-/0/1742151873275?e=1775088000&v=beta&t=WNDr731Xtq8hnVur3f-FjezVUB4uYfnYYtPoiTLQgsI",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGBrqJNyyLw6g/feedshare-shrink_1280/B4DZWgV.9QG8Ak-/0/1742151873275?e=1775088000&v=beta&t=WNDr731Xtq8hnVur3f-FjezVUB4uYfnYYtPoiTLQgsI",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGrOJ9nhFO4nA/feedshare-shrink_1280/B4DZWgV.92HAAo-/0/1742151873479?e=1775088000&v=beta&t=3xoJf5w3piW3OkAx6OUDUHMoPRNAltI1fR27FkG9vzo",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEkts-hIzJPbA/feedshare-shrink_1280/B4DZWgV.9qHYAo-/0/1742151873200?e=1775088000&v=beta&t=7w9pMVTorEsLsrV0eIsSw3y32JJI-08VDX8m57JO-JI",
+          "width": 1000,
+          "height": 500
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7305986983397322752",
+      "share_urn": null,
+      "ugcPost_urn": "7305986952758005761"
+    },
+    "full_urn": "urn:li:ugcPost:7305986952758005761",
+    "posted_at": {
+      "date": "2025-03-13 17:23:55",
+      "relative": "11 months ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1741883035516
+    },
+    "text": "אחד מהפרויקטים ההנדסיים המרשימים ביותר בעולם – גשר Huajiang Canyon בסין! \n\nכמה נתונים מדהימים על הפרוייקט:\n\nהעוגן של הגשר – בנוי מ-164,000 מ\"ק בטון! הוא עומד בכוחות עצומים ותומך בעומס של 80,000 טון – נתון בלתי נתפס שממחיש את האתגר ההנדסי בפרויקט.\n\nהגשר נמתח מעל הקניון העמוק בעולם וישמש כנתיב תחבורה מרכזי וכך ישפר את הנגישות האזורית ומחבר בין אזורים מבודדים.\n\nתנאי השטח הקשים דורשים דיוק הנדסי חסר פשרות ושימוש בטכנולוגיות מתקדמות כדי להבטיח יציבות, עמידות וביצועים לאורך שנים.\n\nכמו בכל פרויקט הנדסי מורכב – הפרטים הקטנים עושים את ההבדל.\n\nעבודה נכונה עם עומסים, שליטה על תהליכי הבנייה והתאמה מושלמת של חומרים – כל אלו קריטיים להצלחה של פרויקט בסדר גודל כזה אפילו יותר מבפרוייקטים קטנים\n\nפשוט מדהימים כל פעם מחדש הסינים!\n\n קרדיט לווידאו: my china trip, livingchina\n\n#חיפויים\n#מעטפת_הבניין\n#תכנון_וביצוע\n#ייצור_חיפויים\n#אדריכלות\n#ניהול_פרויקטים\n#חיפוי_מתקדם\n#ביצוע_בנייה\n#חיתוך_אלומיניום\n#פייברצמנט\n#HPL",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7305986983397322752-0WJH?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 11,
+      "like": 9,
+      "support": 0,
+      "love": 1,
+      "insight": 1,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQFCXWk2Yj4ryg/mp4-720p-30fp-crf28/B4DZWQUbFzH4Bk-/0/1741883031627?e=1773982800&v=beta&t=7ec1k99_cyxng46EJVPusBGggc7pOwW1NIynNvPnBAg",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQFCXWk2Yj4ryg/videocover-high/B4DZWQUbFzH4Bw-/0/1741883030448?e=1773982800&v=beta&t=-C_i2rM9w--cyfweVys4sj6ILu9L9DpywPhQM-iAYvM"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7305292018400845824",
+      "share_urn": "7305292017062830080",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7305292018400845824",
+    "posted_at": {
+      "date": "2025-03-11 19:22:22",
+      "relative": "1 year ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1741717342949
+    },
+    "text": "דני רופ מספר על הסערה שתגיע ! ובינתיים באתר שמש - ונושא הבטיחות לא באג׳נדה\n\nהפרויקט היה כמעט גמור. המעטפת סגורה. הפיגומים על הקרקע השמש זורחת וכולם ממתינים להשלמות ופינישים … אממה, כפי שכתבתי בפוסט בנושא משטר הרוחות בארץ - תוך שעות ספורות אפשר לעבור ממזג אוויר קיצי לרוחות של 100 קמ״ש.\n\n ושלא תתבלבלו, אתרי בנייה הם הסכנה הראשונה.\n\nמה חשוב כדי להכין מעטפת שלא גמורה במהלך או לקראת סיום בפרויקט:\n\n1. בלי קשר לשלב כזה או אחר בפרויקט מן החובה לקבל חישוב וליווי של קונסטרוקטור שמבין במעטפת\n\n2. להשתמש במערכת עיגון ומערכת פרופילים כפי שחושב ותוכנן \n\n3. לעשות סיור מקדים ולוודא שכל האלמנטים שבאוויר על גבי הקירות או במקום הסופי ומחוזקים בצורתם הסופית או להוריד אותם לקרקע\n\n4. הפיגומים על הקרקע קשורים לבניין כל אחד ואחד בכל קצה ואם זה פיגום ארוך גם במרכז \n\n5. לנתק ולהוריד כבלי חשמל של הפיגומים שלא יהיו באוויר\n\n6. נישות ואגדים גדולים מאוד חייבים להיות מחופים מכל הצדדים אחרת נוצרת מערבולת רוח אשר תתלוש כל אלמנט - לדוגמא באגד גדול מקונסטרוקצית פלדה אם רק שני צדדים מחופים וצד אחד פתוח מערבולת הרוחות יכולה להגיע למהירויות מטורפות שתתלוש גם את מה שחושב ותוכנן בורה מיטבית.\n\n7. מערכות ניקוז בגדלים וקטרים נכונים קיימות בכל האלמנטים, בעיקר בחיפוי אלומיניום ו/או בונד (הצטברות של מים יכולה לגרום לקריסה של האלמנט)\n\nאל תשכחו מסביב לאתר בניין מסתובבים אנשים, רכבים וגם גרים הרבה פעמים אנשים בבניינים צמודים, תשמרו על בטיחות!\n\n\n#חיפויים\n#מעטפת_הבניין\n#תכנון_וביצוע\n#ייצור_חיפויים\n#אדריכלות\n#ניהול_פרויקטים\n#חיפוי_מתקדם\n#ביצוע_בנייה\n#חיתוך_אלומיניום\n#פייברצמנט\n#HPL",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7305292018400845824-gqcc?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 4,
+      "like": 4,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQE5y9dFddcZ7A/feedshare-shrink_1280/B4DZWGcYSRG4BY-/0/1741717342140?e=1775088000&v=beta&t=Men_4AOVGeMN-NE029u9oG3WYZYvzs0MlRg2xEf3psY",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE5y9dFddcZ7A/feedshare-shrink_1280/B4DZWGcYSRG4BY-/0/1741717342140?e=1775088000&v=beta&t=Men_4AOVGeMN-NE029u9oG3WYZYvzs0MlRg2xEf3psY",
+          "width": 1280,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7304742823449235457",
+      "share_urn": "7304570676613378048",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7304742823449235457",
+    "posted_at": {
+      "date": "2025-03-10 07:00:04",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1741586404669
+    },
+    "text": "טנדר, סט כלים ודופק… לא, זה ממש לא רק זה! 🚧\n\nרגע האמת הגיע – אתם צריכים לסגור חוזה עם קבלן התקנות.\n\nאתם רוצים:\n\n✅ עבודה מקצועית\n✅ לוחות זמנים ברורים\n✅ אחריות מלאה\n✅ שירות בבדק\n\nרוצים, ורוצים ורוצים - אבל אתם לא רוצים לשלם! 😬\n\nלא רוצים לשלם לפונקציה הכי חשובה בפרויקט. להוריד לו עוד 20-30 ש״ח זה מה שאתם מתמקדים בו\n\n📢 זהירות: מה שזול בהתחלה, בסוף יוצא יקר!\n\n💡 הנה הסעיפים שחייבים לכלול – וגם אלה שכדאי לוותר עליהם לטובת הקבלן\n\n🔹 לוחות זמנים ברורים - \n⏳ בלי משחקים! לא צריך לספר ש״מחר״ צריך למסור. תשתפו אותו ותרתמו לתהליך\n\n🔹 עיכבון – 15-20%\n💰 לא יותר – כי לא יסגור את החודש, ולא פחות – שיהיה לכם מנוף ברגע האמת.\n\n🔹 התחייבות לבדק\n🔄 מנגנון הוגן – שלא ירוץ לכל קריאה לחינם, אבל יהיה שם כשצריך.\n\n🔹 הוצאות פיגומים\n🏗 לא הגיע? פעם ? פעמיים ? קנס על זה שהפיגומים באוויר.\n\n🔹 מנגנון הגנה לקבלן\n👷‍♂️ צוותים בשטח ואין חומרים או מנוף ? פעם ? פעמיים ? שלמו לו לפחות את עלות היומיות.\n\n🔹 ״אני מפחד מה-10 לחודש״\n💸 תנו לו מחיר הוגן מההתחלה ואל תחתכו לו את ה״כנפיים״\n\nחותמים חוזה בקרוב?\nתעשו את זה נכון – תחסכו כסף הבטיחו עבודה איכותית.\n\nבתמונה - סובארו כמו של קבלנים של פעם\n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #ניהול_פרויקטים #חזיתות_בניין #חיפוי_מתקדם #ביצוע_בנייה #אלומיניום #תעשיית_הבנייה #נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7304742823449235457-Dj_g?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 5,
+      "like": 5,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGhdK2HUEugPA/feedshare-shrink_1280/B4DZV8MU1OGkAk-/0/1741545361288?e=1775088000&v=beta&t=R6x-ka5TH7b9MH51bvadMeZ4HcIwHGH2cLevzNGah3Y",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGhdK2HUEugPA/feedshare-shrink_1280/B4DZV8MU1OGkAk-/0/1741545361288?e=1775088000&v=beta&t=R6x-ka5TH7b9MH51bvadMeZ4HcIwHGH2cLevzNGah3Y",
+          "width": 1189,
+          "height": 1746
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7303481606336385024",
+      "share_urn": "7303481605178728448",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7303481606336385024",
+    "posted_at": {
+      "date": "2025-03-06 19:28:27",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1741285707077
+    },
+    "text": "איך נשרף הכסף בפרויקט מעטפת ? 🔥 \n\n5 גורמים מרכזיים בפרויקט מעטפת שגומרים לך את התקציב מהגדול לקטן:\n\n1️⃣ אמצעי הרמה והנפה – קל להזמין - אבל כשהתשלום מגיע מבינים את הטעות.\n2️⃣ פיגומים – התקנה, פירוק, השכרה, העברות - כשלא סופרים, משלמים\n3️⃣ טעויות תכנון ומדידה – כל טעות קטנה = עלות גדולה.\n4️⃣ חזרות אינסופיות להשלמות – בזבוז זמן = ביזבוז שעות עבודה = בזבוז כסף\n5️⃣ הובלות אינסופיות ללא תיאום - תלך - תחזור - תלך - תחזור ….\n\nאיך עושים את זה נכון?\n\nבקרה תקציבית, ישיבות תיאום ביצוע, וכמובן תכנון קפדני !\n\nאיך אתם מתכוננים לזה? \n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #ייצור_חיפויים #אדריכלות #ניהול_פרויקטים #חיפוי_מתקדם #ביצוע_בנייה #חיתוך_אלומיניום #פייברצמנט #HPL #חזיתות_בניין #תעשיית_הבנייה #אלומיניום #נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7303481606336385024-XyQl?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 7,
+      "like": 7,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 3,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGM2KdSnvd7mg/feedshare-shrink_800/B4DZVst0IpGkAg-/0/1741285705747?e=1775088000&v=beta&t=F0Ve6v-xHcF62q0m4Ppfx-W1EuWevSoIpBRJXc7MW8o",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGM2KdSnvd7mg/feedshare-shrink_800/B4DZVst0IpGkAg-/0/1741285705747?e=1775088000&v=beta&t=F0Ve6v-xHcF62q0m4Ppfx-W1EuWevSoIpBRJXc7MW8o",
+          "width": 500,
+          "height": 350
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7302752801133096962",
+      "share_urn": null,
+      "ugcPost_urn": "7302752799862226944"
+    },
+    "full_urn": "urn:li:ugcPost:7302752799862226944",
+    "posted_at": {
+      "date": "2025-03-04 19:12:26",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1741111946376
+    },
+    "text": "״המרירות של האיכות הירודה נשארת זמן רב לאחר שהמתיקות של המחיר הנמוך נשכחת״\nבנג׳מין פרנקלין\n\nטעויות נפוצות מהשטח\nחם חם מהתנור !\n\nחברים אם חשבתם שראיתם הכל, היום קיבלתי תזכורת למה בחירת קבלני התקנות טובים זה קריטי! (פוסט בנושא בתגובה הראשונה) \n\nאין סוף לבעיות שיכולות להתעורר \n\nאבל יש דברים שהם א-ב ואם עובדים עם קבלני התקנות ברמה ירודה או מנסים לחסוך זה עולה ביוקר.\n\nאיפה זה פוגש אתכם? שתפו בתגובות\n\n#חיפויים #מעטפת_הבניין #תכנון_וביצוע #ייצור_חיפויים #אדריכלות #ניהול_פרויקטים #חיפוי_מתקדם #ביצוע_בנייה #חיתוך_אלומיניום #חזיתות_בניין #נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7302752801133096962-5ehQ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 4,
+      "like": 4,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEvwCnKvUHv9g/mp4-640p-30fp-crf28/B4DZVhy8BlHABc-/0/1741102504259?e=1773982800&v=beta&t=M5rZeJH-TY7g1bA_FOpAwuXPp4wpF9PV-mdLBmwFfao",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQEvwCnKvUHv9g/videocover-high/B4DZVhy8BlHABs-/0/1741102502717?e=1773982800&v=beta&t=1Fvy-DRPqU4O9K87q3h4QfNH-mmrDczVSSTlMx1thJ4"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7302037200081215488",
+      "share_urn": "7302037199091298306",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7302037200081215488",
+    "posted_at": {
+      "date": "2025-03-02 19:48:53",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1740941333790
+    },
+    "text": "כל אחד ואחד מסביב לשולחן הזה הוא חבר אמת שעשה איתי דרך, עשה איתי מאות שעות כתף אל כתף, בנה איתי, עבד לצידי, תמך וגרם לדברים לקרות תרתי משמע, נבחרת של אלופים ואלופות - תמשיכו לתת בראש, וכל מה שתצטרכו ממני אני זמין לשירותכם.\n\nתענוג לעבוד לצידכם!",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%9B%D7%9C-%D7%90%D7%97%D7%93-%D7%95%D7%90%D7%97%D7%93-%D7%9E%D7%A1%D7%91%D7%99%D7%91-%D7%9C%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%94%D7%96%D7%94-%D7%94%D7%95%D7%90-%D7%97%D7%91%D7%A8-%D7%90%D7%9E%D7%AA-activity-7302037200081215488-KKwN?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 8,
+      "like": 8,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFCVTsSk8MpEw/feedshare-shrink_1280/B4DZVYMIuhGkAk-/0/1740941332612?e=1775088000&v=beta&t=4U6v8O27Hk_gIVJo6e_URSigh7pFf_iG5-U3H9KJ56E",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFCVTsSk8MpEw/feedshare-shrink_1280/B4DZVYMIuhGkAk-/0/1740941332612?e=1775088000&v=beta&t=4U6v8O27Hk_gIVJo6e_URSigh7pFf_iG5-U3H9KJ56E",
+          "width": 1280,
+          "height": 1707
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7300942349717630976",
+      "share_urn": "7300942348392263680",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7300942349717630976",
+    "posted_at": {
+      "date": "2025-02-27 19:18:21",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1740680301122
+    },
+    "text": "איך לבחור מפעל ייצור לעיבוד חומרים לחיפויים?\n\nבין אם מדובר בפח אלומיניום 2 מ”מ, פייברצמנט, HPL או כל חומר מרוכב אחר, בחירת מפעל לעיבוד חומרי חיפוי היא החלטה קריטית שמשפיעה על איכות הביצוע, לוחות הזמנים, וההתאמה להנחיות התכנון. \n\nהנה 4 טיפים מרכזיים שיעזרו לכם לבחור נכון:\n\n1️⃣ דיוק ואיכות העבודה\n\nעיבוד חיפויים דורש עבודה מדויקת ברמה גבוהה מאוד. מפעל עם ציוד חדיש כמו CNC, חיתוך לייזר ומכונות כיפוף מדויקות יבטיח תוצאה אחידה ואיכותית.\n\n✔ בקשו לראות דוגמאות של עבודות שבוצעו במפעל, במיוחד בפרויקטים בקנה מידה דומה.\n✔ אם אפשר, בקרו במפעל עצמו ובדקו את תהליכי הייצור, בקרת האיכות והניקיון.\n✔ ודאו שהמפעל מסוגל לעבוד עם החומר הספציפי שלכם – לכל חומר יש תכונות עיבוד שונות.\n\n2️⃣ יכולת אספקה ועמידה בלוחות זמנים\n\nמפעל שמתחייב לזמני ייצור קצרים אך בפועל מתעכב – יגרום לשיבוש בפרויקט כולו.\n\n✔ בררו מראש כמה זמן לוקח תהליך העיבוד והאם המפעל עומד בלוחות זמנים בפרויקטים קודמים.\n✔ ודאו שיש למפעל יכולת ייצור מספיקה (קו ייצור מתאים, מספיק עובדים ומשמרות במידת הצורך).\n✔ בקשו התחייבות ברורה לגבי זמני אספקה ונסו לקבל גיבוי במקרה של עיכובים בלתי צפויים.\n\n3️⃣ מלאי זמין ומגוון רחב של חומרים וצבעים\n\nפרויקטים רבים נתקעים בגלל זמינות חומרים, ולכן חשוב לבחור מפעל שיכול להבטיח אספקה שוטפת ללא עיכובים.\n\n✔ בדקו האם למפעל יש מלאים קבועים של החומרים הרלוונטיים לפרויקט שלכם.\n✔ ודאו שהמפעל מציע מגוון רחב של צבעים, גימורים ועוביים – במיוחד אם הפרויקט דורש התאמות מיוחדות.\n✔ אם יש צורך בגוונים או חומרים מיוחדים, בררו תוך כמה זמן ניתן להזמין ולקבל אותם.\n✔ מפעל עם קשרים ישירים מול יצרני חומרי גלם יוכל להבטיח מחירים טובים יותר וזמני אספקה מהירים.\n\n4️⃣ שירות, גמישות ותמיכה טכנית\n\nגם המפעל הכי מתקדם טכנולוגית לא יעזור אם השירות גרוע. תקשורת טובה יכולה לחסוך טעויות ותקלות קריטיות.\n\n✔ בדקו האם המפעל מספק שירות אישי, עונה מהר לפניות ומסוגל לבצע שינויים במקרה הצורך.\n✔ ודאו שיש ליווי מקצועי לאורך התהליך – החל משלב החיתוך ועד האריזה והמשלוח.\n✔ אם מדובר בפרויקט גדול, מומלץ לבחור מפעל שמציע תמיכה גם לאחר האספקה – למשל במקרה של חלקים פגומים או צורך בהשלמות.\n\nמחפשים מפעל מתאים לפרויקט שלכם? רוצים לוודא שאתם בוחרים נכון? תזכרו, כסף זה לא הכל, ומה שזול בהתחלה יכול לעלות ביוקר בסוף! 💡\n\n#חיפויים\n#מעטפת_הבניין\n#תכנון_וביצוע\n#ייצור_חיפויים\n#אדריכלות\n#ניהול_פרויקטים\n#חיפוי_מתקדם\n#ביצוע_בנייה\n#חיתוך_אלומיניום\n#פייברצמנט\n#HPL\n#חזיתות_בניין \n#נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-acuacyacoadaadgabrackachacwacpacpacv-activity-7300942349717630976-O1by?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 9,
+      "like": 9,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEWsQaXvEyemA/feedshare-shrink_1280/B4DZVIoYJqHYAo-/0/1740680299655?e=1775088000&v=beta&t=NGDaxhXy2YQRJ-hjEcWJrsCFFBkpHOSn3bVL-j_yDdA",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEWsQaXvEyemA/feedshare-shrink_1280/B4DZVIoYJqHYAo-/0/1740680299655?e=1775088000&v=beta&t=NGDaxhXy2YQRJ-hjEcWJrsCFFBkpHOSn3bVL-j_yDdA",
+          "width": 1067,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7300220267228782592",
+      "share_urn": null,
+      "ugcPost_urn": "7300220266402516994"
+    },
+    "full_urn": "urn:li:ugcPost:7300220266402516994",
+    "posted_at": {
+      "date": "2025-02-25 19:29:03",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1740508143241
+    },
+    "text": "פרויקט: הומבלט פארק בריאות\nמיקום: שיקגו\nחומר: אלוקובנד\nאדריכלות: JGMA\nמבצע: IOWA \nהתקנה: Tuschall Engineering\n\nפרויקט מטורף ויוצא דופן בנוף! \nמדהים לראות פרויקטים כאלו יוצאים לפועל",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%94%D7%95%D7%9E%D7%91%D7%9C%D7%98-%D7%A4%D7%90%D7%A8%D7%A7-%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA-%D7%9E%D7%99%D7%A7%D7%95%D7%9D-%D7%A9%D7%99%D7%A7%D7%92%D7%95-%D7%97%D7%95%D7%9E%D7%A8-activity-7300220267228782592-X-Jb?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 7,
+      "like": 7,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQG0aHMdt5mrBA/feedshare-shrink_1280/B4DZU.XpHIGkAo-/0/1740508141238?e=1775088000&v=beta&t=4JQGIo7_H4BY3CUYkozSpzKNCOBP-YoUhsZTLf7ONiE",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQG0aHMdt5mrBA/feedshare-shrink_1280/B4DZU.XpHIGkAo-/0/1740508141238?e=1775088000&v=beta&t=4JQGIo7_H4BY3CUYkozSpzKNCOBP-YoUhsZTLf7ONiE",
+          "width": 1179,
+          "height": 1564
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHaJS4XR-6jSA/feedshare-shrink_2048_1536/B4DZU.XpF5G4Ao-/0/1740508141071?e=1775088000&v=beta&t=MYcxiOTmVDoe3qqap2GNd_DuxgN5X6DWy5uYc27rrdk",
+          "width": 1179,
+          "height": 777
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHiiezWMZ8aXQ/feedshare-shrink_2048_1536/B4DZU.XpGSHIAo-/0/1740508140990?e=1775088000&v=beta&t=YGR8y5z9P7lotBtzoYwUgp6pH-4-WuaIt45lUIBvbVc",
+          "width": 1179,
+          "height": 862
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEypORE00N4Pw/feedshare-shrink_1280/B4DZU.XpGqHwA0-/0/1740508141193?e=1775088000&v=beta&t=_DngwZkhfx0FvRUvSjsf4mnh33alz16sCQgvgQew-JA",
+          "width": 1179,
+          "height": 1172
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEr1Xkb4tEM5w/feedshare-shrink_2048_1536/B4DZU.XpFbHYAw-/0/1740508141157?e=1775088000&v=beta&t=4JnK5DhIqcwXClLta1M0guGUehxTHk266ylin-_yflM",
+          "width": 1179,
+          "height": 862
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHVlYKDE9f1cA/feedshare-shrink_1280/B4DZU.XpF7G4Ao-/0/1740508140673?e=1775088000&v=beta&t=Stn_ct4rR0W9N09PZNkLWj-soiyLQffdRdJ_F0qt0uY",
+          "width": 1179,
+          "height": 871
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFMdFJJwdyZrQ/feedshare-shrink_1280/B4DZU.XpGGGkAw-/0/1740508141249?e=1775088000&v=beta&t=EhH-_kPYEIsKxPxudUL7thX3r67md-WhvmJfIdV2NsQ",
+          "width": 1179,
+          "height": 1530
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGT4RCgsHBM0A/feedshare-shrink_2048_1536/B4DZU.XpFNG4Ao-/0/1740508141011?e=1775088000&v=beta&t=DwmxU6fTjAKA2qXfQC8A0Tq6BMEUPEQx6OFqr6Vwx2Q",
+          "width": 1179,
+          "height": 846
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7299517014836969472",
+      "share_urn": null,
+      "ugcPost_urn": "7299517013780000768"
+    },
+    "full_urn": "urn:li:ugcPost:7299517013780000768",
+    "posted_at": {
+      "date": "2025-02-23 20:54:34",
+      "relative": "1 year ago • Edited • Visible to anyone on or off LinkedIn",
+      "timestamp": 1740340474805
+    },
+    "text": "5 טעויות בהתקנת חיפויים – ואיך למנוע אותן בזמן\n\nהתקנת שקשורות למעטפת הבניין זה שלב קריטי בפרויקט. אם לא מתכננים נכון, זה במקרה הטוב נגמר בעיכובים ובמקרה אחר בחיי אדם או נזק לרכוש: \n\nהנה 5 טעויות שחוזרות על עצמן ושווה לפעול בהתאם:\n\n1️⃣ \"אני לא צריך פרטי ביצוע ופרטים מסודרת, אני עובד ככה שנים, המתקין יסתדר …\"\n\nלא, זה לא מסתדר מעצמו ! בלי לתאם פרטי ביצוע וללא תיאום ביצוע מסודר מול כל היועצים זה לא יסתדר מעצמו עשהקבלן יגיע להתקנה.\n\nחובה:\n ✔️ לבצע מדידות ו/או סריקות תלת מימד למבנה.\n ✔️ לעבוד עם שרטוטי ופרטי ביצוע מסודרים ומדויקים המאושרים מראש !\n ✔️ פגישות תאום ביצוע מול הייצור וקבלן ההתקנות.\n\n2️⃣ \"קונסטרוקטור וחישובים סטטיים ?! זה לחלשים …\"\n\nעד שמגיע מזג אוויר קיצוני (בתגובה הראשונה) ואז במקרה הטוב יש מזל ובמקרה האחר יש נזק לרכוש ובמקרה הגרוע יותר בית סוהר !\nחובה: \n\n ✔️ מאשרים את כל פרטי הביצוע והשרטוטים מול מהנדס מוסמך. (לא חותמת גומי) \n ✔️ משתמשים רק בעיגונים מאושרים על ידו ומתאימים לביצוע של הפרויקט.\n ✔️ דואגים להשאיר מרווחים מרווחים תרמיים התפשטות והתכווצות החומרים.        \n✔️ דואגים לעבוד במרווחי סמכים וסיסטמות פרופיליזציה המאושרים על ידי המהנדס המוסמך.\n\n3️⃣ \"תוריד ס\"מ, תוסיף ס״מ -  הגודל לא קובע - צר לי לאכזב אותכם - במקרה שלנו גם מילמטרים משמעותיים להצלחת הפרויקט\"\n\nנושא המילמטרים, זה לא, כי רוצים לבדוק למי יש ארוך יותר, אלא בגלל שכל מילימטר יכול לגרום לסטיות ובעיות במטרים !\n\nחובה:\n ✔️ כמו בסעיף הראשון חובה להתבסס על שרטוטים ותוכניות\n ✔️ אוסרים בצורה חד משמעית לבצע חיתוכים בשטח !\n\n4️⃣ \"ניקוזי מים ? התחממות גלובלית - נגמרו המים …״\n\n פרטי מעטפת רבים ללא ניקוזים עלולים להתמלא במים ולקרוס מעומס לא מתוכנן\n ✔️ מוודאים שמפעל הייצור דאג לנקזים\n ✔️ מוודאים שכמות הנקזים וגודלם נכון\n ✔️ מוודאים שיש יותר נקזים באזורים של אלמנטים עם מטרז׳ גדול.\n\n5️⃣  בטיחות, בטיחות, בטיחות !\n\nסעיף אחרון שמבחינתי, מעל הכל וחייב להיות הראשון בראש סדר העדיפויות של כולכם באתרים\n\nבלי לעגל פינות, בלי לוותר, ובלי יהיה בסדר - זה חיים של אנשים תרתי משמע\n\n ✔️ לא עולים על פיגומים ללא אישור בודק מוסמך כתוב !\n ✔️ לא עובדים עם חברות שאין להם תקינה מתאימה !\n ✔️ לא חוסכים בבטיחות וכל מה שמשתמע מכך !\n\nהייתי כותב על זה עוד ועוד כנראה שאעשה פוסט נפרד רק לזה, תתעדכנו בהמשך.\n\nלסיכום – התקנה טובה מתחילה בהתחלה ואפילו קצת לפני …\n\nתיאום נכון, בזמן ומראש תמנע בעיות ותמנע פגיעה ברכוש וחלילה בנפש.\n\n#חיפויים #בנייה #תכנון #ניהול #ביצוע #אלומיניום #פיקוח #קבלנים #מעטפת #פרויקטים #יזמות #חיפוי_יבש #נדל״ן",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_acnacpadaaclacpacpact-achacwacpacpack-adgacracwaclacv-activity-7299517014836969472-Rw2A?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 11,
+      "like": 10,
+      "support": 0,
+      "love": 0,
+      "insight": 1,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 5,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHfHW6vBsxf5g/feedshare-shrink_1280/B4DZU0YBDqHYAo-/0/1740340472763?e=1775088000&v=beta&t=nNpjHx30I_rjJCbdS4UWBJjAJtn4K599Iy2cmaX7SN8",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHfHW6vBsxf5g/feedshare-shrink_1280/B4DZU0YBDqHYAo-/0/1740340472763?e=1775088000&v=beta&t=nNpjHx30I_rjJCbdS4UWBJjAJtn4K599Iy2cmaX7SN8",
+          "width": 1129,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEhPDhnfN6imw/feedshare-shrink_1280/B4DZU0YBEKHYAk-/0/1740340472376?e=1775088000&v=beta&t=KQK6v4AczdKSYpGZrVcH7jQCcKWzPHA8aZ_oOXKyvdU",
+          "width": 1170,
+          "height": 984
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7298412175289688064",
+      "share_urn": null,
+      "ugcPost_urn": "7298412174429818882"
+    },
+    "full_urn": "urn:li:ugcPost:7298412174429818882",
+    "posted_at": {
+      "date": "2025-02-20 19:44:20",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1740077060530
+    },
+    "text": "3 החומרים שכדאי לדעת עליהם מעט יותר – ומה כל אחד מהם מביא לשולחן\n\nכשאתה חי ונושם את עולם הבניה, אתה מבין שחומר הוא לא רק חומר – הוא האופי של הבניין, העמידות שלו לאורך הזמן ולמזג האוויר שמשתנה, הוא משפיע על הטמפרטורה ואיכות המבנה ועמידות לשנים.\n\nהוא קובע את הנראות ואת האיכות. לא סתם מכנים את מעטפת הבניין building envelope או building skin, זה כי החומר שנבחר משרת את המבנה כמו עור שמגן על כל שאר המערכת והחומר שנבחר למטרה זו הוא קריטי.\n\nאחרי שנים בתחום, אני אשתף אותכם כל פעם על חומרים שונים ואתן סקירה על חומרי גלם טובים. כל אחד מהם מביא איתו משהו מיוחד.\n\n1. לוחות פייברצמנט לדוגמא של חברת Swiss Pearl – איכות שוויצרית\n\nאתה מסתכל על חזית בניין, והיא לא סתם חלקה ומשעממת – היא חיה, נושמת, עם גימור מדהים. Swiss Pearl הוא לוח פייבר-צמנט ייחודי שנותן לבניין מראה טבעי, בלי להתפשר על עמידות ותחזוקה.\n\nלמה אני אוהב אותו?\n\n- יש לו גימורים מעניינים שמגיבים בצורה ייחודית לאור ולצל.\n- מחזיק עשרות שנים בלי לדהות או להישחק.\n- אפשר לקבל אותו באלפי טקסטורות וגימורים – חלק, מחוספס, עם פטרנים מיוחדים.\n- וכמובן … שוויצריה …. לא רק שוקולד \n\n2. לוחות HPL-Hard Pressure Laminate לדוגמא של חברת Fundermax או Trespa– מותגים אירופאיים - שאי אפשר להתעלם מהם\n\nיש חומרים שנראים טוב, ויש חומרים שגורמים לאנשים לעצור ולהגיד \"וואו\". שני המותגים הנ״ל שייכים לקטגוריה השנייה. הם חומרים שמאפשרים חופש עיצובי – צבעים עזים, גימורים מיוחדים, הדפסים ואפילו טקסטורות שמרגישות כמו עץ או אבן.\n\nלמה אני אוהב אותו?\n\n- מאפשר משחק צבעים וגימורים שאין בשום חומר אחר.\n- חזק ועמיד למים, UV, שריטות – כמעט בלתי ניתן להריסה.\n- אפשר להתקין אותו בכל צורה, אפילו חיתוכים מורכבים שיוצרים עומק ודינמיות.\n\nלמה אירופאי ? כי זה לתמיד !\n\nמתי משתמשים בו?\n\nכשרוצים שמעטפת הבניין תתפוס תשומת לב.\n\n3. ACP - Aluminum Composite Panel – הסוס עבודה של מעטפת הבניין\n\nכולנו מכירים את השם ״ALUCOBOND - אלוקובונד״ שתדע זה כמו ״פלאפון״, שם ישראלי למשהו שהיום מודבק לכל הניידים.\n \nזה בכלל שם של מותג גרמני שהמציאו את הקומפוזיט פאנל. יש הרבה חברות שמייצרות acp. אם יש חומר שאני סומך עליו שיספק תוצאה מושלמת כל פעם – זה Alucobond. \n\nמדובר בלוחות אלומיניום קומפוזיט שהם גם קלים וגם חזקים, גם גמישים וגם עמידים. הוא נראה יוקרתי אבל הוא לא נשבר, לא כבד מדי ולא דורש תחזוקה יקרה.\n\nלמה אני אוהב אותו?\n\n- נותן לבניין מראה מודרני, נקי ומדויק.\n- ניתן לבצע צורות מיוחדות.\n- קל מאוד להתקנה והמשקל הנמוך חוסך עלויות הנדסיות.\n- מחזיק שנים בלי לדהות, להתקלף או להישחק.\n\nמתי משתמשים בו?\n\nכמעט בכל מקום. מבנייני משרדים ועד פרויקטים למגורים – Alucobond תמיד נראה טוב, מחזיק מעמד ולא מאכזב.\n\nיודעים לזהות איזה חומר נמצא באיזו תמונה?",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_3-%D7%94%D7%97%D7%95%D7%9E%D7%A8%D7%99%D7%9D-%D7%A9%D7%9B%D7%93%D7%90%D7%99-%D7%9C%D7%93%D7%A2%D7%AA-%D7%A2%D7%9C%D7%99%D7%94%D7%9D-%D7%9E%D7%A2%D7%98-%D7%99%D7%95%D7%AA%D7%A8-%D7%95%D7%9E%D7%94-activity-7298412175289688064-lmsr?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 10,
+      "like": 10,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFKiB1doebXbA/feedshare-shrink_2048_1536/B4DZUkrMJAGkAo-/0/1740077057641?e=1775088000&v=beta&t=g4tHyMrOi5OljL2X4yzYq463pIpToeGOnXOSc_hhQzc",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFKiB1doebXbA/feedshare-shrink_2048_1536/B4DZUkrMJAGkAo-/0/1740077057641?e=1775088000&v=beta&t=g4tHyMrOi5OljL2X4yzYq463pIpToeGOnXOSc_hhQzc",
+          "width": 1128,
+          "height": 752
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGQFeVZp3s5ww/feedshare-shrink_2048_1536/B4DZUkrMItHIAs-/0/1740077058096?e=1775088000&v=beta&t=KWtFW-IdYao3SQqY9HOw5Fa5U5U6AvhofYmecloz7-c",
+          "width": 1920,
+          "height": 720
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE4aVZlTbdGdQ/feedshare-shrink_800/B4DZUkrMJvGkAk-/0/1740077057294?e=1775088000&v=beta&t=qYHh3yFXbODSd94rTxu7IYuGpBq_deeZ75NtU_E69R4",
+          "width": 800,
+          "height": 371
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7297303855942307840",
+      "share_urn": null,
+      "ugcPost_urn": "7297303854763667457"
+    },
+    "full_urn": "urn:li:ugcPost:7297303854763667457",
+    "posted_at": {
+      "date": "2025-02-17 18:20:16",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1739812816606
+    },
+    "text": "פרויקט נתניה – דיזנגוף\n\nמגדל מגורים ומשרדים עם חיפוי אלומיניום 2 מ”מ שמשלב קווים נקיים וגוונים מנוגדים.\n\n יזמות: עמרם אברהם | מעטפת: רב בריח.\n\nעיצוב מודרני, חומרים איכותיים ותוצאה ייחודית בשטח. \n\nמה דעתכם?",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A0%D7%AA%D7%A0%D7%99%D7%94-%D7%93%D7%99%D7%96%D7%A0%D7%92%D7%95%D7%A3-%D7%9E%D7%92%D7%93%D7%9C-%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D-%D7%95%D7%9E%D7%A9%D7%A8%D7%93%D7%99%D7%9D-activity-7297303855942307840-4lHm?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 10,
+      "like": 10,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 3,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFc2N3JvkMC7g/feedshare-shrink_1280/B4DZUU7LkIG8Ak-/0/1739812814513?e=1775088000&v=beta&t=a_5jYOxTXFy7fofgc5K6Xrzv5WsfvyO-UXPshcobXRk",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFc2N3JvkMC7g/feedshare-shrink_1280/B4DZUU7LkIG8Ak-/0/1739812814513?e=1775088000&v=beta&t=a_5jYOxTXFy7fofgc5K6Xrzv5WsfvyO-UXPshcobXRk",
+          "width": 1173,
+          "height": 1159
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEDKnsvbi0Ozw/feedshare-shrink_1280/B4DZUU7LjuHYAo-/0/1739812813635?e=1775088000&v=beta&t=lpGilFPIUrK9obxmRc317Oom3kR8FK4cjJVARuyp_II",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGvkTHlA3Df9g/feedshare-shrink_1280/B4DZUU7LjkHIAk-/0/1739812813525?e=1775088000&v=beta&t=9lVDQr39s1AuvcX9DHZUOwfnX9SDyXqWIfJepgWSdhw",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEUutfy6nP4uA/feedshare-shrink_1280/B4DZUU7LpUHkAk-/0/1739812813940?e=1775088000&v=beta&t=d4NPEQYNQ9-J9B__eAYKo2LKJ5fZfiwagoRylUcFwBg",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHNUTZCSuNlPA/feedshare-shrink_1280/B4DZUU7LlEGkAo-/0/1739812813684?e=1775088000&v=beta&t=bpBBLiHHLTrWjp-OAJe19nkd3HaTKGA4uAhLbtSSnYk",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFS1R2cF-RuMg/feedshare-shrink_1280/B4DZUU7LkNHYAo-/0/1739812813748?e=1775088000&v=beta&t=1JREnIwvYwS7xQPYbuwwnv5hx6jWdoDrr06UWM80Jmo",
+          "width": 1200,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7296144548676689921",
+      "share_urn": "7296144547372306432",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7296144548676689921",
+    "posted_at": {
+      "date": "2025-02-14 13:33:36",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1739536416215
+    },
+    "text": "איך לבחור קבלן התקנות שלא יהפוך את הפרויקט שלכם לקרקס מדראנו? 🎪\n\nהטעויות הכי קשות בפרויקט נובעות מבחירה לא נכונה של קבלני התקנות. הם יכולים לעכב לכם את הפרויקט בחודשים ולגרום לנזקים בלתי הפיכים.\n\nאז איך נמנעים מזה ? קבלו 8 כללי זהב שיחסכו לכם הרבה כאב ראש (ואולי גם טיפולי הרגעה).\n\n1. שיחת קולגות – מי ימליץ עליו בלי להסתכל לשמיים ?\n\n\t• נתחיל מהבסיס – מתקשרים לפחות ל-5 קולגות ושואלים אם יש להם קבלן מומלץ.\n\n2. בודקים זמינות – אל תשחקו “נחש מי” עם הקבלן\n\nכבר בשלב הטלפונים למומלצים שקיבלתם אפשר לגלות מי הולך להיעלם לכם באמצע העבודה:\n\n\t• לא עונה? לא מחזיר שיחות ? מסנן ?\n\t• לוקח לו יומיים לענות ? דמיינו מה יקרה כשהצוות שלו יתקע לכם את הפרויקט.\n\n3. ביקור בשטח – לראות בעיניים, לא להאמין לסיפורים ותמונות\nבקרו לפחות 2 פרויקטים שהקבלן סיים ועוד 2 פרויקטים שבדיוק בביצוע.\n\n\t• אם קבלן טוען שהוא “מלך הפינישים” אבל באתר זה נראה כמו שטיח משומש – הבנתם לבד.\n\n4. ממליצים – בואו נראה אם הלקוחות שלו חוגגים עליו או מקללים אותו בסתר\nתשיגו 2–3 ממליצים שעבדו עם הקבלן על בסיס יומיומי. (חוץ מזה שנתן לכם את המספר שלו…)\n\n\tמה לשאול?\n\t• כמה פעמים הוא עשה להם “סינון” בטלפון? האם הוא זמין ונגיש ?\n\t• האם עמד בהבטחות או סיפק תירוצים בסגנון “הגשם הרטיב לי את המברגה” ?\n\t• כמה פועלים שלו נעלמו באמצע העבודה כי “הלכו להביא כלי” ואף אחד לא ראה אותם מאז ?\n\t• האם הוא איתן פיננסית או כל מה שמעניין אותו זה ״לסגור פינה״ ואשר תשלום שיהיה לו ל10 ?\n\n5. כמות צוותים – לא רוצים למצוא את עצמכם עם חצי צוות, חצי עבודה והרבה עצבים.\n\n\tאז מה החוק?\n\t• פרויקט קטן? הקבלן צריך לפחות פי 2 צוותים בסך הכל ממה שאתם צריכים\n\t• פרויקט גדול? הוא צריך לפחות פי 3 צוותים בסך הכל ממה שאתם צריכים.\n\tלמה?\n\t• כי אם הקבלן מחזיק צוותים בודדים, הפרויקט שלכם יהיה במקום אחרון ברשימה שלו בזמן שהוא מתזז בין אתרים כמו להטוטן בקרקס. 🤹 וזה מצביע על כך שהוא לא יודע לנהל, לטפח ולשמור על אנשים טובים.\n\n6. איזה סוג התקנות הוא באמת יודע לעשות ?\n\n\tקבלן טוב זה לא קבלן שיודע “הכל”.\n\n\t• אם הפרויקט שלכם זה הפעם הראשונה שלו בסוג העבודה המסוימת הזאת – אתם עכברי הניסוי.\n• מצד שני, אם עברתם איתו את כל השלבים עד כאן – סביר להניח שהוא יתמודד גם עם אתגרים חדשים והוא מספיק אחראי להגיד שהוא מתחיל את זה איתכם כי הוא יתמודד - חשוב לדבר על זה.\n\n7. חוזה עבודה – שלא תמצאו את עצמכם בלי רשת ביטחון\nחתימה על חוזה מסודר זה לא המלצה – זה חובה!\n(נושא חשוב שיקבל פוסט נפרד בקרוב 🔥).\n\n8. ישיבות תיאום – שלא תמצאו את עצמכם עם “הפתעות”\n\t• ישיבת תיאום ביצוע ראשונית.\n\t• ישיבות תקופתיות כדי לוודא שלא נשארתם עם חצי בניין וים של תירוצים.\n\nובפוסט הבא…\n\n💥 איך לסגור חוזה עם קבלן התקנות בצורה שתשאיר אתכם עם פרויקט גמור – ולא עם מפח נפש?\n\nמה חשוב לקבלן, מה חשוב לכם, ועל איזה סעיפים אסור לוותר!\n\nזמין לשאלות, המלצות, או סתם סיפורי זוועה מקבלני התקנות שנתקלתם בהם! 😉",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%90%D7%99%D7%9A-%D7%9C%D7%91%D7%97%D7%95%D7%A8-%D7%A7%D7%91%D7%9C%D7%9F-%D7%94%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%A9%D7%9C%D7%90-%D7%99%D7%94%D7%A4%D7%95%D7%9A-%D7%90%D7%AA-%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-activity-7296144548676689921-nKkz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 6,
+      "like": 5,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHnb_ZmCYK_KQ/feedshare-shrink_1280/B4DZUEcy6SHkAk-/0/1739536414926?e=1775088000&v=beta&t=0IQbncT47p9QzuE-FJF6_hLrlJBPZUGX4kNtwdI0s5I",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHnb_ZmCYK_KQ/feedshare-shrink_1280/B4DZUEcy6SHkAk-/0/1739536414926?e=1775088000&v=beta&t=0IQbncT47p9QzuE-FJF6_hLrlJBPZUGX4kNtwdI0s5I",
+          "width": 1200,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7294772165051117568",
+      "share_urn": null,
+      "ugcPost_urn": "7294772164065439744"
+    },
+    "full_urn": "urn:li:ugcPost:7294772164065439744",
+    "posted_at": {
+      "date": "2025-02-10 18:40:14",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1739209214461
+    },
+    "text": "תאום תכנון של הפיגומים התלויים: האתגרים שלא כולם מכירים \n\n1️⃣ גאומטריה ייחודית לכל פרויקט\n\nאין שני בניינים זהים, ולכן כמות הפיגומים, אורכם וצורתם משתנים בהתאם לצורך הבניין, הנסיגות של השלד, שקעים וכו’. התאמה נכונה כבר בשלב התכנון תחסוך כאבי ראש בהמשך.\n\n2️⃣ תיאום לוחות זמנים קריטי\n\nהזמנת הפיגומים בזמן, תלייתם, בדיקות כשירות מול בודק מוסמך וזמני ההעברה – כל אלו חייבים להיות מתואמים מראש, אחרת הפרויקט עלול להיתקע ולצבור עיכובים יקרים.\n\n3️⃣ אמצעי הרמה באתר\n\nהרמת פיגומים למרפסות, גגות או לתוך הדירות דורשת תכנון מוקדם של אמצעי הנפה זמינים. היעדר פתרון מתאים עלול לתקוע את התקדמות העבודה עם הפיגומים ולעכב לוחות זמנים.\n\n4️⃣ הכאב של כל מנהל פרויקט ומהנדס ביצוע\n\nאין סחורה ➝ אין מתקינים ➝ הפיגומים מקורקעים ➝ אבל החיוב עליהם ממשיך לרוץ!\n\nהשכרות פיגומים הן הוצאה קבועה, בין אם עבדתם עליהם ובין אם לא. לכן, סנכרון מלא של האספקה וההתקנה הוא הכרחי למניעת בזבוז כספים.\n\n5️⃣ ⚠️ בטיחות, בטיחות, בטיחות!\n\nעבודה בגובה היא לא משחק. תכנון הפסקות עבודה לריענון הוראות בטיחות קריטי להבטחת עבודה רציפה ולמניעת תאונות מסכנות חיים.\n\n6️⃣ מזג אוויר – האויב השקט של הפיגומים\n\nרוחות חזקות, גשם או סופות יכולים להשבית את העבודה לחלוטין ולחייב את קשירת הפיגומים מסיבות בטיחותיות. תכנון נכון והתחשבות בעונות השנה ימנעו הפתעות לא נעימות.\n\n🔍 תאום נכון של פיגומים וציוד הרמה הוא קריטי להצלחת הפרויקט – בלי עיכובים, בלי בזבוז כספים ועם מקסימום בטיחות!\n\nמה דעתכם? נתקלתם באתגרים דומים בפרויקטים שלכם? 🤔",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%AA%D7%90%D7%95%D7%9D-%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%A9%D7%9C-%D7%94%D7%A4%D7%99%D7%92%D7%95%D7%9E%D7%99%D7%9D-%D7%94%D7%AA%D7%9C%D7%95%D7%99%D7%99%D7%9D-%D7%94%D7%90%D7%AA%D7%92%D7%A8%D7%99%D7%9D-activity-7294772165051117568-hUs0?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 7,
+      "like": 7,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQH8BFrK90XoLw/feedshare-shrink_800/B4EZTw8n_kHUAk-/0/1739209212499?e=1775088000&v=beta&t=w2mczPpOJWPBrG_ZgMq1fZyIVDfep5SJ7BmIuhsJlUE",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQH8BFrK90XoLw/feedshare-shrink_800/B4EZTw8n_kHUAk-/0/1739209212499?e=1775088000&v=beta&t=w2mczPpOJWPBrG_ZgMq1fZyIVDfep5SJ7BmIuhsJlUE",
+          "width": 768,
+          "height": 1024
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHRxgOvV6lSHw/feedshare-shrink_800/B4EZTw8n.ZHUAk-/0/1739209212195?e=1775088000&v=beta&t=Q4Jy88DN1W5DXH4YrgWGJuBEYtiXbpXrVaMrtfQdnyM",
+          "width": 500,
+          "height": 445
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQF20a0CLDvi9Q/feedshare-shrink_800/B4EZTw8n.sHUAg-/0/1739209212310?e=1775088000&v=beta&t=RFTotALRZ23UCULHb4Y-d9bc1zEpWreaujtmoh9TBxY",
+          "width": 648,
+          "height": 1000
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHuMrshiTIdxw/feedshare-shrink_800/B4EZTw8n.eGwAg-/0/1739209212196?e=1775088000&v=beta&t=ULDL4Wt0q7s1wk8s6yBiu7RJFBfPYTNzvqXaVdnroQA",
+          "width": 654,
+          "height": 471
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQEUfhhdmU0Fzw/feedshare-shrink_1280/B4EZTw8oBSGgAk-/0/1739209212399?e=1775088000&v=beta&t=UFqMNQuRE0bBF46KABg7D-axy6QPjk2UZghuYi_aoGs",
+          "width": 720,
+          "height": 720
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQG0j-tYHO689Q/feedshare-shrink_2048_1536/B4EZTw8n_tGgAs-/0/1739209212322?e=1775088000&v=beta&t=pnuljcrw9fkFg1bJN8v1i7YVTbcgceIhAKkjnor4FGE",
+          "width": 368,
+          "height": 297
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7293327720363548673",
+      "share_urn": "7293327719109427201",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7293327720363548673",
+    "posted_at": {
+      "date": "2025-02-06 19:00:32",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1738864832011
+    },
+    "text": "חברים, קולגות ולקוחות יקרים,\n\nלאחר עשור של עשייה אינטנסיבית – בניית חברה מובילה בענף ושילובה כחלק בלתי נפרד מקבוצת רב בריח, שהפכה עבורי לבית שני – אני יוצא לדרך חדשה.\nהיו עליות וירידות, ניצחונות ואתגרים לא פשוטים.\n\nהיה קשה… אבל “קשה” יש רק בלחם, כי הרי אם זה היה קל – כולם היו עושים את זה. אנחנו בחרנו לעשות את זה טוב יותר, איכותי יותר, בטיחותי יותר – מכולם.\n\nוהתוצאה?\n\nחטיבת האלומיניום והזכוכית של רב בריח על המפה, ואף בשורה הראשונה!\nכי החלטתי לעשות את זה מצוין.\n\nתודה ענקית לכל מי שעשה את הדרך הזו איתי – בתוך המערכת ומחוצה לה.\nוכמובן, תודה ענקית למשפחה שלי – לאשתי האלופה ולילדיי היקרים, שליוו אותי, שמחו איתי, התרגשו איתי, וגם כעסו איתי ועליי \n\nכעת, אני פתוח לאתגרים חדשים, נחוש להוביל, לכבוש ולנצח.\n\nתודה, וכמובן – נתראה!",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%97%D7%91%D7%A8%D7%99%D7%9D-%D7%A7%D7%95%D7%9C%D7%92%D7%95%D7%AA-%D7%95%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%99%D7%A7%D7%A8%D7%99%D7%9D-%D7%9C%D7%90%D7%97%D7%A8-%D7%A2%D7%A9%D7%95%D7%A8-%D7%A9%D7%9C-activity-7293327720363548673-8rot?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 13,
+      "like": 11,
+      "support": 1,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 1,
+      "funny": 0,
+      "comments": 4,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQH6PAxdSxIFmA/feedshare-shrink_1280/B4DZTca5pfGkAk-/0/1738864831043?e=1775088000&v=beta&t=Xkl-Zo66UyTHDSVwxbh2kh_QQM-K_R4vYtxU6ELFK-A",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH6PAxdSxIFmA/feedshare-shrink_1280/B4DZTca5pfGkAk-/0/1738864831043?e=1775088000&v=beta&t=Xkl-Zo66UyTHDSVwxbh2kh_QQM-K_R4vYtxU6ELFK-A",
+          "width": 1200,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7292511508415078401",
+      "share_urn": null,
+      "ugcPost_urn": "7292511486445281280"
+    },
+    "full_urn": "urn:li:ugcPost:7292511486445281280",
+    "posted_at": {
+      "date": "2025-02-04 12:57:11",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1738670231918
+    },
+    "text": "למה הסינים מובילים בעולם בקונסטרוקציה?\n\nכשמדברים על קונסטרוקציה, הנדסה ומגה-פרויקטים, לא כולם מבינים שסין היא הזירה שבה מתרחשים הפרויקטים הגדולים והמורכבים בעולם. \n\nהשילוב בין תכנון הנדסי פורץ דרך, סדר בלתי מתפשר ושאיפה תמידית להוביל – הופכים את סין למעצמה בתחום. מה שרבים רואים כבלתי אפשרי, שם הופך למציאות.\n\nכמו בסרטון",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%9C%D7%9E%D7%94-%D7%94%D7%A1%D7%99%D7%A0%D7%99%D7%9D-%D7%9E%D7%95%D7%91%D7%99%D7%9C%D7%99%D7%9D-%D7%91%D7%A2%D7%95%D7%9C%D7%9D-%D7%91%D7%A7%D7%95%D7%A0%D7%A1%D7%98%D7%A8%D7%95%D7%A7%D7%A6%D7%99%D7%94-%D7%9B%D7%A9%D7%9E%D7%93%D7%91%D7%A8%D7%99%D7%9D-activity-7292511508415078401-dQsB?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 6,
+      "like": 5,
+      "support": 0,
+      "love": 0,
+      "insight": 1,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEjQZMbQ8qIqQ/mp4-640p-30fp-crf28/B4DZTQ0jvJGkBo-/0/1738670228609?e=1773982800&v=beta&t=CJMrR45tl0WIMacWMxC8WeAtGfkpqxkBhauXA6lpRVQ",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4D05AQEjQZMbQ8qIqQ/videocover-high/B4DZTQ0jvJGkB4-/0/1738670228152?e=1773982800&v=beta&t=jqunP-lm0eGDxe3bM6SmgZi_wpvt6a1yLJZEHHr_FzA"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7291876891995598849",
+      "share_urn": null,
+      "ugcPost_urn": "7291876891072864256"
+    },
+    "full_urn": "urn:li:ugcPost:7291876891072864256",
+    "posted_at": {
+      "date": "2025-02-02 18:55:27",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1738518927573
+    },
+    "text": "לפעמים אני מגיע לאתרי בניה ולא מאמין למה שאני רואה, הטעויות מטורפות ויכולות לסכן חיים. \n\nמה צריך לעשות שזה לא יקרה לכם?\n\n1. אל תתעלמו מהתקנים והדרישות בענף\n\nאחת הטעויות הגדולות ביותר היא לא להכיר לעומק את התקנים, את דרישות היועצים והמתכננים ולוותר על חישובים סטטיים המתבצעים ע\"י מהנדס מומחה. \n\nבלי התייחסות מקצועית, עלולות לקרות תקלות חמורות: קונסטרוקציות לא תקינות, עיגונים לא מתאימים וחיזוקים שההתאמה שלהם מוטלת בספק.\n\nתכירו את התקנים ותשמשו בהם!\n\n2. תבינו את תנאי הסביבה והרוחות\n\nישראל ממוקמת באזור עם משבי רוח חזקים (בישראל נמדד משב של כ-159 קמ\"ש 2-3 שניות קיצון) בעיקר ברצועת מישור החוף ובאזור ירושלים. ככל שהמבנה גבוה יותר, כך הסכנה של הרוח גדולה יותר, ועלולות להיגרם תוצאות הרסניות לרכוש ולחיי אדם. \n\nבתור קבלנים אתם אחראיים לתת דגש מתאים בתכנון וביצוע עבודות מעטפת הבניין כדי להפחית את הסיכון לנזקים בלתי הפיכים - תערכו לכך. \n\n3. תבינו מה אתם לא יודעים ותבררו עם מומחה\n\nהמעבר משיטת ברנוביץ' המסורתית אל שיטות \"יבשות\" ומתקדמות יותר יוצר הזדמנויות ואתגרים לקבלנים: אנחנו רואים בשטח איך צומחים קבלני ביצוע חדשים שלא תמיד בקיאים בכל הדרישות והתקנים. השוק גדול ויש מקום לכולם – בתנאי שעובדים לפי התקנים הקיימים, נעזרים ביועצי אלומיניום ומתכננים מומחים, ובעיקר מהנדסים עם ניסיון בתחום.\n\nבשורה התחתונה\nרוחות חזקות, דרישות בטיחות והמעבר ההולך וגובר לשיטות חיפוי יבשות מחייבים אותנו לעבוד נכון ומדויק.\n\nאל תוותרו על תכנון מקצועי, על ייעוץ וליווי של מהנדסי קונסטרוקציה ועל בחינה מדוקדקת של כל פרט במערכת החיפוי – כדי לשמור על בטיחות הפרויקט, ועל השקט הנפשי שלכם.\n\nמה עוד?",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%9C%D7%A4%D7%A2%D7%9E%D7%99%D7%9D-%D7%90%D7%A0%D7%99-%D7%9E%D7%92%D7%99%D7%A2-%D7%9C%D7%90%D7%AA%D7%A8%D7%99-%D7%91%D7%A0%D7%99%D7%94-%D7%95%D7%9C%D7%90-%D7%9E%D7%90%D7%9E%D7%99%D7%9F-%D7%9C%D7%9E%D7%94-activity-7291876891995598849-Z1JJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 9,
+      "like": 9,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQG5OdnKgwO_Ew/feedshare-shrink_1280/B4DZTHzZbpGcAs-/0/1738518927417?e=1775088000&v=beta&t=slV5zKUjl7dhRvQj3GqAUbn4YzjCKvS-rSIzd7TYRTo",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQG5OdnKgwO_Ew/feedshare-shrink_1280/B4DZTHzZbpGcAs-/0/1738518927417?e=1775088000&v=beta&t=slV5zKUjl7dhRvQj3GqAUbn4YzjCKvS-rSIzd7TYRTo",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGO4cOd8k9NXA/feedshare-shrink_1280/B4DZTHzZbnHIB0-/0/1738518927474?e=1775088000&v=beta&t=0nWk3bH33kvXodxh40ZWDEhj1kNGhrH2HJobOBSxX9Y",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFucIDzRn-Dzw/feedshare-shrink_1280/B4DZTHzZbnHIAk-/0/1738518927348?e=1775088000&v=beta&t=0x_jr42eCTxldwaKoutkiuAbqVEVZJIedYz3NZEcMPY",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEsXB6pujDCtw/feedshare-shrink_2048_1536/B4DZTHzZblGkAo-/0/1738518927351?e=1775088000&v=beta&t=pnooiW-ui-gcl9KI690rZBqJNFASCeXu_iKs0G1Nr90",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFAJghCfFsNwg/feedshare-shrink_1280/B4DZTHzZblG4A0-/0/1738518927342?e=1775088000&v=beta&t=LWB6ysTUHZ8wsQxDOw84XhKQODHZCyhn4nOGDfl9lKc",
+          "width": 1170,
+          "height": 932
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFFhuKm1ldIIQ/feedshare-shrink_1280/B4DZTHzZbhHIAo-/0/1738518927348?e=1775088000&v=beta&t=pUMGe2JM9TwAFBKF3EWivIBxlnSwVpPD7yZkRbOyS1Y",
+          "width": 1280,
+          "height": 960
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7290610044868419584",
+      "share_urn": null,
+      "ugcPost_urn": "7290610043933089794"
+    },
+    "full_urn": "urn:li:ugcPost:7290610043933089794",
+    "posted_at": {
+      "date": "2025-01-30 07:01:27",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1738216887681
+    },
+    "text": "אחד הדברים הבולטים שתפסו את העין בתערוכת BAU במינכן היה ההתקדמות המשמעותית בתחום חיפוי הפורצלן המשוחל. \n\nיותר ויותר יצרנים מציגים מערכות מתקדמות לחזית מאווררת, שמצליחות לענות עלהצורך בעמידות, בטיחות ומראה אסתטי.\n\nיתרונות בולטים:\n\n1. משקל קל יותר מאבן גרניט טבעית\nמה שמפשט את הליך ההתקנה.\n \n2. האבן לא סופגת ומאוד קלה לניקוי\nהפורצלן עמיד במיוחד בפני לחות, ונדליזם וקרינת UV. בעזרת ניקוי פשוטומינימלי, המראה שלו נשמר במשך שנים.\n\n3. מגוון צבעים ומידות\nמגיע במידות סטנדרט של 400×800, 600×1200 ו-1000x3000. עם אפשרות לתלייה סמויה או גלויה – מה שמעניק חופש בעיצוב ובהרכבה.\n\n4. הרכבה מהירה\nהמערכת כוללת תפסני תלייה חכמים שמאפשרים התקנה מהירה ומקצריםמשמעותית את זמני הביצוע בשטח.\n\nבשורה התחתונה - מי שמחפש פתרון ברמה גבוהה, חיפוי פורצלן משוחל בשיטה יבשה הוא בהחלט כיוון ששווה לשקול.",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%90%D7%97%D7%93%D7%94%D7%93%D7%91%D7%A8%D7%99%D7%9D%D7%94%D7%91%D7%95%D7%9C%D7%98%D7%99%D7%9D%D7%A9%D7%AA%D7%A4%D7%A1%D7%95%D7%90%D7%AA%D7%94%D7%A2%D7%99%D7%9F%D7%91%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%AA-activity-7290610044868419584-frgU?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 7,
+      "like": 7,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFZigJFsBDkUg/feedshare-shrink_2048_1536/B4DZS1zMrZH0Ao-/0/1738216885671?e=1775088000&v=beta&t=u360QweI7gHfkPn7XJUl_LKqG-D8UdTVg7OG8wF1OBQ",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFZigJFsBDkUg/feedshare-shrink_2048_1536/B4DZS1zMrZH0Ao-/0/1738216885671?e=1775088000&v=beta&t=u360QweI7gHfkPn7XJUl_LKqG-D8UdTVg7OG8wF1OBQ",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGTPoL73sVBkA/feedshare-shrink_1280/B4DZS1zMr_GcAk-/0/1738216885723?e=1775088000&v=beta&t=fpqO324Pr8LeSYXUvG4W8L8l7i1cVE7-ywne9KNgbEc",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEDGUGuZJ7jvg/feedshare-shrink_1280/B4DZS1zMr6HkAk-/0/1738216885739?e=1775088000&v=beta&t=exn7uohBAd6gmudc16gjJoxbNDMYnwQjcrHe-80ATXc",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGaPbKCkBt_FA/feedshare-shrink_1280/B4DZS1zMsQHYAo-/0/1738216885728?e=1775088000&v=beta&t=fvdXfMr6MQYznYBiZiIh60-43K3Je3-oMpy1tdjWKgU",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH_TPjAgYc4Iw/feedshare-shrink_1280/B4DZS1zMs0HAAk-/0/1738216885823?e=1775088000&v=beta&t=ScpG6NZaw4uyLthlOr6GyltSESLqtjY0VP7u-rVeLOs",
+          "width": 1200,
+          "height": 1600
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7290087081802948608",
+      "share_urn": null,
+      "ugcPost_urn": "7290087080850870272"
+    },
+    "full_urn": "urn:li:ugcPost:7290087080850870272",
+    "posted_at": {
+      "date": "2025-01-28 20:23:23",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1738092203570
+    },
+    "text": "זה התחיל מסובך, זה המשיך מסובך, אבל התוצאה שווה מיליון תמונות!\n\nמגדל ב.ס.ר \"שמש אדומה\"\nפח אלומיניום 2 מ״מ\nראשון לציון\nביצוע: קבוצת רב בריח\nמרחק מהים: כ-1 ק״מ קו אווירי\nגובה כ-120 מטר\nכותרת פלדה עם אגד: 33×33 מ׳\nמשקל הכותרת כולל חיפוי: 65 טון\n\nיש פרויקטים שברגע שהם מסתיימים, עולה השאלה \"איך זה הצליח ככה?\"\n\nהאתגר של לייצר חיפוי על כותרת פלדה בגודל כזה הוא אדיר. \n\nזה דורש תיאום מושלם בין כל בעלי המקצוע ועצם העובדה שצריך להניף את המבנה העצום הזה לגובה של 120 מטר הופכת את העבודה למורכבת ומרתקת עוד יותר. \n\nבסופו של דבר, רגע ההנפה עם המנוף וההתקנה במקום מראה עד כמה השקעה בפרטים הקטנים ובתכנון מדויק משתלמת – \n\nוהתוצאה מדברת בעד עצמה.",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%96%D7%94-%D7%94%D7%AA%D7%97%D7%99%D7%9C-%D7%9E%D7%A1%D7%95%D7%91%D7%9A-%D7%96%D7%94-%D7%94%D7%9E%D7%A9%D7%99%D7%9A-%D7%9E%D7%A1%D7%95%D7%91%D7%9A-%D7%90%D7%91%D7%9C-%D7%94%D7%AA%D7%95%D7%A6%D7%90%D7%94-activity-7290087081802948608-lYNs?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 70,
+      "like": 66,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 3,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 1
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEuDXfZJm-Njw/feedshare-shrink_1280/B4DZSuXju0HkAk-/0/1738092201393?e=1775088000&v=beta&t=PcSSJg9UUmksfbaJrCfsJZzF1ZxhGLzL7EYz24dA5GM",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEuDXfZJm-Njw/feedshare-shrink_1280/B4DZSuXju0HkAk-/0/1738092201393?e=1775088000&v=beta&t=PcSSJg9UUmksfbaJrCfsJZzF1ZxhGLzL7EYz24dA5GM",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGT8MFDP3l6aA/feedshare-shrink_2048_1536/B4DZSuXjt_G4As-/0/1738092200840?e=1775088000&v=beta&t=s_0saabCvge4lmG9VEUb54DfELz5-RpO6dCwFQcZxTY",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFaDEgTEK2fRA/feedshare-shrink_2048_1536/B4DZSuXjvDH0Aw-/0/1738092201542?e=1775088000&v=beta&t=ooKSfipNrNQbMVQ8J-SUM29JSZdri4npD8U5yF-kXJs",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGDiv9V9fuqyg/feedshare-shrink_1280/B4DZSuXju4HYAo-/0/1738092200979?e=1775088000&v=beta&t=bhfawLx4KPukm2IiVI1D3oLsuwiFxJjaSTGYdo2tJ6M",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFpMeSOHFjU_w/feedshare-shrink_1280/B4DZSuXjvFH0Ak-/0/1738092201439?e=1775088000&v=beta&t=MEArswG6F2FSlX-bP8TmaUybIqvgzx8lWsTMmVISTlI",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGyIKIk2UPPsg/feedshare-shrink_1280/B4DZSuXjvJHUAo-/0/1738092201498?e=1775088000&v=beta&t=N6VdJDWlso1jpyQcJn76tnYYfP15UqlGdDH3H4FcXa4",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGmzNDYDV38wA/feedshare-shrink_1280/B4DZSuXjvAHIAk-/0/1738092201317?e=1775088000&v=beta&t=Puxro607g7G1YjI04hyfky5NaB4ir5iVv4MtgDipMWs",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEZr8H7D4A54g/feedshare-shrink_2048_1536/B4DZSuXjvTHUAo-/0/1738092200780?e=1775088000&v=beta&t=7M-I76ycli19d2fFsSO4UtUeyrSFvx5S7M7olm9Lg40",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFQUx2Il_DaqQ/feedshare-shrink_2048_1536/B4DZSuXjvKG4Ao-/0/1738092201531?e=1775088000&v=beta&t=JXC94j5VQppdJgHufZsqvicxFtxj23SKU7xShEie5v8",
+          "width": 1600,
+          "height": 1200
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7287351972901363712",
+      "share_urn": null,
+      "ugcPost_urn": "7287200903093243904"
+    },
+    "full_urn": "urn:li:ugcPost:7287200903093243904",
+    "posted_at": {
+      "date": "2025-01-21 07:15:02",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1737440102792
+    },
+    "text": "בשבוע שעבר ביקרתי בתערוכת BAU במינכן, התערוכה הגדולה והחשובה ביותר בענף הבנייה, שמתקיימת פעם בשנתיים.\n\nכבר שני עשורים שאני חי את התחום הזה מכל זווית אפשרית וזו הייתה הזדמנות מעולה להתעדכן בכל החידושים הטכנולוגיים, הפתרונות היצירתיים והטרנדים שמובילים כיום את עולם הבניין באופן כללי ומעטפת הבניין בפרט.\n\nמה הדברים הכי חשובים ששמתי אליהם לב בתערוכה?\n\n1. שיטת ברנוביץ׳ אאוט - חיפויים יבשים אין-\n\nבעוד שבעולם כבר עברו לחיפויים יבשים מסוגים שונים (מתכות, קומפוזיטים ועוד), אצלנו עדיין 70% מהבנייה נעשית בשיטת ברנוביץ’ המסורתית. הלחץ מצד אדריכלים, מהנדסי ערים ורשויות מקומיות להביא חידושים ולעבור לחזיתות מודרניות צפוי לשנות את המצב, ולטובת כולנו. ובתערוכה היה אפשר לראות איך מיישמים את זה בעולם.\n\n2. טרנד המעטפות הסולאריות לייצור אנרגיה כובש את העולם\n\nשימוש במעטפות המבנה כאמצעי לייצור אנרגיה מתחדשת הוא אחד הטרנדים הבולטים בחו\"ל – החל משילוב פנלים סולאריים בחזיתות, ועד לחזיתות חכמות שבעזרתן ניתן לייצר חשמל לחיים אוטונומים של הבניין. חשוב לי להגיד, למרות שבתערוכה כולם מציגים את זה, אני רואה שהמציאות גם בעולם וגם בארץ, עוד אין לזה מספיק הצלחה מסחרית ויקח עוד זמן עד שזה יהפוך לנורמה.\n\n3. שיא של מבקרים ישראליים בBAU\n\nהשנה הגיעו לתערוכה נציגי ענף הנדל״ן של ישראל, מנהלי חברות בנייה, יזמים, מנהלי פרויקטים ומהנדסים ולדעתי קבעו שיא של כל הזמנים בנוכחות ישראלית בתערוכה בסדר גודל כזה! \n\nשיירות של מטוסים הגיעו החל מיום ראשון ושני ונשארו בתערוכה עד היום האחרון\n\nמה שאני בטוח יכול להגיד לכם מהשיחות עם הישראלים שפגשתי - ענף הנדל״ן ככלל וענף האלומיניום ומעטפת הבניין רוצים ומוכנים לשדרוג הענף !",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_%D7%91%D7%A9%D7%91%D7%95%D7%A2-%D7%A9%D7%A2%D7%91%D7%A8-%D7%91%D7%99%D7%A7%D7%A8%D7%AA%D7%99-%D7%91%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%AA-bau-%D7%91%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%94%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%94-activity-7287351972901363712-WVbz?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 9,
+      "like": 9,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQHrT5cZUce2bA/feedshare-shrink_2048_1536/B4DZSFWmlUHYAs-/0/1737404083683?e=1775088000&v=beta&t=KqzS4Rg2WBQt5ADWiPZoAz_-e3-8mDGlDDmOl9_XNdU",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHrT5cZUce2bA/feedshare-shrink_2048_1536/B4DZSFWmlUHYAs-/0/1737404083683?e=1775088000&v=beta&t=KqzS4Rg2WBQt5ADWiPZoAz_-e3-8mDGlDDmOl9_XNdU",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGKL2_I-ylwCA/feedshare-shrink_1280/B4DZSFWmlAG8Ak-/0/1737404083609?e=1775088000&v=beta&t=sNHdsCzowEarswYy3sExGhm9H2_a580fCKQoaWxjt0I",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFQajKOiT-jBg/feedshare-shrink_1280/B4DZSFWmk_GUAk-/0/1737404083663?e=1775088000&v=beta&t=1aVGiHvHSxyjzZOtTQbfisUxaUwrLDEazpqcRKLtoyE",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH52R93AjwpCw/feedshare-shrink_2048_1536/B4DZSFWmk.G4Ao-/0/1737404083469?e=1775088000&v=beta&t=SieVZyBiOgt-6u_g3XqePeeFZqKYke5ZLghVyu1AXxc",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHn7wHeJAwNwA/feedshare-shrink_2048_1536/B4DZSFWmk4HYAw-/0/1737404083662?e=1775088000&v=beta&t=BEbfLTyBmGWhk9bp8BsLAmgm2LzDThNpdp45_vmWVaY",
+          "width": 1600,
+          "height": 1200
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7284776039287840768",
+      "share_urn": null,
+      "ugcPost_urn": "7278440608761856000"
+    },
+    "full_urn": "urn:li:ugcPost:7278440608761856000",
+    "posted_at": {
+      "date": "2025-01-14 04:39:12",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1736825952360
+    },
+    "text": "#Material: the elements, constituents, or substances of which something is composed or can be made\n#Design: to create, fashion, execute, or construct according to plan\n#Shape: the form or outline of an object\n#Form: the shape and structure of something as distinguished from its material\n#Structure: something arranged in a definite pattern of organization\n#Geometry: an arrangement of objects or parts that suggests geometric figures\n#Facade: any face of a building given special architectural treatment\n\n\nSTACBOND: A #material that provides #design freedom to incorporate \n#shape, #form, #structure and #geometry into your #facade.\n\n#facadedesign #modfacade",
+    "url": "https://www.linkedin.com/posts/dave-sommer-csi-csc-aab34315_material-design-shape-ugcPost-7278440608761856000-Ratu?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "repost",
+    "author": {
+      "first_name": "Dave",
+      "last_name": "Sommer, CSI, CSC",
+      "headline": "PRESIDENT, Interra Building Envelope and Modfacade",
+      "username": "dave-sommer-csi-csc-aab34315",
+      "profile_url": "https://www.linkedin.com/in/dave-sommer-csi-csc-aab34315?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAMTUmMB2KxvuPDZtkHNH2XAnNvTQUVM524",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQG3vYAOMKrkUA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1669079351471?e=1775088000&v=beta&t=fwTHrGXfEgxQVmq6VNDSTBRerKqPQ1WDKT4WqILdfpo"
+    },
+    "stats": {
+      "total_reactions": 65,
+      "like": 58,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 6,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 4
+    },
+    "media": {
+      "type": "images",
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQG_4_qQPcJftw/feedshare-shrink_1280/B56ZQI3KLqHIAk-/0/1735315465641?e=1775088000&v=beta&t=xCMs8JdqXOFZWeg0sNZfte7bgAtsjXXAwe3wxOEVAVY",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQG_4_qQPcJftw/feedshare-shrink_1280/B56ZQI3KLqHIAk-/0/1735315465641?e=1775088000&v=beta&t=xCMs8JdqXOFZWeg0sNZfte7bgAtsjXXAwe3wxOEVAVY",
+          "width": 1280,
+          "height": 1919
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQG4l0wfDOch0g/feedshare-shrink_2048_1536/B56ZQI3KL2GsAs-/0/1735315465668?e=1775088000&v=beta&t=zqYHCUPXLLCmlIMl_GIMFCXO6ngDxU_K-zhRomxrXKQ",
+          "width": 2000,
+          "height": 1500
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQEBDItlgx5OyQ/feedshare-shrink_2048_1536/B56ZQI3KL7G8As-/0/1735315466197?e=1775088000&v=beta&t=knFXVzcW0CbB4JMfM7IwaFtSi2A0RtCT6nvtBQAUvEg",
+          "width": 2000,
+          "height": 1429
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQF3BJgIQi-D0w/feedshare-shrink_2048_1536/B56ZQI3KLwHQAo-/0/1735315466086?e=1775088000&v=beta&t=5j91gXDnlkRKzJ5-0yboD67T6iLoIVakTGI49zcdS2M",
+          "width": 2000,
+          "height": 1391
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQEmiQeX_aLlbA/feedshare-shrink_2048_1536/B56ZQI3KLqGsAo-/0/1735315466760?e=1775088000&v=beta&t=R5DtLMTEYecWqeZ8xaQJSUdQ4oGMKuI87NxlruB6rfg",
+          "width": 2000,
+          "height": 1333
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQHk64GPF3ePlw/feedshare-shrink_2048_1536/B56ZQI3KLuGsAo-/0/1735315465481?e=1775088000&v=beta&t=D-j_P6Qsiki4DGEubuiJj7s-Dgz3dhoVwkbjUQ5e8Sg",
+          "width": 2000,
+          "height": 1333
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQH3gO-pCQo7-A/feedshare-shrink_2048_1536/B56ZQI3KLzH0Ao-/0/1735315466060?e=1775088000&v=beta&t=47SanYF8wgurZKNM_C7ZLxyQ-L81fNjDtbTBFpoQXBc",
+          "width": 2000,
+          "height": 1125
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQFwdqJ24OsChw/feedshare-shrink_1280/B56ZQI3KMCGQAk-/0/1735315466481?e=1775088000&v=beta&t=T6FqYnY6hcPqcnJ9IsS7b7AVBMZtCJ0QeWTh0NwPmEA",
+          "width": 1280,
+          "height": 1791
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQEQ4DhUyRRG9g/feedshare-shrink_1280/B56ZQI3KLBHQAo-/0/1735315465567?e=1775088000&v=beta&t=k6CIjz-BFwYOWUW_2DCNEhn3dPYAhAEj46Fcu3S0jDc",
+          "width": 1280,
+          "height": 1791
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQGScXsNnf_EOQ/feedshare-shrink_2048_1536/B56ZQI3KLQHQAs-/0/1735315465555?e=1775088000&v=beta&t=f6t7K4M_UnWZkJKftjA1H3vNykv0F6P1PG0ArllKZs0",
+          "width": 2000,
+          "height": 1429
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQExrbmgv6iG3A/feedshare-shrink_2048_1536/B56ZQI3KL0HIAo-/0/1735315466291?e=1775088000&v=beta&t=pYhwTRg0LjtY_a0T3y3Om7O4aj45eD8ornLN1x26n-0",
+          "width": 2000,
+          "height": 1416
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQHZVPqC7EQkBA/feedshare-shrink_2048_1536/B56ZQI3KL5HQAo-/0/1735315466330?e=1775088000&v=beta&t=W306DpOr-_zvaECQRu45hjIRLYaLIXHOFfRMo9IMfgo",
+          "width": 2000,
+          "height": 1330
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7281965717137084417",
+      "share_urn": null,
+      "ugcPost_urn": "7281965716780560384"
+    },
+    "full_urn": "urn:li:ugcPost:7281965716780560384",
+    "posted_at": {
+      "date": "2025-01-06 10:31:59",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1736155919346
+    },
+    "text": "A good one !",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_facadedesign-facadeengineering-publicspaces-activity-7281965717137084417-9MdR?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "quote",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "reshared_post": {
+      "urn": {
+        "activity_urn": "7281845326531993601",
+        "share_urn": null,
+        "ugcPost_urn": "7281845282768568321"
+      },
+      "posted_at": {
+        "date": "2025-01-06 02:33:35",
+        "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+        "timestamp": 1736127215989
+      },
+      "text": "Argeton USA terracotta by Telling Architectural Systems on the MACC (Mexican-American Cultural Center) in El Paso, TX. (Architect: Exigo Architecture) \n\n#facadedesign #facadeengineering\n#publicspaces\n#rainscreen\n#modfacade\n#cultural\n\nLearn more: \nhttps://lnkd.in/g2AxjT6Y",
+      "url": "https://www.linkedin.com/posts/dave-sommer-csi-csc-aab34315_facadedesign-facadeengineering-publicspaces-activity-7281845326531993601-ygmD?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+      "post_type": "regular",
+      "author": {
+        "first_name": "Dave",
+        "last_name": "Sommer, CSI, CSC",
+        "headline": "PRESIDENT, Interra Building Envelope and Modfacade",
+        "username": "dave-sommer-csi-csc-aab34315",
+        "profile_url": "https://www.linkedin.com/in/dave-sommer-csi-csc-aab34315?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAMTUmMB2KxvuPDZtkHNH2XAnNvTQUVM524",
+        "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQG3vYAOMKrkUA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1669079351471?e=1775088000&v=beta&t=fwTHrGXfEgxQVmq6VNDSTBRerKqPQ1WDKT4WqILdfpo"
+      },
+      "stats": {
+        "total_reactions": 0,
+        "like": 0,
+        "support": 0,
+        "love": 0,
+        "insight": 0,
+        "celebrate": 0,
+        "funny": 0,
+        "comments": 0,
+        "reposts": 0
+      },
+      "media": {
+        "type": "video",
+        "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQFkbzT_In7dbA/mp4-720p-30fp-crf28/B56ZQ5PsPeHoBg-/0/1736127214578?e=1773982800&v=beta&t=bJ6GYh1KZBISZBV1d5MRVuJ8dYW4RZ5uKtrL_NwoQ5A",
+        "thumbnail": "https://media.licdn.com/dms/image/v2/D5605AQFkbzT_In7dbA/videocover-high/B56ZQ5PsPeHoBs-/0/1736127207272?e=1773982800&v=beta&t=w5x4VJLUgqWe4iv6AAvg0mh2MUzj4W9PGSfNV8SixPc"
+      }
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7281409678788431872",
+      "share_urn": null,
+      "ugcPost_urn": "7281409678314524672"
+    },
+    "full_urn": "urn:li:ugcPost:7281409678314524672",
+    "posted_at": {
+      "date": "2025-01-04 21:42:29",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1736023349473
+    },
+    "text": "Once you born as leader YOU ARE A LEADER !",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_youll-learn-more-about-leadership-from-this-activity-7281409678788431872-O7UK?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "quote",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "reshared_post": {
+      "urn": {
+        "activity_urn": "7279334135507120128",
+        "share_urn": null,
+        "ugcPost_urn": "7279260097178968064"
+      },
+      "posted_at": {
+        "date": "2024-12-30 04:15:01",
+        "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+        "timestamp": 1735528501393
+      },
+      "text": "You’ll learn more about leadership from this video than any other post on LinkedIn today. \n\nIt shows how one teammate’s belief and support can turn another’s self-doubt into confidence. \n\nThe most exceptional leaders I’ve encountered share one common trait: they believe in their people.\n\nInstead of focusing on flaws, they highlight strengths. Instead of criticizing, they encourage. This approach doesn’t just build confidence—it fosters resilience and growth.\n\nEmpathy is another cornerstone of great leadership. When leaders take the time to understand the struggles their team members face, they create an environment where challenges become opportunities for success.\n\nStrong relationships are the foundation of any cohesive team. Leaders who prioritize personal connections inspire trust, collaboration, and a shared sense of purpose.\n\nLeadership isn’t about having all the answers—it’s about inspiring others to find their own. \n\nHow do you inspire belief in your team? Share your thoughts below.",
+      "url": "https://www.linkedin.com/posts/blainevess_youll-learn-more-about-leadership-from-this-activity-7279334135507120128-Pbv9?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+      "post_type": "regular",
+      "author": {
+        "first_name": "Blaine",
+        "last_name": "Vess",
+        "headline": "Founder & Builder | 2 Exits (Bootstrapped + YC) | Early-Stage Investor",
+        "username": "blainevess",
+        "profile_url": "https://www.linkedin.com/in/blainevess?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAALHCzUBUpD2GG72h8UkD2C--hOV4NaIN3Y",
+        "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQGvFB21NvL5qA/profile-displayphoto-shrink_800_800/B56ZOXwA6aG8Ac-/0/1733417767166?e=1775088000&v=beta&t=dTXCZ75byS2uTR3S9XN6xqnZ1kGn2sj0VtRvXw3shGg"
+      },
+      "stats": {
+        "total_reactions": 0,
+        "like": 0,
+        "support": 0,
+        "love": 0,
+        "insight": 0,
+        "celebrate": 0,
+        "funny": 0,
+        "comments": 0,
+        "reposts": 0
+      },
+      "media": {
+        "type": "video",
+        "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEAjTLDKiZ8kA/mp4-720p-30fp-crf28/B56ZQUgfV2HIBk-/0/1735510855951?e=1773982800&v=beta&t=fTKu0JbscRA0WKoP7dTRRTwr5bHbfvL4-hq7kdth7qY",
+        "thumbnail": "https://media.licdn.com/dms/image/v2/D5605AQEAjTLDKiZ8kA/videocover-high/B56ZQUgfV2HIBw-/0/1735510853651?e=1773982800&v=beta&t=Q4sFaubriAZoXMSeDHjnbPd2PnX-dNyF3-f8FFB8UQw"
+      }
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7258577916169519107",
+      "share_urn": null,
+      "ugcPost_urn": "7258423527651917824"
+    },
+    "full_urn": "urn:li:ugcPost:7258423527651917824",
+    "posted_at": {
+      "date": "2024-11-02 21:37:13",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1730579833071
+    },
+    "text": "//DON'T TALK ABOUT THE PRODUCT!!!\n\nDon't talk about the product!\n\nSuch simple advice. \n\nStill, 99% do it wrong.\n\nToday.\n\n25 Years later - take a look at this ingenious video of steve jobs and his Think Different campaign from 1997.\n\n\n\n———\n\nThis is how you bring your ideas to market in 2024: \nhttps://lnkd.in/gJCmbM9T\n\n#innovation #creativity #future #whatinspiresme #innoweek #venturestudio #companybuilder #vc \n\nAll rights and credits are reserved to the respective owner(s). \nContact me to add you as a reference or content removal.",
+    "url": "https://www.linkedin.com/posts/dipl-ing-lars-behrendt_innovation-creativity-future-ugcPost-7258423527651917824-jhpK?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "repost",
+    "author": {
+      "first_name": "Dipl",
+      "last_name": "Ing Lars Behrendt",
+      "headline": "INVENTOR · INNOVATOR · INVESTOR - Building Companies. Not Slide Decks. We build and scale industrial ventures. At own risk.",
+      "username": "dipl-ing-lars-behrendt",
+      "profile_url": "https://www.linkedin.com/in/dipl-ing-lars-behrendt?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAUqTekBwPC4lrLnu7ahI7fQX7mfC4EKouQ",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D5603AQG55wPecOF4iw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1696061735210?e=1775088000&v=beta&t=1oqZfOSZGCw9QDCJNfY_YzEAK3OA-oFY5xx4QGHy5as"
+    },
+    "stats": {
+      "total_reactions": 6835,
+      "like": 5721,
+      "support": 51,
+      "love": 542,
+      "insight": 365,
+      "celebrate": 150,
+      "funny": 6,
+      "comments": 298,
+      "reposts": 868
+    },
+    "media": {
+      "type": "video",
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGOwsSsBG6V3Q/mp4-720p-30fp-crf28/mp4-720p-30fp-crf28/0/1730543056060?e=1773982800&v=beta&t=OC6TnioZ9CF7xAwiBFVq7E8HyNzs68EaFaI5lTZRjkg",
+      "thumbnail": "https://media.licdn.com/dms/image/v2/D4E05AQGOwsSsBG6V3Q/videocover-high/videocover-high/0/1730543035732?e=1773982800&v=beta&t=Dugotzvowk1PtUb8KJY7z4s0KVk76UwadIZOZ35RJjM"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7187059453198753792",
+      "share_urn": "7187059452724797440",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7187059453198753792",
+    "posted_at": {
+      "date": "2024-04-19 14:08:22",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1713528502750
+    },
+    "text": "Ready for Part 2? Here is it!\n\n4. Sourcing and Candidate Relations: Candidates don't materialize out of thin air; they're already employed or engaged in professional activities. You must identify where and how to connect with candidates and, upon establishing contact, build and nurture good relationships with them. By the time a vacancy arises, this professional will already have a history of interaction with you, increasing the likelihood of acceptance. 🤝🔍\n\n5. Metrics and Analytics: Every successful talent acquisition effort should not merely be a memory but contribute to the team's experience in the form of metrics and analytical material. By utilizing convenient tools, recruiters can express success in numerical indicators and enhance recruiting quality over time. 📊💬\n\n🚀 #TalentAcquisition #RecruitmentStrategy #HRInsights #BusinessGrowth",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_talentacquisition-recruitmentstrategy-hrinsights-activity-7187059453198753792-eRyU?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "quote",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 2,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "reshared_post": {
+      "urn": {
+        "activity_urn": "7186317759419453443",
+        "share_urn": "7186317756386971648",
+        "ugcPost_urn": null
+      },
+      "posted_at": {
+        "date": "2024-04-17 13:01:09",
+        "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+        "timestamp": 1713351669173
+      },
+      "text": "Talent Acquisition is an ongoing effort to identify, engage, and nurture relationships with top-tier professionals, ensuring the ability to attract talents capable of driving business success. 💼\n\nLet me briefly outline the fundamental elements of the talent acquisition process:\n\n1. Long-term Planning and Strategy: As the goal is to build a network with a multitude of talented professionals, it's crucial to plan ahead regarding each talent's potential integration timeline. Leveraging personal business experience and modern analytics tools enables proactive preparation for when business needs align with the required skills. 📅📈\n\n2. Clear Understanding of Personnel Segments: Professionals don't work in isolation; their work relies on collaboration and complements the skills of others. Therefore, understanding the current and desired skill levels of employees in each team is essential for new talents to seamlessly integrate into the workflow and maximize company benefit. 💡👥\n\n3. Company Brand Development: In today's dynamic job market, a company's brand becomes crucial for attracting not only clients but also employees. HR and recruiters must continually work on creating a transparent and appealing brand, fostering a positive image in the job market. This allows potential candidates to see your corporate life, mission, and development strategy from within even before joining, potentially swaying their decision. 🌐🌟\n\nI'll come back to this topic later this week! Stay tuned! 🚀 #TalentAcquisition #RecruitmentStrategy #HRInsights #BusinessGrowth",
+      "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_talentacquisition-recruitmentstrategy-hrinsights-activity-7186317759419453443-C9xB?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+      "post_type": "regular",
+      "author": {
+        "first_name": "Roman",
+        "last_name": "Minaev",
+        "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+        "username": "roman-minaev-004a8921b",
+        "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+        "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+      },
+      "stats": {
+        "total_reactions": 0,
+        "like": 0,
+        "support": 0,
+        "love": 0,
+        "insight": 0,
+        "celebrate": 0,
+        "funny": 0,
+        "comments": 0,
+        "reposts": 0
+      },
+      "media": {
+        "type": "image",
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQE-Y1qQTWYQug/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1713351667064?e=1775088000&v=beta&t=NP-ZpQcXu_P9ADcCl_EODaZtfF_d4uBgs13N7_z4OfA",
+        "images": [
+          {
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQE-Y1qQTWYQug/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1713351667064?e=1775088000&v=beta&t=NP-ZpQcXu_P9ADcCl_EODaZtfF_d4uBgs13N7_z4OfA",
+            "width": 2048,
+            "height": 1535
+          }
+        ]
+      }
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7186317759419453443",
+      "share_urn": "7186317756386971648",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7186317759419453443",
+    "posted_at": {
+      "date": "2024-04-17 13:01:09",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1713351669173
+    },
+    "text": "Talent Acquisition is an ongoing effort to identify, engage, and nurture relationships with top-tier professionals, ensuring the ability to attract talents capable of driving business success. 💼\n\nLet me briefly outline the fundamental elements of the talent acquisition process:\n\n1. Long-term Planning and Strategy: As the goal is to build a network with a multitude of talented professionals, it's crucial to plan ahead regarding each talent's potential integration timeline. Leveraging personal business experience and modern analytics tools enables proactive preparation for when business needs align with the required skills. 📅📈\n\n2. Clear Understanding of Personnel Segments: Professionals don't work in isolation; their work relies on collaboration and complements the skills of others. Therefore, understanding the current and desired skill levels of employees in each team is essential for new talents to seamlessly integrate into the workflow and maximize company benefit. 💡👥\n\n3. Company Brand Development: In today's dynamic job market, a company's brand becomes crucial for attracting not only clients but also employees. HR and recruiters must continually work on creating a transparent and appealing brand, fostering a positive image in the job market. This allows potential candidates to see your corporate life, mission, and development strategy from within even before joining, potentially swaying their decision. 🌐🌟\n\nI'll come back to this topic later this week! Stay tuned! 🚀 #TalentAcquisition #RecruitmentStrategy #HRInsights #BusinessGrowth",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_talentacquisition-recruitmentstrategy-hrinsights-activity-7186317759419453443-C9xB?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 2,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 1
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQE-Y1qQTWYQug/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1713351667064?e=1775088000&v=beta&t=NP-ZpQcXu_P9ADcCl_EODaZtfF_d4uBgs13N7_z4OfA",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQE-Y1qQTWYQug/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1713351667064?e=1775088000&v=beta&t=NP-ZpQcXu_P9ADcCl_EODaZtfF_d4uBgs13N7_z4OfA",
+          "width": 2048,
+          "height": 1535
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7185979105169858561",
+      "share_urn": "7185979102250549248",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7185979105169858561",
+    "posted_at": {
+      "date": "2024-04-16 14:35:27",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1713270927708
+    },
+    "text": "🌟 Let's talk about the principles of effective talent acquisition! 🙌🏼 This topic is close to my heart as I'm constantly on the lookout for valuable talent for our company.\n\nSuccessful talent acquisition strategy aligns recruitment efforts with organizational strategic goals. It involves understanding the skills and competencies needed to achieve business objectives and ensuring that recruitment activities meet these requirements.\n\n🎯 Effective talent acquisition is proactive rather than reactive. It includes building a talent pipeline, forecasting future needs, and nurturing relationships with potential candidates in advance.\n\n🌟 Candidate experience is paramount in the recruitment process. This entails timely and transparent communication, personalized interactions, and creating a smooth and positive hiring journey.",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_lets-talk-about-the-principles-of-effective-activity-7185979105169858561-c2qX?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 3,
+      "like": 3,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEDG5A0LIeEYQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1713270925304?e=1775088000&v=beta&t=iuoxXSJyoHnx1YET3UdvsU6AzNnr_nz4FbxYZiMKhaI",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEDG5A0LIeEYQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1713270925304?e=1775088000&v=beta&t=iuoxXSJyoHnx1YET3UdvsU6AzNnr_nz4FbxYZiMKhaI",
+          "width": 2048,
+          "height": 1365
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7184155441566801920",
+      "share_urn": "7184155440832778241",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7184155441566801920",
+    "posted_at": {
+      "date": "2024-04-11 13:48:52",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1712836132423
+    },
+    "text": "Part 2. \n\n✅ However, the journey doesn't end with attraction; it's equally crucial to implement robust selection and evaluation processes. These processes not only gauge a candidate's alignment with our values but also assess their potential for growth within our dynamic environment.\n\n🤝 Moreover, crafting a positive candidate experience throughout the hiring journey is paramount. By fostering an engaging and supportive atmosphere, we bolster our company's reputation and increase the likelihood of top talent choosing to join our team.\n\n🎉 Finally, ensuring seamless onboarding for new hires is essential. A structured adaptation program facilitates their integration into our company culture and accelerates their contribution to our collective success.\n\nIn conclusion, talent acquisition isn't just about filling positions; it's about sculpting a team that embodies our values and propels us towards our vision. I'm honored to spearhead this effort and witness the transformative impact it has on our organization's trajectory! 💪\n\n #TalentAcquisition #HR #TeamBuilding #SuccessStory",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_talentacquisition-hr-teambuilding-activity-7184155441566801920-RUip?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "quote",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "reshared_post": {
+      "urn": {
+        "activity_urn": "7183388188814557185",
+        "share_urn": "7183388185836609536",
+        "ugcPost_urn": null
+      },
+      "posted_at": {
+        "date": "2024-04-09 11:00:05",
+        "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+        "timestamp": 1712653205112
+      },
+      "text": "🌟 Today, I'm thrilled to delve into the pivotal role of talent acquisition within our company and share insights on its significance for our organizational success! 💼\n\n🔍 One of the primary advantages of a robust talent acquisition strategy is its ability to not only fill roles but to curate a team of exceptional professionals, propelling us towards our strategic goals and fostering a culture of excellence.\n\n🎯 To effectively attract talent, we commence by meticulously analyzing our present and future needs, conducting a thorough examination of roles, skills, and competencies essential for achieving our business objectives.\n\n💡 Furthermore, diversifying our recruitment methods is key. From traditional job postings on professional platforms to proactive engagement in industry events and leveraging social networks, a multifaceted approach broadens our candidate pool and enhances our chances of finding the perfect fit.\n\n🌟 Stay tuned for the second part coming later this week!\n\n#TalentAcquisition #HR #TeamBuilding #SuccessStory",
+      "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_talentacquisition-hr-teambuilding-activity-7183388188814557185-1o7g?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+      "post_type": "regular",
+      "author": {
+        "first_name": "Roman",
+        "last_name": "Minaev",
+        "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+        "username": "roman-minaev-004a8921b",
+        "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+        "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+      },
+      "stats": {
+        "total_reactions": 0,
+        "like": 0,
+        "support": 0,
+        "love": 0,
+        "insight": 0,
+        "celebrate": 0,
+        "funny": 0,
+        "comments": 0,
+        "reposts": 0
+      },
+      "media": {
+        "type": "image",
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFxvceIHKIv4w/feedshare-shrink_1280/feedshare-shrink_1280/0/1712653202959?e=1775088000&v=beta&t=IsBMzt1nvm5wU2a1Og_6zzjTFaAIJ-1jiwwHhb0Qjz8",
+        "images": [
+          {
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQFxvceIHKIv4w/feedshare-shrink_1280/feedshare-shrink_1280/0/1712653202959?e=1775088000&v=beta&t=IsBMzt1nvm5wU2a1Og_6zzjTFaAIJ-1jiwwHhb0Qjz8",
+            "width": 1280,
+            "height": 1912
+          }
+        ]
+      }
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7183388188814557185",
+      "share_urn": "7183388185836609536",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7183388188814557185",
+    "posted_at": {
+      "date": "2024-04-09 11:00:05",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1712653205112
+    },
+    "text": "🌟 Today, I'm thrilled to delve into the pivotal role of talent acquisition within our company and share insights on its significance for our organizational success! 💼\n\n🔍 One of the primary advantages of a robust talent acquisition strategy is its ability to not only fill roles but to curate a team of exceptional professionals, propelling us towards our strategic goals and fostering a culture of excellence.\n\n🎯 To effectively attract talent, we commence by meticulously analyzing our present and future needs, conducting a thorough examination of roles, skills, and competencies essential for achieving our business objectives.\n\n💡 Furthermore, diversifying our recruitment methods is key. From traditional job postings on professional platforms to proactive engagement in industry events and leveraging social networks, a multifaceted approach broadens our candidate pool and enhances our chances of finding the perfect fit.\n\n🌟 Stay tuned for the second part coming later this week!\n\n#TalentAcquisition #HR #TeamBuilding #SuccessStory",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_talentacquisition-hr-teambuilding-activity-7183388188814557185-1o7g?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 1
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFxvceIHKIv4w/feedshare-shrink_1280/feedshare-shrink_1280/0/1712653202959?e=1775088000&v=beta&t=IsBMzt1nvm5wU2a1Og_6zzjTFaAIJ-1jiwwHhb0Qjz8",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFxvceIHKIv4w/feedshare-shrink_1280/feedshare-shrink_1280/0/1712653202959?e=1775088000&v=beta&t=IsBMzt1nvm5wU2a1Og_6zzjTFaAIJ-1jiwwHhb0Qjz8",
+          "width": 1280,
+          "height": 1912
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7178327674967257088",
+      "share_urn": "7178327673532760065",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7178327674967257088",
+    "posted_at": {
+      "date": "2024-03-26 10:51:24",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1711446684591
+    },
+    "text": "🌟 Recently, I've been contemplating how to enhance our employer brand to attract top talent to our company. I realize that in today's competitive landscape, securing highly skilled professionals requires active efforts to shape and promote our brand as an appealing employer.\n\nWhy is this important? Because our employer brand isn't just a company badge; it's how potential candidates perceive us. Studies show that companies with strong employer brands attract more talent and have higher employee retention rates.\n\nSo, what can we do to improve our employer brand? Here are a few strategies I've been considering:\n\nShowcasing Corporate Culture: I make it a priority to openly share our values, our company lifestyle, and what makes us unique. I believe attracting candidates who align with our values will make our team even stronger and more cohesive. 🏢💼\n\nEmployee Testimonials: Nothing speaks about a company better than the opinions of its employees. I actively gather feedback from our team members and am ready to share it with potential candidates so they can hear about us firsthand. 🗣️👥\n\nPromoting Our Values: I pay special attention to ensuring our values are prominently featured in all our communications, whether it's our website, social media, or professional events. 📣✨\n\nThese strategies have worked for me, and I believe they'll continue to be effective. Share what actions have worked for you. \n\n#EmployerBrand #RecruitmentManagement #Engineering 🚀",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_employerbrand-recruitmentmanagement-engineering-activity-7178327674967257088-Z0ca?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 3,
+      "like": 3,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 1,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQECs9WbmOdvpw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1711446683193?e=1775088000&v=beta&t=PsedoeqxRYyfuSeQ5EIbIGPtPh0HJ1GR8BOaOXt0nYU",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQECs9WbmOdvpw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1711446683193?e=1775088000&v=beta&t=PsedoeqxRYyfuSeQ5EIbIGPtPh0HJ1GR8BOaOXt0nYU",
+          "width": 2048,
+          "height": 1362
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7175901273089523712",
+      "share_urn": "7175901272246468611",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7175901273089523712",
+    "posted_at": {
+      "date": "2024-03-19 18:09:45",
+      "relative": "1 year ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1710868185303
+    },
+    "text": "🚀 Boosting Remote Work Productivity: My Tips for Work-Life Balance 🌟\n\nRemote work gives flexibility but needs strategies for staying productive while balancing work and life. Based on my experience, here are some tips that have helped me:\n\nSet Clear Boundaries: Make a specific workspace at home to separate work and life. Share your work hours with your team to avoid overworking.\n\nStick to a Routine: Try to follow a consistent daily schedule, including breaks and lunchtime. This keeps structure and focus during work hours.\n\nPrioritize Tasks: Start each day by identifying important tasks. Use tools like task lists to stay organized.\n\nLimit Distractions: Minimize interruptions by turning off unnecessary notifications. Use headphones to stay focused.\n\nTake Breaks: Remember to take short breaks to rest and prevent burnout.\n\nStay Connected: Keep in touch with your team through video calls or messages. This helps teamwork despite being apart.\n\nThese are simple tips that work for me. Try them out, but remember to find what works best for you. 💼💡 \n\n#RemoteWork #Productivity #WorkLifeBalance #Tips #PersonalDevelopment",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-productivity-worklifebalance-activity-7175901273089523712-Z5Am?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 5,
+      "like": 4,
+      "support": 0,
+      "love": 1,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQH6WHCB7taghQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1710868183591?e=1775088000&v=beta&t=5E6REWZEBB_RuC84SA0yb5nPkobKLJtS1yVL0-fMCCw",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH6WHCB7taghQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1710868183591?e=1775088000&v=beta&t=5E6REWZEBB_RuC84SA0yb5nPkobKLJtS1yVL0-fMCCw",
+          "width": 2048,
+          "height": 1364
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7171538888333606913",
+      "share_urn": "7171538886517538819",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7171538888333606913",
+    "posted_at": {
+      "date": "2024-03-07 17:15:11",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1709828111728
+    },
+    "text": "💡 Recently, I shared insights on crafting a successful targeted recruitment strategy. Today, I'd like to dive a bit deeper into how to actually implement targeted recruitment. Here are a few actionable steps that have worked for me:\n\n🔍 Analyzing Company Needs: Before initiating targeted recruitment, it's crucial to meticulously analyze both current and future personnel needs of the company. This involves defining candidate requirements and devising a clear search strategy.\n\n🎯 Creating Effective Recruitment Channels: Consider utilizing specialized online platforms, professional communities, university programs, and industry conferences to attract the target audience effectively.\n\n💬 Engaging with the Target Audience: Foster active engagement with potential candidates by providing insights into the company, its values, and culture, while also offering intriguing professional opportunities.\n\n🔄 Systematic Analysis and Process Optimization: Regularly evaluate the outcomes of recruitment efforts, analyze the effectiveness of employed methods, and adjust strategies to achieve optimal results.\n\nImplementing targeted recruitment requires thoughtful planning and consistent effort, but it's a rewarding approach that can lead to acquiring top talent that aligns perfectly with the company's vision and goals.\n\n #RecruitmentStrategy #HRInsights #TalentAcquisition 🚀",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_recruitmentstrategy-hrinsights-talentacquisition-activity-7171538888333606913-l2Ce?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 0,
+      "like": 0,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQFDrfZNdEW2kQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1709828106343?e=1775088000&v=beta&t=PycsrNGEM5PlnSZMdNjNohG8n-Fli9mEQNrWRqIRf1k",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQFDrfZNdEW2kQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1709828106343?e=1775088000&v=beta&t=PycsrNGEM5PlnSZMdNjNohG8n-Fli9mEQNrWRqIRf1k",
+          "width": 2048,
+          "height": 1365
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7170733651373027328",
+      "share_urn": "7170733650001412096",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7170733651373027328",
+    "posted_at": {
+      "date": "2024-03-05 11:55:28",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1709636128276
+    },
+    "text": "🚀 Impact on Talent Acquisition: Expanding Horizons through Remote Work 🌍\n\nIn the world of engineering, getting and keeping talented people is super important for success. But thanks to remote work, our company has had a big breakthrough in this area.\n\nWith remote work, we can hire experienced professionals from all over the world. This has helped us build a team of experts from different places, each bringing their own special skills to help our company grow.\n\nBecause of this, we've been able to attract some really great people who have made a big difference in reaching our goals. Now, we're not limited by where people live. We can find the best people out there who share our values and goals.\n\nRemote work is one of the best things happening right now. I'm proud of the team we've built, and I'm excited about all the places we'll go together! 💼✈️ \n\n#RemoteWork #TalentAcquisition #Engineering #GlobalTeam #GrowthAndSuccess",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-talentacquisition-engineering-activity-7170733651373027328-ncR1?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 1,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGVBrDr3Ihiag/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1709636127214?e=1775088000&v=beta&t=ii-2IVg8LcJiO9mST7lSH_VbM03puEjma8D_ugdoyQg",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGVBrDr3Ihiag/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1709636127214?e=1775088000&v=beta&t=ii-2IVg8LcJiO9mST7lSH_VbM03puEjma8D_ugdoyQg",
+          "width": 2048,
+          "height": 1365
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7168962393736208384",
+      "share_urn": "7168962391915880448",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7168962393736208384",
+    "posted_at": {
+      "date": "2024-02-29 14:37:07",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1709213827547
+    },
+    "text": "🚀 Recently, I've been paying more attention to targeted recruitment. In a world where the competition for talent is fierce, engineering companies must strive for effective methods to attract and retain the most suitable professionals. After going through all the stages, fully understanding and accepting the situation, I've identified the following advantages of targeted recruitment:\n\n🎯 Focus: Instead of sending out mass invitations and hoping for the best, targeted recruitment allowed me to precisely determine our needs and direct efforts towards attracting candidates who are the best fit for specific roles and corporate culture.\n\n💼 Quality of Hire: Through careful pre-assessment of candidates and ensuring their alignment with company requirements, targeted recruitment significantly reduced the risk of errors in hiring and increased the likelihood of successful onboarding for new hires.\n\n⏱️ Efficiency of Resources: By focusing on targeted recruitment, we've managed to cut down time and costs spent on candidate search and selection. We now directly engage with the most promising candidates, bypassing lengthy stages of mass recruitment.\n\nI also plan to share how I implemented targeted recruitment. Stay tuned for updates—I'll be writing a new post soon! \n\n#TargetedRecruitment #TalentAcquisition #EngineeringRecruitment 🌟",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_targetedrecruitment-talentacquisition-engineeringrecruitment-activity-7168962393736208384-Grh_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 0,
+      "like": 0,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQHF0vJvyOIGTQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1709213826079?e=1775088000&v=beta&t=kJ46TXO64Nk6qOMsi1Xjg-jqTGEZr99DNgcBuUZyPgA",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHF0vJvyOIGTQ/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1709213826079?e=1775088000&v=beta&t=kJ46TXO64Nk6qOMsi1Xjg-jqTGEZr99DNgcBuUZyPgA",
+          "width": 2048,
+          "height": 1356
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7168257260664614912",
+      "share_urn": "7168257259796471809",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7168257260664614912",
+    "posted_at": {
+      "date": "2024-02-27 15:55:10",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1709045710722
+    },
+    "text": "Future of work lies in remote employment!\n\nI've often shared my journey into remote work, long before it became mainstream. As the world evolved, remote work transitioned from a novelty to a norm, eagerly embraced by many.\n\nThe future belongs to remote work. Time spent outside the confines of traditional offices has allowed us to reassess our priorities.\n\n🔍 Recently, I stumbled upon a fascinating article by McKinsey. It delves deep into the future landscape of remote work. Take a moment to dive in and share your thoughts: \nhttps://lnkd.in/d9VJpKBH\n\nLet's shape the future of work together! 💼 \n\n#RemoteWork #FutureOfWork #Flexibility #WorkCulture #EmbraceChange",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_whats-next-for-remote-work-an-analysis-activity-7168257260664614912-Pdv7?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/sync/v2/C4D27AQFTbVDIGsiLCw/articleshare-shrink_800/articleshare-shrink_800/0/1711949595565?e=1773982800&v=beta&t=-SSa-yA1f_9BAMBO1JeZUJ44YJnwliXfh0E0uSMKEJg"
+    },
+    "article": {
+      "url": "https://www.mckinsey.com/featured-insights/future-of-work/whats-next-for-remote-work-an-analysis-of-2000-tasks-800-jobs-and-nine-countries",
+      "title": "What’s next for remote work: An analysis of 2,000 tasks, 800 jobs, and nine countries",
+      "subtitle": "mckinsey.com",
+      "thumbnail": "https://media.licdn.com/dms/image/sync/v2/C4D27AQFTbVDIGsiLCw/articleshare-shrink_800/articleshare-shrink_800/0/1711949595565?e=1773982800&v=beta&t=-SSa-yA1f_9BAMBO1JeZUJ44YJnwliXfh0E0uSMKEJg"
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7166069499337678848",
+      "share_urn": "7166069497815142404",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7166069499337678848",
+    "posted_at": {
+      "date": "2024-02-21 15:01:47",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1708524107775
+    },
+    "text": "🌟 Seven years ago, when I already had a company with fully remote employees, remote work was something out of the ordinary. \n\n💼 Adjusting to this concept and seeing its potential, I confidently invested in remote work, despite traditional office structures prevailing at the time.\nStarting with a small number of remote workers, my company gradually grew, attracting attention with our innovative approach to work organization.\n\n 🚀 We realized the numerous benefits remote work offers for both employees and businesses alike. Flexibility in schedules, the freedom from the constraints of physical presence in an office, and the ability to hire talent from anywhere in the world made remote work highly appealing.\nToday, several years later, there has been a significant shift towards remote work. \n\n🌍 It's no longer seen as eccentric but has become a widely accepted practice in many companies worldwide. Even large corporations, once adhering to conservative approaches, are actively embracing remote work models, recognizing its advantages.\n\n📈 Undoubtedly, remote work will continue to evolve and transform in the future. Technologies are becoming more accessible, facilitating more effective collaboration over distances. Companies will strive to leverage all the opportunities remote work provides to attract and retain talented professionals. \n\n💻 #RemoteWork #FutureOfWork #Innovation #StayConnected",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-futureofwork-innovation-activity-7166069499337678848-t8d4?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 3,
+      "like": 3,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGq1JD9WMiwTg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1708524106174?e=1775088000&v=beta&t=zGVpEHNJzdwjqlajALhAoPVCVwcOrPf9E5vuIWAssXQ",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGq1JD9WMiwTg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1708524106174?e=1775088000&v=beta&t=zGVpEHNJzdwjqlajALhAoPVCVwcOrPf9E5vuIWAssXQ",
+          "width": 1280,
+          "height": 1280
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7163822043879165952",
+      "share_urn": "7163822043199713280",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7163822043879165952",
+    "posted_at": {
+      "date": "2024-02-15 10:11:12",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1707988272638
+    },
+    "text": "Returning to the golden rules I've established for remote work, Part 1:\n\n🤝 Stay Connected: Remote work can create the illusion of isolation, leaving individuals feeling disconnected and unsure of their relevance. Allow your employees to shed this feeling. Ensure that their day-to-day tasks enable them to communicate with each other, even if they work in different departments. Allow them to intersect in their work. \n\n📢💬 Keep Employees Informed: We strive to foster a sense of unity within our remote workforce and keep them informed about team life. Keep employees updated on news, events, and activities, as well as keep them informed about all the things happening in everyday life. \n\n ⏰🌍 Time Zones Awareness: With offices in different parts of the world and many employees working remotely, everyone should be aware of time zones. When hiring new team members, we are very meticulous about ensuring that the team is informed about where they are located and in which time zone they will be working. When the team knows where everyone is working from, it helps better organize tasks and schedules. \n\n#RemoteWork #TeamCommunication #TimeZoneAwareness #StayConnected #EmployeeEngagement",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-remote-team-activity-7163822043879165952-QF3z?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "quote",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 0,
+      "like": 0,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "reshared_post": {
+      "urn": {
+        "activity_urn": "7161628463299215360",
+        "share_urn": "7161628462695362561",
+        "ugcPost_urn": null
+      },
+      "posted_at": {
+        "date": "2024-02-09 08:54:42",
+        "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+        "timestamp": 1707465282273
+      },
+      "text": "Have you ever considered a fully remote team as a recipe for success? 🔗💼\n\n💡 Over a decade of my career has been dedicated to nurturing a fully remote team that thrives across various markets. It's been a significant investment in time, effort, energy, and resources, but let me assure you, it's been worth every bit.\n\n📝Choosing to embrace remote work has proven to be one of my most rewarding decisions, akin to a highly successful project.\n\n🔍 My team, now spread across more than ten global locations, continues to excel. We don't just work together; we function seamlessly as a cohesive unit.\nTo ensure our ongoing success, I've established some golden rules that guide our operations. Stay tuned for my next post, where I'll delve into what those rules entail.\n\n\n#remotework #remote #team #management #teammanagement #engineeringmanagement #strategicmanagement #companyculture #companysuccess",
+      "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-remote-team-activity-7161628463299215360-DwUo?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+      "post_type": "regular",
+      "author": {
+        "first_name": "Roman",
+        "last_name": "Minaev",
+        "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+        "username": "roman-minaev-004a8921b",
+        "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+        "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+      },
+      "stats": {
+        "total_reactions": 0,
+        "like": 0,
+        "support": 0,
+        "love": 0,
+        "insight": 0,
+        "celebrate": 0,
+        "funny": 0,
+        "comments": 0,
+        "reposts": 0
+      }
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7163101513878384641",
+      "share_urn": "7163101511747584001",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7163101513878384641",
+    "posted_at": {
+      "date": "2024-02-13 10:28:04",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1707816484899
+    },
+    "text": "🚀 Embracing Remote Work: Top 5 Trends I noticed for 2024 🌍\n\n🛠️ Tools Matter: Equip your team with essential tools, focusing not just on hard skills but also on nurturing soft skills crucial for remote success. Remember, effective communication is paramount!\n\n💼 Remote is the New Standard: Embrace the shift—remote work is no longer a trend but the standard way of operating. Let's ditch the nonsense and embrace the remote format wholeheartedly.\n\n🧘‍♂️ Prioritize Well-being: Remote work presents unique challenges. It's imperative to prioritize employee mental health and well-being, offering support wherever possible.\n\n📚 Invest in Training: Constant upskilling is vital. Provide comprehensive training programs to empower your team to continuously enhance their skills and adapt to evolving demands.\n\nIn 2024, let's lead the way in remote work excellence, fostering a culture of growth, connection, and well-being. \n\n\n#RemoteWork #FutureOfWork #remotework #remote #team #management #teammanagement #engineeringmanagement #strategicmanagement #companyculture #companysuccess 🌟",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-futureofwork-remotework-activity-7163101513878384641-We55?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGI0IP-x4liww/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1707816483255?e=1775088000&v=beta&t=iGEplwHTyiu7pmnwgLEJEPLUOsWjOXbs3Len7b0ebiA",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGI0IP-x4liww/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1707816483255?e=1775088000&v=beta&t=iGEplwHTyiu7pmnwgLEJEPLUOsWjOXbs3Len7b0ebiA",
+          "width": 2048,
+          "height": 1365
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7161628463299215360",
+      "share_urn": "7161628462695362561",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7161628463299215360",
+    "posted_at": {
+      "date": "2024-02-09 08:54:42",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1707465282273
+    },
+    "text": "Have you ever considered a fully remote team as a recipe for success? 🔗💼\n\n💡 Over a decade of my career has been dedicated to nurturing a fully remote team that thrives across various markets. It's been a significant investment in time, effort, energy, and resources, but let me assure you, it's been worth every bit.\n\n📝Choosing to embrace remote work has proven to be one of my most rewarding decisions, akin to a highly successful project.\n\n🔍 My team, now spread across more than ten global locations, continues to excel. We don't just work together; we function seamlessly as a cohesive unit.\nTo ensure our ongoing success, I've established some golden rules that guide our operations. Stay tuned for my next post, where I'll delve into what those rules entail.\n\n\n#remotework #remote #team #management #teammanagement #engineeringmanagement #strategicmanagement #companyculture #companysuccess",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-remote-team-activity-7161628463299215360-DwUo?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 1
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7158734166656729088",
+      "share_urn": "7158734165054521344",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7158734166656729088",
+    "posted_at": {
+      "date": "2024-02-01 09:13:48",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1706775228180
+    },
+    "text": "🌐 Strategize your remote hiring process. ✨\n\nWith a remote work model, you’ll get the opportunity to find talented employees worldwide. However, there are crucial moments in remote hiring that I’ve found. And I’m here to share them with you:\n\n🖥️ Sound knowledge of technologies: Remote work relies on technology. Ensure your future employees are tech-savvy so it’ll be easy for them to use various tools you’ve implemented into your workflow.\n\n💬 Ensure clarity in communication: Your candidates may be from different cultures––celebrate the diversity and help other employees understand these differences to prevent miscommunication and create an inclusive environment.\n\n📱 Technology Reliability: Before conducting the job interview, prepare to swiftly address any technical issue and plan the time for the interview to ensure a smooth process and leave a positive impression.\n\nWhat challenges have you faced hiring remotely? Share your insights! 💼\n\n#remotework #remotehiring #remote #remoteworking #team #remoteteam #management #companyculture #remotemanagement",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-remotehiring-remote-activity-7158734166656729088-DXs8?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQEkG4rDS8oXCA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706775227289?e=1775088000&v=beta&t=g4qJL8HAAlQfnwymYl9UcwRQbIAh3sLO3PLWo-bmr5w",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEkG4rDS8oXCA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706775227289?e=1775088000&v=beta&t=g4qJL8HAAlQfnwymYl9UcwRQbIAh3sLO3PLWo-bmr5w",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7158062866154037248",
+      "share_urn": "7158062865176801280",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7158062866154037248",
+    "posted_at": {
+      "date": "2024-01-30 12:46:17",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1706615177668
+    },
+    "text": "🚀 Elevate Your Company with TQM! 🌟\n\nTQM (Total Quality Management) is a strategy that, from my experience, lets you understand your customer's needs better, omit problematic issues, and improve both workflow and product/service quality. \n\nEvery company implementing TQM into the workflow needs a different approach customized to its needs and goals. However, some key moments are universal:\n\n💡 Identification: Define your core values and systems and prioritize your customers to align with a strategy that guides you toward success. \n📈 Training: Elevate your company's performance by investing in employee development and improving their skills so they can contribute effectively to your TQM strategy.\n💬 Feedback: Regularly check the feedback from your employees and customers to monitor the progress and make informed decisions.\n\nWhat are your thoughts on TQM? Share your experiences! ✨\n\n#team #companyculture #companysuccess #management #managementsystem  #managementeducation #managementconsulting #managementeducation #teamdevelopment",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_team-companyculture-companysuccess-activity-7158062866154037248-qAeZ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGs1VgsGadfpg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706615176784?e=1775088000&v=beta&t=IaonCDv8uFQUvCN_8t9KR8It0tAa4Lg9ScGlHV0Vylo",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGs1VgsGadfpg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706615176784?e=1775088000&v=beta&t=IaonCDv8uFQUvCN_8t9KR8It0tAa4Lg9ScGlHV0Vylo",
+          "width": 2048,
+          "height": 1365
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7156205912972505088",
+      "share_urn": "7156205910036557824",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7156205912972505088",
+    "posted_at": {
+      "date": "2024-01-25 09:47:25",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1706172445529
+    },
+    "text": "💻 Remote Engineering and How to Make It Work ✨\n\nRemote work comes with challenges, and engineering is no exception! However, I found some tips that can help you address them! \n\n💬 Strategize communication: Choose fitting communication tools to connect employees and clients and prioritize scheduling to avoid the challenges of differences in time zones.\n\n💻 Boost productivity and workflow: Implement performance metrics and reliable technologies to monitor the company's efficiency and deliver the best solutions. Also, establish a team to address technical issues and prevent delays swiftly.\n\n📈 Take security measures: Use secure communication channels and data protection protocols to safeguard your projects and company information.\n\nThose are the key moments I found for the remote engineering work model. Share your tips to address these challenges!\n\n#remotework #remote #team #management #teammanagement #engineeringmanagement #strategicmanagement #companyculture #companysuccess",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-remote-team-activity-7156205912972505088-oc27?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGib11YaRkoMw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706172443942?e=1775088000&v=beta&t=bxRAHHlDLjeBHLgYCABT7-B0xKTU0OV9OsEJjugtzvs",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGib11YaRkoMw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706172443942?e=1775088000&v=beta&t=bxRAHHlDLjeBHLgYCABT7-B0xKTU0OV9OsEJjugtzvs",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7155500281852502017",
+      "share_urn": "7155500280376131587",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7155500281852502017",
+    "posted_at": {
+      "date": "2024-01-23 11:03:29",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1706004209960
+    },
+    "text": "🌐 Raising the Remote Team Spirit! 🚀\n\nWorking remotely, it’s crucial to foster a strong team spirit. I found some essential steps to help employees feel appreciated and boost their loyalty.\n \n🤝 Regular communication: Encourage casual conversations, host trivia, share memes or fun videos, and create a chat that resembles a standard office breakroom!\n\n🏆 Virtual workshops: Let your team members share their skills or hobbies in online seminars to share their talents and connect with other employees.\n\n👏 Individuality recognition: Add a chat to celebrate birthdays and achievements to ensure everyone feels heard and seen.\n\nKeep interacting with your employees, listen to their needs, and acknowledge their personalities. This way, you’ll foster a healthy remote work spirit! 🏡\n\n#remoteteam  #teambuilding  #workfromhome  #companyculture #team #remotework #remotemanagement",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remoteteam-teambuilding-workfromhome-activity-7155500281852502017-4JaP?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 2,
+      "like": 2,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGg0fvaOYNWtA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706004208722?e=1775088000&v=beta&t=VkXvipgVTIhvQIOA4hBngS0aebXknzV1r10E-wpdXug",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGg0fvaOYNWtA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1706004208722?e=1775088000&v=beta&t=VkXvipgVTIhvQIOA4hBngS0aebXknzV1r10E-wpdXug",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7153698055635054593",
+      "share_urn": "7153698054896812033",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7153698055635054593",
+    "posted_at": {
+      "date": "2024-01-18 11:42:05",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1705574525746
+    },
+    "text": "🌐 Global Company = Embracing Diversity 💼\n\nSetting up a remote work model in your company, lets you recruit talents all over the world. A diverse team, in my experience, enhances your company’s efficiency, expands your client base, and improves performance.\n\nHowever, to reach the success you need to manage cultural differences:\n\n🗣️ Communicate. I found it important to adopt the open dialogue model in your company to embrace various cultures and have a deeper understanding of people’s experiences and cultural backgrounds.\n\n🤝Trainings. Elevate awareness and understanding of diverse cultures among your employees, embrace cultural celebrations, and provide education on non-verbal communication differences and the language barrier.\n\n💼 Policies and Practices. Adjust your policies to accommodate cultural variations in work habits, holidays, and customs. \n\nAs I’ve noticed, companies that actively address cultural differences will be able to gain various benefits from a multicultural workforce. 💪✨\n \n#remote  #remotework #culturaldiversity #culturalawareness #diversity #diverseworkforce #management #managementeducation #team #teambuilding #teamwork",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remote-remotework-culturaldiversity-activity-7153698055635054593-6O7R?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 0,
+      "like": 0,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQF1wTlSb2BGIw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1705574524360?e=1775088000&v=beta&t=WkSJS2ksFQwpvsHxQcsur1CFEPjLNQtqOFrKySJ1JLc",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQF1wTlSb2BGIw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1705574524360?e=1775088000&v=beta&t=WkSJS2ksFQwpvsHxQcsur1CFEPjLNQtqOFrKySJ1JLc",
+          "width": 2048,
+          "height": 1536
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7152968873581936641",
+      "share_urn": "7152968870599798784",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7152968873581936641",
+    "posted_at": {
+      "date": "2024-01-16 11:24:35",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1705400675197
+    },
+    "text": "🌟 Reach success for your company using proper management strategies! 🏆\n\nAmong various management strategies I worked with, TQM (or Total Quality Management) is certainly a gem! I found out that by using TQM, you will build a loyal customer base, improve your services, and enhance your productivity and efficiency! 📈🌟\n\nEmbracing TQM, however, requires mastering the PDCA cycle:\n\n1️⃣ Plan. Define your company’s goals and select strategies to reach them.\n2️⃣ Do. Put your plans into action and implement those strategies. \n3️⃣ Check. Evaluate progress and stay attuned to updates.\n4️⃣ Act. Take decisive action to ensure your company’s growth and improvement.\n\nTQM is the strategy that motivates your company to do better and to constantly improve. That’s its main feature and a crucial benefit at the same time. 🌟💼\n\nWhat do you think about TQM? Have you tried it yet?\n\n#management #managementeducation #managementstrategies #efficiency #productivity #improveyourbusiness",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_management-managementeducation-managementstrategies-activity-7152968873581936641-2mrH?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 0,
+      "like": 0,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGKiSKLCiBrzw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1705400673901?e=1775088000&v=beta&t=5-3w86Oiyh5G2NWV1CZ0Ne_kuuynRD0uKpXxEfN9Z_A",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGKiSKLCiBrzw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1705400673901?e=1775088000&v=beta&t=5-3w86Oiyh5G2NWV1CZ0Ne_kuuynRD0uKpXxEfN9Z_A",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7151158702731919361",
+      "share_urn": "7151158699720425474",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7151158702731919361",
+    "posted_at": {
+      "date": "2024-01-11 11:31:36",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1704969096835
+    },
+    "text": "🏡 Working remotely = working efficiently! 🚀\n\nOptimizing your company for remote work unlocks numerous benefits that will lend you to success. From my experience, these are the key advantages of steering your company towards a remote work model:\n\n💼 Drawing more talents. Your company will be able to recruit professionals all over the world, bringing unique skills to enhance your team’s capabilities.\n\n🌐 Global market. By working remotely, your company can offer its services to services to clients across different countries and markets, opening new avenues for your business growth and expanding your client base.\n\n💻 Constant improvement. The remote work model encourages the adoption of innovative tools and digitization of workflows, fostering a culture of constant learning and development. \n\nThese insights represent the main benefits I’ve discovered in implementing the remote work model. What are your thoughts on this? And what benefits have you personally found while working remotely? 🤔\n\n#remotework  #management  #managingpeople  #managementconsulting  #workfromhome  #efficientworkflow  #remote  #remotesupport #remoteworking",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-management-managingpeople-activity-7151158702731919361-80A_?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 1,
+      "like": 1,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQH-dFtJA8MrmA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1704969095573?e=1775088000&v=beta&t=r7RFx-_CcoW-imAclKa1GN_3k_Lyh5gGtPQpu5lwPx8",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQH-dFtJA8MrmA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1704969095573?e=1775088000&v=beta&t=r7RFx-_CcoW-imAclKa1GN_3k_Lyh5gGtPQpu5lwPx8",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7150424095346655232",
+      "share_urn": "7150424094365102081",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7150424095346655232",
+    "posted_at": {
+      "date": "2024-01-09 10:52:32",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1704793952786
+    },
+    "text": "🌐 Mastering the Remote Workflow 💻\n\nRemote work has evolved from a trend to a common practice. Today, I’d like to share my insights on establishing an efficient remote workflow.\n\n🤔 Communication. Online communication can be efficient if set up right. Use video calls for in-depth discussions and screen sharing, enhancing team collaboration, and text messages for sharing essential information.\n\n 🏡 Work-Life Balance. Create an optimal work environment by exploring co-working solutions and time-management techniques with your employees.\n\n💻 Supervision. Explore platforms and tools for monitoring processes, task setting, and project work to support and empower your employees.\n\nAddressing these challenges is crucial to create a productive and fulfilling work experience. 🚀 \n\n#remotework #management #managingpeople #managementconsulting #workfromhome #efficientworkflow #remote #remotesupport",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_remotework-management-managingpeople-activity-7150424095346655232-0Zcb?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 0,
+      "like": 0,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQF9VHpQOi8TFw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1704793951175?e=1775088000&v=beta&t=_TuocVzcPGAZddg6ivAzJR3VCY2CeIxG784vjh-Z3dM",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQF9VHpQOi8TFw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1704793951175?e=1775088000&v=beta&t=_TuocVzcPGAZddg6ivAzJR3VCY2CeIxG784vjh-Z3dM",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  },
+  {
+    "urn": {
+      "activity_urn": "7148644753385992194",
+      "share_urn": "7148644752614219777",
+      "ugcPost_urn": null
+    },
+    "full_urn": "urn:li:activity:7148644753385992194",
+    "posted_at": {
+      "date": "2024-01-04 13:02:04",
+      "relative": "2 years ago • Visible to anyone on or off LinkedIn",
+      "timestamp": 1704369724604
+    },
+    "text": "📈 Elevate your efficiency and omit the resources waste with Kaizen! 🙌\n\nOriginating in Japan, the Kaizen strategy, meaning \"change for the better,\" has become a globally used management strategy. Kaizen stood out among other methodologies because of its impressive benefits. Here are some of them:\n\n🔄 Continuous Improvement. Kaizen encourages even the most minor workflow changes, empowering your employees to be proactive and creative.\n\n🚀 Enhanced Efficiency. Kaizen boosts overall efficiency by focusing on eliminating resource waste and optimizing your company.\n\n🧠 Problem-Solving Training. This methodology helps your employees develop the skills to identify, analyze, and address challenges swiftly.\n\n🌐 Flexibility. It also ensures your team can quickly adapt to evolving market trends and customers' needs, fostering a culture of adaptability.\n\n🌟 Kaizen is more than a strategy: it's a philosophy that makes your company agile, effective, and successful! 🙌\n\n#management #boostyourbusiness #boostyourbrand #companyculture #managementtalks #managementtraining #strategy #strategicmanagement #efficiency",
+    "url": "https://www.linkedin.com/posts/roman-minaev-004a8921b_management-boostyourbusiness-boostyourbrand-activity-7148644753385992194-5iEJ?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAGWhRLYBfdAAp-FOVW5T92G6ooGK4xIoCSk",
+    "post_type": "regular",
+    "author": {
+      "first_name": "Roman",
+      "last_name": "Minaev",
+      "headline": "Managing Director, Vistage participant, Entrepreneur, Technical Sales Expert, Engineer, Problem Solver",
+      "username": "roman-minaev-004a8921b",
+      "profile_url": "https://www.linkedin.com/in/roman-minaev-004a8921b?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADeCrMQBP8oEqvfeD-Qw-Kqeexhjyi5FIJw",
+      "profile_picture": "https://media.licdn.com/dms/image/v2/D4D03AQEII-VQbx8bEA/profile-displayphoto-shrink_800_800/B4DZhGgDB9GsAc-/0/1753529463894?e=1775088000&v=beta&t=3KjUz0FS1vAFtRAlDQoinztaeSBFtiLT-SjpTWRxvjE"
+    },
+    "stats": {
+      "total_reactions": 0,
+      "like": 0,
+      "support": 0,
+      "love": 0,
+      "insight": 0,
+      "celebrate": 0,
+      "funny": 0,
+      "comments": 0,
+      "reposts": 0
+    },
+    "media": {
+      "type": "image",
+      "url": "https://media.licdn.com/dms/image/v2/D4D22AQGpycb5AFbIqg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1704369723703?e=1775088000&v=beta&t=DbzO-cyKq6Fl-brB7FNaCfOP3cVZ5FIzXscfG2DSpvg",
+      "images": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGpycb5AFbIqg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1704369723703?e=1775088000&v=beta&t=DbzO-cyKq6Fl-brB7FNaCfOP3cVZ5FIzXscfG2DSpvg",
+          "width": 1024,
+          "height": 1024
+        }
+      ]
+    },
+    "pagination_token": "dXJuOmxpOmFjdGl2aXR5OjcxMDI2NDA3NzQyOTg2MzYyODgtMTY5MzQwMTUyMTI2MA=="
+  }
+]

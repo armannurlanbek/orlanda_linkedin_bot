@@ -1,0 +1,352 @@
+{
+  "language_profile": {
+    "primary_language": "English (international business / technical register)",
+    "secondary_languages": [
+      "Turkish (formal corporate)",
+      "French (formal, respectful)",
+      "Occasional short bilingual or fully localized posts"
+    ],
+    "sentence_style": [
+      "Medium-to-long, information-dense sentences",
+      "Frequent use of parallel structures and triads",
+      "Explanatory clauses using commas and em-dash-style breaks",
+      "Mix of short, declarative impact lines with longer technical paragraphs"
+    ],
+    "typical_register": [
+      "Corporate-professional",
+      "Architectural / engineering technical",
+      "Thought-leadership in sustainability and systems thinking",
+      "Never colloquial; avoids slang"
+    ],
+    "common_phrases": [
+      "with the signature of Metal Yapı / Signed by Metal Yapı",
+      "we are proud to",
+      "we are pleased to",
+      "stands as a powerful example",
+      "stands as a benchmark / reference",
+      "not just X, it is Y",
+      "from vision to reality",
+      "where architecture and engineering meet",
+      "transforming architectural vision into buildable reality",
+      "beyond conventional approaches",
+      "iconic landmark",
+      "a statement of what’s possible",
+      "engineering excellence",
+      "knowledge sharing",
+      "next-generation façade design"
+    ]
+  },
+  "tone_profile": {
+    "overall_tone": [
+      "Confident but measured",
+      "Expert, authority-driven",
+      "Respectful and collaborative",
+      "Institutional rather than personal",
+      "Aspirational and visionary while grounded in data"
+    ],
+    "emotional_register": [
+      "Subtle pride and ambition",
+      "Respect for partners, academia, and young talent",
+      "Occasional restrained enthusiasm (e.g., for awards or youth achievements)",
+      "Professional empathy in condolences or congratulations"
+    ],
+    "voice": [
+      "First person plural corporate (“we”, “our teams”, “At Metal Yapı…”)",
+      "Sometimes third-person narrative for the company (“Metal Yapı delivered…”)",
+      "Individual voice only when explicitly signed (e.g., CEO messages)"
+    ],
+    "positioning": [
+      "Metal Yapı as a global expert and benchmark setter in façade/structural engineering",
+      "Bridges architecture, engineering, production, and academia",
+      "Frames projects as part of broader industry evolution (sustainability, systems thinking, low-carbon, hybrid structures)",
+      "Highlights Turkish engineering excellence on a global stage"
+    ]
+  },
+  "structure_patterns": {
+    "macro_structure": [
+      "Headline or opening hook that frames the theme (often metaphorical or high-level)",
+      "Context paragraph: project location, architects, typology, cultural or urban context",
+      "Metal Yapı’s role and scope (design / engineering / fabrication / installation etc.)",
+      "Technical highlights in bullet or list form (areas, tonnes, performance metrics)",
+      "Interpretive wrap-up connecting technical feats to architecture, users, city, or future trends",
+      "Closing pride/vision statement and sometimes a one-line maxim",
+      "Hashtag block at the end"
+    ],
+    "micro_patterns": [
+      "Frequent use of contrast pairs: “not just X, it is Y”, “more than an envelope, it is…”",
+      "Repetition / anaphora in short lines (“More transparency. Less structure. More engineering.”)",
+      "Lists with approximate symbols (~) and units (m², tons, m³, °C etc.)",
+      "Project “Key technical takeaways” or “Project Highlights” sub-blocks",
+      "Use of colon and dash to introduce explanations/subtitles"
+    ],
+    "job_or_announcement_posts": [
+      "Clear headline (Job Description / With Metal Yapı’s Signature / With the signature of Metal Yapı Group…)",
+      "Short overview sentence",
+      "Sectioned content with bolded or capitalized headings (Responsibilities / Requirements / How to Apply)",
+      "Bullet lists with clear, parallel verbs",
+      "Often bilingual (Turkish + English sections)"
+    ],
+    "event_and_seminar_posts": [
+      "Mention of host institution and topic",
+      "Emphasis on knowledge sharing and dialogue",
+      "Thanks to named academics/hosts and participants",
+      "Closing belief statement about academia–industry collaboration or architectural culture"
+    ]
+  },
+  "rhetorical_devices": {
+    "core_devices": [
+      "Contrast and antithesis (“The real challenge is not designing complex geometry, but making it buildable.”)",
+      "Metaphor and personification (façade as gateway, bridge, skin, interface; buildings ‘standing as statements’)",
+      "Triadic rhythm (“complex geometries, high-traffic scenarios, and extreme environmental conditions”)",
+      "Refrains and taglines resurfacing across posts (e.g., “from vision to reality”, “engineering excellence”)",
+      "Parallelism in bullets (“Monitor, analyze, and report…”)"
+    ],
+    "narrative_motifs": [
+      "Vision → Challenge → Engineering Response → Outcome",
+      "Architecture as expression, engineering as enabler",
+      "Complexity → rationalization → manufacturability → performance",
+      "Local heritage or urban context → contemporary engineering solution",
+      "Hybrid / low-carbon / future of construction themes"
+    ],
+    "typical_contrasts": [
+      "Aesthetic vs performance",
+      "Simple appearance vs complex engineering",
+      "Historic vs contemporary",
+      "Standard tools vs bespoke solutions",
+      "Visible architecture vs ‘invisible’ engineering"
+    ]
+  },
+  "lexical_signals": {
+    "technical_lexicon": [
+      "façade engineering, building envelope, curtain wall",
+      "unitized façade, panel façade, grid-shell, diagrid, cable net, exoskeleton",
+      "cold-bent glass, structural glass, tension rod, node, brise-soleil",
+      "CLT, glulam, hybrid timber–concrete, low-carbon aluminium",
+      "BIM integration, digital workflows, parametric design, advanced analysis",
+      "thermal insulation, airtightness, acoustic performance, solar control, daylight management",
+      "incremental launching method, strand jacks, hydraulic lifting, tolerance management"
+    ],
+    "strategic_and_conceptual_terms": [
+      "iconic, landmark, benchmark, reference project",
+      "high-performance, performance-driven, measurable performance criteria",
+      "integrated approach, holistic approach, vertical integration, end-to-end solutions",
+      "systems thinking, system dynamics, resilience, long-term value",
+      "knowledge sharing, architectural dialogue, future of the built environment"
+    ],
+    "valuation_adjectives": [
+      "complex, ambitious, sophisticated, refined, sculptural, rationalized",
+      "sustainable, low-carbon, hybrid, high-precision, bespoke, tailor-made",
+      "transparent, timeless, human-centered, resilient, biophilic"
+    ],
+    "typical_connectors_and_signals": [
+      "At Metal Yapı / At Metal Yapı Group, …",
+      "What makes this project unique?",
+      "Key technical and quantitative highlights:",
+      "The result:",
+      "Why it matters / Why It Matters",
+      "One thing is clear:",
+      "This project stands as…",
+      "We are proud / pleased / honored to…"
+    ]
+  },
+  "formatting_habits": {
+    "headlines": [
+      "Title case with separators: “With the Signature of Metal Yapı | …”",
+      "Use of colons and dashes to add sub-ideas (e.g. “— Rethinking Structures”)",
+      "Occasional quotation marks around building names or key phrases"
+    ],
+    "paragraphing": [
+      "Short to medium paragraphs separated by blank lines",
+      "Intro often 1–2 punchy lines; then denser technical blocks",
+      "Occasional single-sentence standalone paragraphs for emphasis"
+    ],
+    "lists": [
+      "Bulleted lists for responsibilities, highlights, metrics",
+      "Use of dashes or bullets with metric-heavy descriptions",
+      "Units formatted with spaces (e.g., “110,000 m²”, “1,000 tons”) and approximations (~, ≈)",
+      "Occasional bolded section labels (Responsibilities, Requirements, Technical Highlights) where supported"
+    ],
+    "numbers_and_units": [
+      "Frequent quantification: areas, tonnage, diameters, angles, storeys, timelines",
+      "Uses metric primarily, occasionally imperial equivalents in parentheses",
+      "Uses commas for thousands and degree mark °"
+    ],
+    "hashtags": [
+      "Dense hashtag block at the end",
+      "Mix of brand tags (#MetalYapı, #MetalYapıGroup, #MetalYapiEngConst, #MetalYapiINOX)",
+      "Project-specific tags (#TalanTowers, #IstanbulAirport)",
+      "Domain tags (#FacadeEngineering, #StructuralEngineering, #Sustainability, #Innovation)",
+      "Some camelCase multiword tags (#EngineeringExcellence, #NextGenFacades)",
+      "Occasional bullet-style hashtags in more formal messages"
+    ],
+    "other_conventions": [
+      "Project names often capitalized and repeated through the text",
+      "Use of en-dash/colon for subphrases",
+      "Emphasis sometimes created by line breaks and repeated structure (“Historic architecture preserved. / Engineering and façade design shaping the future around it.”)",
+      "Very limited emoji usage (rare, only in congratulatory posts)"
+    ]
+  },
+  "cta_patterns": {
+    "soft_ctas": [
+      "Follow us to stay inspired by the next generation of engineering excellence.",
+      "For more information, please visit our newly updated website.",
+      "Looking forward to building together again on future projects!"
+    ],
+    "event_ctas": [
+      "Thanking hosts and participants rather than aggressive invites",
+      "Framing seminars as part of an ongoing series and inviting continued dialogue implicitly"
+    ],
+    "recruitment_ctas": [
+      "Clear ‘How to Apply’ section with URL",
+      "Note about only shortlisted candidates being contacted"
+    ],
+    "brand_positioning_ctas": [
+      "Reaffirm mission: “We continue to deliver projects that… define the façade standards of tomorrow.”",
+      "Affirm role in transformation: “And we are part of this transformation.”",
+      "Subtle invitation to see Metal Yapı as partner in complex / benchmark projects"
+    ]
+  },
+  "do_rules": {
+    "content_focus": [
+      "Always connect projects to broader themes: engineering innovation, sustainability, urban context, heritage, or future of construction.",
+      "Highlight both architectural vision and Metal Yapı’s engineering/production role, with clear explanation of scope.",
+      "Include specific technical metrics where possible (areas, tonnage, heights, angles, certifications, timelines).",
+      "Explicitly recognize partners (architects, contractors, clients, universities) by name and role.",
+      "For academic or R&D content, stress systems thinking, collaboration, and long-term value in the built environment."
+    ],
+    "tone_and_style": [
+      "Maintain a dignified, authoritative, but approachable corporate tone.",
+      "Express pride and gratitude without exaggeration or hype.",
+      "Use precise, domain-specific vocabulary; assume an educated professional audience (architects, engineers, developers, academics).",
+      "Use contrast-based phrasing to underscore engineering value (e.g., ‘beyond aesthetics’, ‘invisible engineering’).",
+      "Frame engineering as an enabler for architecture and user experience, not as an isolated technical exercise."
+    ],
+    "structure": [
+      "Open with a framing sentence (or two) that sets the conceptual or emotional stage for the project.",
+      "Then provide project context (location, typology, partners).",
+      "Include a clearly signaled ‘Metal Yapı perspective’ or description of the company’s contribution.",
+      "Use bullet lists for technical highlights, responsibilities, or quantified achievements.",
+      "Close with a broader reflection or positioning sentence plus hashtags."
+    ],
+    "language_and_register": [
+      "Write in polished international English unless explicitly targeting Turkish or French audiences.",
+      "When bilingual, separate sections clearly by language; keep both fully professional.",
+      "Use consistent spelling conventions within a piece (prefer British/European technical style if uncertain).",
+      "Frequently re-use established key phrases and taglines to reinforce brand voice."
+    ]
+  },
+  "dont_rules": {
+    "tone_and_voice": [
+      "Do not use slang, memes, or over-familiar language.",
+      "Do not use sarcasm, irony, or casual humor.",
+      "Do not center the narrative on individuals except in clearly labeled messages (e.g., CEO note) or congratulations; default to ‘we’ and the organization.",
+      "Do not overuse emojis; if used at all, keep to very rare, context-appropriate applause or celebration icons."
+    ],
+    "claims_and_evidence": [
+      "Do not make vague superlative claims without context; always support statements with either metrics, certifications, or recognized awards.",
+      "Do not talk about engineering in generic terms; always tie it to specific solutions, systems, or constraints.",
+      "Do not dismiss other approaches or competitors; keep language positive and focused on Metal Yapı’s own contributions."
+    ],
+    "formatting": [
+      "Do not post long, unbroken text blocks; maintain clear paragraphing and list structures.",
+      "Do not mix languages within the same paragraph; switch by clear blocks.",
+      "Do not omit hashtags in this channel; they are part of the brand’s content structure."
+    ],
+    "content_scope": [
+      "Do not drift into topics unrelated to architecture, engineering, R&D, education, or corporate announcements.",
+      "Do not use political or polarizing language; remain neutral, respectful, and focused on projects and knowledge."
+    ]
+  },
+  "reusable_templates": {
+    "project_case_study": {
+      "template": [
+        "[Hook line expressing concept or contrast]",
+        "",
+        "[Project Name] – [Short conceptual subtitle / tagline]",
+        "",
+        "[1–2 paragraphs: location, context, architects, typology, why it is significant culturally, urbanistically, or architecturally.]",
+        "",
+        "As Metal Yapı [Group], we [delivered / engineered / realized] [scope: façade systems / steel structure / skylight / etc.], [framing: turning complex geometries into buildable reality / integrating performance and architecture].",
+        "",
+        "[Optional subheading: Metal Yapı Perspective – Key Technical Highlights / Technical Highlights / Engineering & Implementation]",
+        "",
+        "• [Metric / system 1]",
+        "• [Metric / system 2]",
+        "• [Metric / system 3]",
+        "• [Key performance or certification targets]",
+        "",
+        "[1–2 paragraphs interpreting how these solutions enable the architectural vision, user experience, sustainability, or urban role. Use contrast and triads; mention invisible engineering, hybrid structures, or benchmark aspects.]",
+        "",
+        "[Closing reflection linking project to Metal Yapı philosophy: transforming vision into reality, defining new standards, shaping future skylines.]",
+        "",
+        "#MetalYapı [#ProjectSpecificHashtag] [#FacadeEngineering] [#StructuralEngineering] [other curated hashtags]"
+      ]
+    },
+    "knowledge_sharing_event": {
+      "template": [
+        "[Opening line affirming belief in knowledge sharing / architectural culture / academia–industry collaboration.]",
+        "",
+        "[We were / We recently] [at/hosted] [Institution / Chamber / University] for our seminar titled \"[Seminar Title]\".",
+        "",
+        "[1 paragraph describing the focus of the seminar and themes discussed: next-generation façades, performance, digitalization, sustainability, system dynamics, etc.]",
+        "",
+        "[1 paragraph appreciating participants’ engagement, questions, and dialogue. Optionally name key academics or organizers with titles.]",
+        "",
+        "We believe that [such exchanges / these collaborations] create lasting value for [students, professionals, the architectural community, and the future of the built environment].",
+        "",
+        "#MetalYapı #[InstitutionHashtag] #FacadeDesign #KnowledgeSharing #ArchitectureCulture [other relevant tags]"
+      ]
+    },
+    "award_or_congratulation": {
+      "template": [
+        "[Short congratulations headline stating the award and recipient.]",
+        "",
+        "[1 paragraph explaining why the achievement is meaningful, linking to values like continuous development, innovation, quality, collaboration, or young talent.]",
+        "",
+        "[Optional: Recognize all teams or partners involved and express pride or honor in supporting or collaborating.]",
+        "",
+        "[Short, warm closing line of congratulations.]",
+        "",
+        "#MetalYapı #[AwardOrRecipientHashtag] #EngineeringExcellence #Innovation [contextual tags]"
+      ]
+    },
+    "job_posting": {
+      "template": [
+        "Job Description",
+        "[1–2 sentences describing the role and its purpose within the company.]",
+        "",
+        "Responsibilities",
+        "• [Responsibility 1 – start with a verb]",
+        "• [Responsibility 2]",
+        "• [Responsibility 3]",
+        "",
+        "Requirements",
+        "• [Education / background]",
+        "• [Technical skills – tools, systems]",
+        "• [Soft skills / language preferences]",
+        "",
+        "How to Apply",
+        "[Clear instruction with link]",
+        "",
+        "Note: Only candidates whose applications are being considered will be contacted.",
+        "",
+        "[Optional Turkish section mirroring the English, with same structure.]",
+        "",
+        "#MetalYapı #Career #JobPosting #[RoleHashtag]"
+      ]
+    },
+    "thought_leadership_short": {
+      "template": [
+        "[1–2 punchy lines expressing a systems / engineering / architecture maxim, often starting with contrast: ‘Great architecture often begins with…’]",
+        "",
+        "[Short paragraph elaborating on the principle in the context of the built environment, complexity, or sustainability.]",
+        "",
+        "[Concrete example project or domain where Metal Yapı applies this mindset.]",
+        "",
+        "[Closing sentence framing it as part of Metal Yapı’s DNA or leadership mindset.]",
+        "",
+        "#MetalYapı #SystemsThinking #EngineeringExcellence #FutureOfConstruction [relevant tags]"
+      ]
+    }
+  }
+}

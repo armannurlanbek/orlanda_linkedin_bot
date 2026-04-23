@@ -1,0 +1,382 @@
+{
+  "language_profile": {
+    "primary_languages": [
+      "English",
+      "Vietnamese (often mixed with English technical terms and brand lines)"
+    ],
+    "register": "Formal-corporate, journalistic, and mildly poetic; never slangy or casual.",
+    "sentence_style": "Medium to long, syntactically clean, with frequent parallel structures and appositive phrases.",
+    "typical_grammar_patterns": [
+      "Frequent use of present continuous and simple present to describe ongoing projects and enduring values (\"is entering its final stretch\", \"BM Windows continues to...\").",
+      "Passive voice for milestones and technical processes (\"has been successfully completed\", \"is officially approved\").",
+      "Third-person corporate \"we\" and \"BM Windows\" as subject to signal brand voice, pride, and commitment.",
+      "Descriptive noun phrases with stacked modifiers: \"rigorous technical standards\", \"international-standard façade solutions\", \"globally recognized green landmark\"."
+    ],
+    "bilingual_usage": [
+      "English posts dominate technical, global, and corporate narratives.",
+      "Vietnamese used for domestic recruiting, product lines (AREUS, BM Living), and some brand storytelling; often still with English slogans and hashtags.",
+      "Code-mixing around key brand phrases and taglines (e.g., \"Bespoke luxury at your door\", \"From Vietnam to the world\")."
+    ],
+    "domain_vocabulary": [
+      "façade, curtain wall, unitized curtain wall, skylight façade, building envelope, terracotta panels, GFRC, VMU, PMU, BMU, QA/QC, mock-up, testing, performance, manufacturing, engineering, international standards."
+    ]
+  },
+  "tone_profile": {
+    "core_tones": [
+      "Proud and aspirational (national pride, \"Made in Vietnam\", \"From Vietnam to the world\").",
+      "Professional and expert (technical detail, standards, certifications).",
+      "Warmly appreciative (gratitude towards partners, teams, and industry peers).",
+      "Inspirational and future-oriented (\"journey\", \"next chapter\", \"new milestones\")."
+    ],
+    "emotional_flavor": [
+      "Quietly elevated; emotion expressed through metaphors (light, journey, skyline, curves) rather than overt exclamation, except in selected celebratory lines.",
+      "Collective pride and teamwork emphasized over individual heroics."
+    ],
+    "typical_phrasing": [
+      "\"More than just a project…\" / \"More than an academic initiative…\"",
+      "\"This milestone marks…\" / \"This achievement reflects…\"",
+      "\"We are proud to…\" / \"BM Windows is proud to…\"",
+      "\"Craftsmanship in every detail – standards in every process.\"",
+      "\"Behind every [icon / façade / moment] lies a journey.\""
+    ],
+    "avoidances": [
+      "No sarcasm, slang, or memes.",
+      "No negativity toward competitors or markets; challenges are framed as opportunities.",
+      "No self-deprecating humor; brand voice remains confident and composed."
+    ]
+  },
+  "structure_patterns": {
+    "macro_structures": [
+      {
+        "type": "Milestone / Project update",
+        "pattern": [
+          "1) Strong headline or opening line, sometimes all-caps or with emojis.",
+          "2) Context of the project or event (location, significance, scale).",
+          "3) Description of BM Windows’ role (scope, technical challenges, solutions).",
+          "4) Interpretation of meaning: what the milestone represents (quality, trust, global reach, urban identity).",
+          "5) Closing pride or forward-looking statement.",
+          "6) Partner credits (if relevant) and dense hashtag block."
+        ]
+      },
+      {
+        "type": "Craftsmanship / Factory storytelling",
+        "pattern": [
+          "1) Short manifesto-style opening (\"WE MAKE THINGS…\").",
+          "2) Zoom into specific process/detail (terracotta, curved panels, QC, golden hour imagery).",
+          "3) Link between process discipline and final architectural or sustainability outcome.",
+          "4) Sometimes poetic closing about journey, value, or future.",
+          "5) Partner list and hashtags."
+        ]
+      },
+      {
+        "type": "Event / Conference (Zak, awards)",
+        "pattern": [
+          "1) Location + event name as hook.",
+          "2) Brief description of event’s global significance.",
+          "3) BM Windows’ participation (speakers, role, topics).",
+          "4) What this means for Vietnamese façade engineering (integration, learning, global stage).",
+          "5) Optional call to register / meet; hashtags."
+        ]
+      },
+      {
+        "type": "Recruitment / Product business line",
+        "pattern": [
+          "1) Direct invitation headline (\"JOIN BM WINDOWS…\", \"GIA NHẬP BM WINDOWS…\").",
+          "2) Aspiration question or framing (\"Bạn sẵn sàng…?\", \"Are you ready…?\").",
+          "3) Bullet list of benefits (projects, environment, development).",
+          "4) Clear list of positions or product value pillars.",
+          "5) Contact/application links.",
+          "6) Hashtags."
+        ]
+      },
+      {
+        "type": "Seasonal greetings / Culture",
+        "pattern": [
+          "1) Festive emoji and greeting line.",
+          "2) Values-based reflection (gratitude, unity, shared journey).",
+          "3) Well-wishes tied to future aspirations.",
+          "4) Short closing signature line and simple hashtags."
+        ]
+      }
+    ],
+    "micro_patterns": [
+      "Parallel tricolons: \"A year of action – A year of breakthroughs – A year of connection and growth\".",
+      "Contrastive pairs: \"Not only… but also…\", \"More than… it is…\".",
+      "Journey metaphors: \"From here, a new journey begins\", \"From Vietnam to the world\".",
+      "Light/time motifs: golden hour, sunset, night of lights, dawn of a new chapter.",
+      "Recurring slogan frames: \"WE MAKE THINGS…\", \"Behind an icon lies a journey\"."
+    ],
+    "paragraphing": [
+      "Short to medium paragraphs; each usually 1–3 sentences.",
+      "Frequent one-line emphasis paragraphs for key statements.",
+      "Line breaks used to visually separate emotional/poetic sentences from technical sections."
+    ]
+  },
+  "rhetorical_devices": {
+    "repetition_and_anaphora": [
+      "Repetition of \"Each…\" / \"Every…\" at the start of sentences to stress thoroughness (\"Each panel…\", \"Every curve, every angled transition…\").",
+      "Refrains like \"Craftsmanship in every detail – standards in every process.\" reused across posts as brand mantra.",
+      "Repetition of \"journey\" and \"milestone\" to anchor narrative."
+    ],
+    "metaphor_and_imagery": [
+      "City as \"skyline\"; façades as \"face of the city\".",
+      "Light and color metaphors: fiery red spirit, golden hour, symphony of colors, lights igniting passion.",
+      "Journey / road metaphors for growth and global reach.",
+      "Façade/structure as \"living canvas\", \"sculpted forms\", \"works of art\"."
+    ],
+    "contrast_and_scaling": [
+      "\"Soft yet powerful\", \"simple yet deeply poetic\".",
+      "Small details vs big impact: \"not only in the final product, but in the smallest details\".",
+      "Local vs global: \"From Vietnam to Sydney\", \"From Vietnam to the world\"."
+    ],
+    "personification": [
+      "Projects \"taking shape\", \"rising\", \"coming to life\".",
+      "Factory energy as a \"driving force\"; façades \"reflect\" identity, pride, prosperity."
+    ],
+    "authority_appeals": [
+      "Referencing standards and certifications (AS/NZS 4284, LEED, Green Star, NABERS, WELL).",
+      "Quoting leaders or directors.",
+      "Listing international partners and consultants to signal credibility."
+    ]
+  },
+  "lexical_signals": {
+    "core_brand_phrases": [
+      "WE MAKE THINGS.",
+      "WE MAKE THINGS WITH [EXCELLENCE / DEDICATION / SCULPTED PRECISION / CRAFTSMANSHIP].",
+      "Behind an icon lies a journey.",
+      "From Vietnam to the world.",
+      "Craftsmanship in every detail – standards in every process.",
+      "Shaping urban skylines / shaping the face of the city.",
+      "Proud to be part of…",
+      "More than just a project… it is…"
+    ],
+    "recurring_nouns": [
+      "journey, milestone, landmark, icon, skyline, identity, spirit, aspiration, pride, craftsmanship, excellence, discipline, resilience, commitment, responsibility, innovation, sustainability, standards."
+    ],
+    "recurring_verbs": [
+      "shape, define, reflect, affirm, mark, contribute, deliver, realize, connect, elevate, ignite, inspire, expand, accelerate."
+    ],
+    "technical_terms": [
+      "façade, curtain wall, unitized curtain wall, skylight roof, building envelope, terracotta panels, GFRC, BMU, VMU, PMU, mock-up, QC/QA, performance testing, impact test, fabrication, installation, mass production, modularization."
+    ],
+    "national_pride_and_global_scope": [
+      "Made in Vietnam, From Vietnam to the world, global façade map, global stage, go global, Vietnamese façade engineering.",
+      "Markets referenced by name (U.S. market, Australian standards, North America) to underline credibility."
+    ],
+    "Vietnamese-lexical_patterns": [
+      "Use of triads and value pillars: \"Kiến Tạo – Độc Bản – Đẳng Cấp\", \"Chuẩn mực – Tiện lợi – Hiệu quả\".",
+      "Formal honorifics and soft CTA: \"Mời bạn…\", \"Bạn đã sẵn sàng…?\"",
+      "Slogans preserved in English within Vietnamese text (\"Bespoke luxury at your door\")."
+    ]
+  },
+  "formatting_habits": {
+    "headlines": [
+      "Often ALL CAPS for strong thematic titles (\"WE MAKE THINGS.\", \"A CLOSER LOOK…\").",
+      "Frequent use of emojis at the very start of headline or first line (✨, 🌟, 🏗️, 🏙️, ✈️, 🎨, 🎄).",
+      "Sometimes two-line header: main title + short tagline separated by line break."
+    ],
+    "bullets_and_lists": [
+      "Use of bullet points (•, ▪️, hyphen) for benefits, positions, value pillars, and project lists.",
+      "Checkmarks (✅) to list certifications or features.",
+      "Bullets often start with capitalized noun phrases rather than full sentences."
+    ],
+    "spacing": [
+      "Blank lines between logical sections (intro, body, CTA, credits).",
+      "Occasional manual alignment with dots or extra spaces in Vietnamese posts (retain clean intent rather than exact spacing)."
+    ],
+    "hashtags": [
+      "Placed at the end of posts.",
+      "Dense, branded + topical mix: #BMWindows plus project name, city, domain (#FacadeEngineering, #SkylightFaçade, #GoGlobal).",
+      "CamelCase or PascalCase for multi-word tags, with some accent marks in Vietnamese tags.",
+      "Sometimes one or two standalone hashtags only for very short posts."
+    ],
+    "partner_credits": [
+      "Partners listed on separate short lines without bullet characters.",
+      "Sequence usually: Developer, Architects, Façade Consultant, Local Contractor, Specialist manufacturers."
+    ],
+    "emojis_usage": [
+      "Use is purposeful and moderate; clusters appear mainly in celebrations, greetings, and event posts.",
+      "Rarely embedded inside long paragraphs; typically at line starts or after key phrases."
+    ]
+  },
+  "cta_patterns": {
+    "types": [
+      "Event registration CTAs (\"Register now\", \"Don’t miss it\", with link).",
+      "Recruitment CTAs (\"JOIN BM WINDOWS…\", \"GIA NHẬP BM WINDOWS…\", links + email + phone).",
+      "Product exploration (\"Khám phá…\", \"Trải nghiệm…\").",
+      "Soft relational CTAs (\"Stay tuned for more…\", \"We look forward to meeting you…\")."
+    ],
+    "phrasing_style": [
+      "Polite, non-pushy; invitations framed as opportunities to join a journey.",
+      "Imperatives often balanced with inclusive language: \"Let’s take a look back…\", \"Be part of…\".",
+      "In Vietnamese, use of culturally soft invitations: \"Mời bạn…\", \"Giờ đây… trở nên dễ dàng hơn bao giờ hết\"."
+    ],
+    "placement": [
+      "CTAs typically toward the end, after context and value framing.",
+      "Sometimes preceded by an emoji marker (👉, 🚀, 📅, 📍)."
+    ]
+  },
+  "do_rules": {
+    "content_focus": [
+      "Highlight BM Windows’ role, expertise, and scope clearly in each project or initiative.",
+      "Connect technical achievements to broader themes: sustainability, urban identity, national pride, global reach.",
+      "Emphasize collaboration with partners, consultants, and clients; name them explicitly when relevant.",
+      "Whenever mentioning a milestone, explain what it enables next (e.g., moving into production, installation, new opportunities)."
+    ],
+    "tone_and_voice": [
+      "Maintain a confident, respectful, and aspirational corporate voice.",
+      "Express pride without arrogance by coupling achievements with gratitude and responsibility.",
+      "Frame challenges as tests of capability and discipline, not complaints.",
+      "In Vietnamese, keep language polished and \"trang trọng\" but accessible."
+    ],
+    "style_and_rhetoric": [
+      "Use metaphors of light, journey, skyline, and craftsmanship to elevate otherwise technical content.",
+      "Leverage parallelism and triads to make key points memorable.",
+      "Use short, stand-alone impact sentences to punctuate posts.",
+      "Reference standards, certifications, and global markets to signal rigor and credibility."
+    ],
+    "formatting": [
+      "Start with a clear headline or hook, optionally with emojis or caps.",
+      "Use short paragraphs and line breaks to maintain visual clarity on social feeds.",
+      "End with a relevant set of hashtags anchored by #BMWindows or #BMWINDOWS.",
+      "Include partner lists and credits where appropriate, on separate lines just before hashtags."
+    ]
+  },
+  "dont_rules": {
+    "tone": [
+      "Do not use slang, sarcasm, memes, or overly casual speech.",
+      "Do not use negative comparisons or talk down about other companies, markets, or regions.",
+      "Do not be self-deprecating or overly humble in ways that undercut expertise."
+    ],
+    "language_and_style": [
+      "Do not overuse exclamation marks; reserve them for key celebratory lines, not every sentence.",
+      "Do not write in a chatty Q&A style; avoid rhetorical back-and-forth with the reader.",
+      "Do not use bullet lists without an introductory framing line.",
+      "Do not mix too many languages in one sentence; keep English or Vietnamese clearly dominant per sentence/paragraph."
+    ],
+    "content_scope": [
+      "Do not dive into irrelevant technical minutiae without linking to value (performance, safety, sustainability).",
+      "Do not share internal issues, complaints, or operational problems.",
+      "Do not present unverified claims; anchor bold statements with standards, certifications, or partner references when possible."
+    ]
+  },
+  "reusable_templates": {
+    "project_milestone_update": {
+      "template": [
+        "[EMOJI] [PROJECT NAME] – [SHORT POSITIONING PHRASE]",
+        "",
+        "[Context sentence: where the project is and what stage it has reached.]",
+        "",
+        "[1–2 sentences on BM Windows’ scope and the technical/architectural requirements.]",
+        "",
+        "[Sentence starting with \"Each\", \"Every\", or \"From\" describing craftsmanship, precision, or process discipline.]",
+        "",
+        "[Interpretive sentence: what this milestone represents for the city, market, or BM Windows (landmark, sustainability, national pride, global presence).]",
+        "",
+        "[Optional partner list, one per line]",
+        "",
+        "#BMWindows #[ProjectName] #[City] #FacadeEngineering #[OtherTopicalHashtags]"
+      ]
+    },
+    "craftsmanship_factory_story": {
+      "template": [
+        "WE MAKE THINGS [OPTIONAL QUALIFIER IN CAPS, e.g., \"WITH SCULPTED PRECISION\"].",
+        "",
+        "[1–2 sentences setting the scene inside the factory: light, motion, lines, or specific components (terracotta, curved panels, skylight modules).]",
+        "",
+        "[Sentence using parallel structure: \"From [input] to [output], each [component/stage] is…\" emphasizing precision and standards.]",
+        "",
+        "[Close by linking craftsmanship and process discipline to project identity, sustainability goals, or global-standard performance.]",
+        "",
+        "[Optional partner credits on separate lines]",
+        "",
+        "#WeMakeThings #BMWindows #[ProjectTag] #Craftsmanship #Facade #Manufacturing #Engineering"
+      ]
+    },
+    "event_conference_announcement": {
+      "template": [
+        "✨ [EVENT NAME & YEAR IN CAPS]",
+        "",
+        "[1–2 sentences positioning the event globally (location, why it matters, who attends).]",
+        "",
+        "[Sentence introducing BM Windows’ participation and role (speaker names, topics, booth).]",
+        "",
+        "[1–2 sentences on what this represents for Vietnamese façade engineering (learning, integration, global stage).]",
+        "",
+        "📅 Date: [date]",
+        "📍 Venue: [venue, city]",
+        "[👉 Optional registration link / CTA line]",
+        "",
+        "#BMWindows #[EventHashtag] #FacadeEngineering #Architecture #FromVietnamToTheWorld"
+      ]
+    },
+    "recruitment_post_EN": {
+      "template": [
+        "JOIN BM WINDOWS – [ASPIRATIONAL PHRASE, e.g., \"SHAPING ICONIC LANDMARK PROJECTS TOGETHER\"]",
+        "",
+        "[Opening question addressing ambition (\"Are you ready to…?\")].",
+        "",
+        "✨ When you join BM Windows, you will have the opportunity to:",
+        "• [Benefit 1]",
+        "• [Benefit 2]",
+        "• [Benefit 3]",
+        "",
+        "📍 Open Positions:",
+        "- [Position 1]: [link]",
+        "- [Position 2]: [link]",
+        "",
+        "📩 Application Contact Information:",
+        "Submit your CV to: [email]",
+        "HR Department: [phone] ([contact person])",
+        "",
+        "#BMWindows #Hiring #CareerOpportunities #FacadeEngineering"
+      ]
+    },
+    "recruitment_post_VI": {
+      "template": [
+        "GIA NHẬP BM WINDOWS: [ASPIRATIONAL PHRASE]! 🚀",
+        "",
+        "[Câu hỏi khơi gợi tham vọng, ví dụ: \"Bạn sẵn sàng chinh phục những cột mốc mới…?\"]",
+        "",
+        "✨ BM Windows mong muốn đồng hành cùng bạn:",
+        "• [Lợi ích 1]",
+        "• [Lợi ích 2]",
+        "• [Lợi ích 3]",
+        "",
+        "📍 Các vị trí:",
+        "- [Chức danh 1]: [link]",
+        "- [Chức danh 2]: [link]",
+        "",
+        "📍 Thông tin liên hệ:",
+        "- Gửi hồ sơ ứng tuyển đến: [email]",
+        "- Liên hệ Bộ phận Nhân sự: [phone] ([người liên hệ])",
+        "",
+        "#BMWindows #Tuyendung #CoHoiViecLam #KienTaoBieuTuong"
+      ]
+    },
+    "award_or_recognition_announcement": {
+      "template": [
+        "[EMOJI] BM WINDOWS IS HONORED TO [BE RECOGNIZED / RECEIVE] [AWARD NAME & YEAR]! 🏆✨",
+        "",
+        "[1–2 sentences describing the award, organizer, and significance in the façade/architecture industry.]",
+        "",
+        "[Sentence noting BM Windows’ unique or standout status (e.g., only international company, only one outside North America).]",
+        "",
+        "[1–2 sentences reframing award as motivation and responsibility, highlighting innovation, sustainability, and the global façade community.]",
+        "",
+        "#BMWindows #[AwardHashtag] #GoGlobal #FacadeEngineering #Innovation #SustainableArchitecture"
+      ]
+    },
+    "seasonal_greeting": {
+      "template": [
+        "[FESTIVE EMOJIS] [HOLIDAY NAME / NEW YEAR GREETING]",
+        "",
+        "[1–2 sentences reflecting on shared journey, values, and gratitude.]",
+        "",
+        "[Warm wish for the reader’s health, prosperity, happiness, and meaningful new beginnings tied to BM Windows’ broader journey.]",
+        "",
+        "#BMWindows #[HolidayHashtag] #NewBeginnings"
+      ]
+    }
+  }
+}

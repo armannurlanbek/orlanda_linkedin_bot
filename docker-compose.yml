@@ -1,0 +1,52 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: roman_rag_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-rag_db}
+      POSTGRES_USER: ${POSTGRES_USER:-rag_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rag_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rag_user} -d ${POSTGRES_DB:-rag_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - rag_net
+
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: roman_rag_api
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://rag_user:rag_password@postgres:5432/rag_db}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-5}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-text-embedding-3-small}
+      API_BEARER_TOKENS: ${API_BEARER_TOKENS:-dev-token}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-20}
+      DEFAULT_RETRIEVAL_K: ${DEFAULT_RETRIEVAL_K:-5}
+      MAX_RETRIEVAL_K: ${MAX_RETRIEVAL_K:-7}
+      SCRAPE_CACHE_TTL_HOURS: ${SCRAPE_CACHE_TTL_HOURS:-24}
+      INPUT_TOKEN_PRICE_PER_1M: ${INPUT_TOKEN_PRICE_PER_1M:-0}
+      OUTPUT_TOKEN_PRICE_PER_1M: ${OUTPUT_TOKEN_PRICE_PER_1M:-0}
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - rag_net
+
+volumes:
+  postgres_data:
+
+networks:
+  rag_net:
+    driver: bridge

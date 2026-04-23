@@ -1,0 +1,18 @@
+{
+  "input_json": "C:\\Users\\user\\Documents\\Orlanda Engineering\\SCRAPER\\dataset_linkedin-profile-posts_2026-04-23_09-35-42-064.json",
+  "model": "gpt-5.1",
+  "companies": [
+    {
+      "company_name": "BM Windows JSC",
+      "usable_posts": 175,
+      "style_profile_path": "C:\\Users\\user\\Documents\\Orlanda Engineering\\SCRAPER\\analysis\\company_style_guides\\bm_windows_jsc_style_profile.json",
+      "style_instructions_path": "C:\\Users\\user\\Documents\\Orlanda Engineering\\SCRAPER\\analysis\\company_style_guides\\bm_windows_jsc_style_instructions.md"
+    },
+    {
+      "company_name": "METAL YAPI",
+      "usable_posts": 44,
+      "style_profile_path": "C:\\Users\\user\\Documents\\Orlanda Engineering\\SCRAPER\\analysis\\company_style_guides\\metal_yapi_style_profile.json",
+      "style_instructions_path": "C:\\Users\\user\\Documents\\Orlanda Engineering\\SCRAPER\\analysis\\company_style_guides\\metal_yapi_style_instructions.md"
+    }
+  ]
+}
